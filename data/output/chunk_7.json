@@ -1,0 +1,4011 @@
+{
+  "metadata": {
+    "chunk_index": 7,
+    "total_chunks": 16,
+    "chunk_size": 1000,
+    "total_records": 15884,
+    "created_time": "2025-12-30T21:13:59.833162"
+  },
+  "data": [
+    {
+      "A": "Form 1095-B",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Form 1095-C",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Form 1098",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Form 1099-B",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Form 1099-DIV",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Form 1099-INT",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Form 1099-Misc",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Form 1099-Q",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Form 1099-R",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Form 1120S",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Form 1310: Statement Of Person Claiming Refund Due A Deceased Taxpayer",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Form 144",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Form 2106-EZ: Unreimbursed Employee Business Expenses",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Form 2106: Employee Business Expenses",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Form 211",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Form 2439: Notice to Shareholder of Undistributed Long-Term Capital Gains",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Form 2848: Power of Attorney and Declaration of Representative",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Form 3",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Form 3903",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Form 4",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Form 4070: Employee's Report Of Tips To Employer",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Form 4070A: Employee's Daily Record of Tips",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Form 4506",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Form 4563: Exclusion Of Income For Bona Fide Residents Of American Samoa",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Form 4684: Casualties And Thefts",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Form 4797",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Form 4952: Investment Interest Expense Deduction",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Form 5",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Form 5405: First-Time Homebuyer Credit And Repayment Of The Credit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Form 6251: Alternative Minimum Tax - Individuals",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Form 6252: Installment Sale Income",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Form 6781: Gains And Losses From Section 1256 Contracts And Straddles",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Form 706-GS\\(D\\): Generation-Skipping Transfer Tax Return For Distributions",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Form 706-NA: United States Estate \\(And Generation-Skipping Transfer\\) Tax Return",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Form 8282: Donee Information Return",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Form 8283",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Form 8283-V: Payment Voucher for Filing Fee Under Section 170\\(f\\)\\(13\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Form 8396 \\(Mortgage Interest Credit\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Form 843: Claim For Refund And Request For Abatement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Form 8606",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Form 8689: Allocation Of Individual Income Tax To The U.S. Virgin Islands",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Form 8857: Request For Innocent Spouse Relief",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Form 8891",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Form 8949",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Form ADV",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Form S-4",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Form T",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Formal Tax Legislation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Formula Investing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Formula Method",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Forrester Research Customer Experience Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fortune 100",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fortune 1000",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fortune 500",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Forward Averaging",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Forward Booking",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Forward Commitment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Forward Contract",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Forward Delivery",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Forward Discount",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Forward Dividend Yield",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Forward Earnings",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Forward Exchange Contract",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Forward Forward",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Forward Guidance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Forward Integration",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Forward Looking",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Forward Margin",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Forward Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Forward Points",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Forward Premium",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Forward Price",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Forward Price To Earnings - Forward P/E",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Forward Pricing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Forward Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Forward Rate Agreement \\(FRA\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Forward Spread",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Forward Start Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Forward Swap",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Forward Triangular Merger",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Forwardation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Foster School Of Business - University Of Washington",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Foul Weather Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Found Money",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Founder's Reward",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Four Asian Tigers",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Four Cs",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Four Percent Rule",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Four Ps",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fourier Analysis",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fourth Corner Exchange",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fourth Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fourth World",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fox-Trot Economy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "FPSO \\(Floating Production Storage and Offloading\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fracking",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fractal",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fractal Markets Hypothesis \\(FMH\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fractional Gift",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fractional Ownership",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fractional Reserve Banking",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fractional Share",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fragmentation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Frame Dependence",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Franchise",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Franchise Cover",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Franchise disclosure document",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Franchise Factor",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Franchise P/E",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Franchise Tax",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Franchised Monopoly",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Franchisee",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Franchisor",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Franco Modigliani",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Franked Dividend",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Franked Income",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Franked Investment Income",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Frankfurt Stock Exchange \\(FRA\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Franking Credit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fraption",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fraternal Organization",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fraud",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fraudulent Conveyance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Freddie Mac - Federal Home Loan Mortgage Corp - FHLMC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Frederic Bastiat",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Free Alongside - FAS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Free and Clear",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Free Application for Federal Student Aid \\(FAFSA\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Free Asset Ratio - FAR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Free Carrier - FCA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Free Cash Flow - FCF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Free Cash Flow for the Firm \\(FCFF\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Free Cash Flow Per Share",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Free Cash Flow To Equity - FCFE",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Free Cash Flow Yield",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Free Cash Flow-To-Sales",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Free Credit Balance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Free Enterprise",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Free File Fillable Tax Forms",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Free Look Period",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Free Lunch",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Free Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Free of Particular Average \\(FPA\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Free On Board - FOB",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Free Reserves",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Free Rider Problem",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Free Right Of Exchange",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Free Trade",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Free Trade Area",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Free-Crowd System",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Free-Float Methodology",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Freed Up",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Freedom Shares",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Freeganism",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Freelance Economy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Freelancer",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Freemium",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Freeriding",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Freeze Out",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Freight Derivatives",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "French Franc \\(F\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Frequency Distribution",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Frequency Of Exclusion",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Frequency-Severity Method",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Freudian Motivation Theory",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Frexit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Friction Cost",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Frictional Unemployment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Frictionless Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Friedrich Engels",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Friedrich Hayek",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Friendly Hands",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Friendly Loan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Friendly Takeover",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Friends and Family Shares",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fringe Benefits",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Front Fee",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Front Month",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Front Office",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Front-End Debt-to-Income Ratio \\(DTI\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Front-End Load",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Front-End Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Front-Running",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Frontier Markets",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fronting Policy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Frontspread",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Froth",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Frozen Account",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Frugalista",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "FTP \\(File Transfer Protocol\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "FTSE",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "FTSE NASDAQ 500 Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "FTSE RAFI US 1000 Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "FTSE4Good Index Series",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fudget",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fuel Tax Credit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fugit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fujio Cho",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fujio Mitarai",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fulcrum Fee",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fulcrum Point",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Full Carry",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Full Charge",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Full Costing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Full Delivery Shares",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Full Disclosure",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Full Employment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Full Faith And Credit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Full Node",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Full Nodes",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Full Ratchet",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Full Recourse Debt",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Full Reporting Clause",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Full Stock",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Full Trading Authorization",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Full Value",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Full-Cost Method",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Full-Service Broker",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Full-Time Student",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fully Amortizing Payment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fully Convertible Debenture - FCD",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fully Depreciated Asset",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fully Diluted Shares",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fully Drawn Advance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fully Funded",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fully Funded Documentary Letter Of Credit - FFDLC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fully Indexed Interest Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fully Paid Shares",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fully Subscribed",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fully Taxable Equivalent Yield",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fully Valued",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fully Vested",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fullz",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Functional Cost Analysis \\(FCA\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Functional Currency",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Functional Decomposition",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Functional Finance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Functional Obsolescence",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Functional Regulation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fund Category",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fund Company",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fund Flow",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "G. Allen Andreas Jr.",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "G.19 Report",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "G.I. Bill",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "G7 Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gadfly",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "GAFAM Stocks",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gain",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gallerist",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gambler's Fallacy/Monte Carlo Fallacy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gambling Income",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gambling Loss",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Game Changer",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Game Theory",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gamification",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gaming Industry ETF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gamma",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gamma Hedging",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gamma Neutral",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gamma Pricing Model",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gann Angles",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gann Fans",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gantt Chart",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gap",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gap Amount",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gap Analysis",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gap Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gap Risk",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gapping",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Garage Liability Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Garbage Fees",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Garbatrage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "GARCH Process",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gardening Leave",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Garn-St. Germain Depository Institutions Act",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Garnishment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gartley Pattern",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gary S. Becker",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gas \\(Ethereum\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gas Exporting Countries Forum \\(GECF\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gas Guzzler Tax",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gas Price \\(Ethereum\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gate Provision",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gatekeeper",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gather In The Stops",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gator",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gazelle Company",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gazump",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gazunder",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "GBP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "GBP/USD \\(British Pound/U.S. Dollar\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "GDAX",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "GDP Gap",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "GDP Price Deflator",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gearing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gearing Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gemini Exchange",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gemology",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gen-Saki",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "General Account",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "General Agreement On Tariffs And Trade",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "General Agreement On Tariffs And Trade - GATT",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "General Agreements To Borrow - GAB",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "General And Administrative Expense \\(G&A\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "General And Administrative Leverage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "General Business Tax Credit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "General Collateral Financing Trades - GCF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "General Data Protection Regulation \\(GDPR\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "General Depreciation System - GDS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "General Employer",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "General Equilibrium Theory",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "General Examination",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "General Ledger",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "General Manager",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "General Motors \\(GM\\) Indicator",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "General Obligation Bond - GO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "General Order - GO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "General Partner",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "General Partnership",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "General Provisions",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "General Public Distribution",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Generalized AutoRegressive Conditional Heteroskedasticity \\(GARCH\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Generally Accepted Accounting Principles - GAAP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Generally Accepted Auditing Standards - GAAS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Generally Accepted Principles And Practices - GAPP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Generation Gap",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Generation X \\(Gen X\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Generation-Skipping Transfer Tax - GSTT",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Generation-Skipping Trust",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Generational Accounting",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Generic Brand",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Generic Securities",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Genesis Block",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Genetic Engineering",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Genetically Modified Food \\(GMF\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Genomics",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gentlemen's Agreement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gentrification",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gentry-De La Garza Model",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Genuine Progress Indicator \\(GPI\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Geo-Targeting",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Geographical Diversification",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Geographical Labor Mobility",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Geographical Pricing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Geolocation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Geometric Mean",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "George A. Akerlof",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "George Bailey Effect",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "George Soros",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gerard Debreu",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gerard J. Arpey",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gharar",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "GHC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ghetto",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ghosting",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gibson's Paradox",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Giffen Good",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gift",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gift Card",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gift Causa Mortis",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gift in Trust",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gift Inter Vivos",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gift Letter",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gift of Equity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gift Splitting",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gift Tax",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gift Tax Return",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gifted Stock",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gifting Phase",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gig Economy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gilt Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gilt-Edged Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gilt-Edged Securities",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gilt-Edged Switching",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gilts",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gini Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ginnie Mae - Government National Mortgage Association",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ginnie Mae Pass-Through",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ginzy Trading",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "GIP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Giuseppe Morchio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Give Up",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Glass Ceiling",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Glass Cliff",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Glass-Steagall Act",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Glide Path",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Global Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Global Crossing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Global Depositary Receipt - GDR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Global Entry",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Global Financial Stability Report - GFSR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Global Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Global Industry Classification Standard - GICS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Global Investment Performance Standards \\(GIPS\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Global Macro Hedge Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Global Macro Strategy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Global Recession",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Global Recovery Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Global Registered Share \\(GRS\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Global Strategic Petroleum Reserves - GSPR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Global Sustainable Investment Alliance - GSIA and US SIF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Globalization",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Globally Capped Contract",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Globally Floored Contract",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Globex",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Glocalization",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "GmbH",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "GMD",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "GNF - Guinea Franc",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gnomes",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gnomes Of Zurich",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gnosis",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Go-Around",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Go-Go Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Go-Shop Period",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Go-To Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Goal Seeking",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Goal-Based Investing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Godfather Offer",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Going Concern",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Going Private",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Going Public",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Going-Concern Value",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Goizueta Business School",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gold Bug",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gold Bull",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gold Certificate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gold Fix",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gold Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gold IRA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gold Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gold Reserve Act Of 1934",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gold Standard",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gold/Silver Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Goldbrick Shares",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Goldbricker",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Golden Boot",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Golden Bungee",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Golden Coffin",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Golden Cross",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Golden Geese",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Golden Hammer",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Golden Handcuffs",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Golden Handshake",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Golden Hello",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Golden Leash",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Golden Life Jacket",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Golden Parachute",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Golden Rule",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Golden Share",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Goldilocks Economy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Goldman 360",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Good 'Til Canceled - GTC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Good Credit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Good Delivery",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Good Faith Estimate \\(GFE\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Good Faith Money",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Good Student Discount",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Good This Month - GTM",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Good This Week - GTW",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Good Through",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Goodness-Of-Fit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Goods and Services Tax - GST",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Goods-In-Process",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Goodwill",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Goodwill Impairment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Goodwill To Assets Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Google Blogger",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Google Tax",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gordon Gekko",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gordon Growth Model",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gorilla",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Governance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Risk Management and Compliance - GRC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Government Accountability Office \\(GAO\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Government Accounting Standards Board - GASB",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Government Actuary",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Government Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Government Broker",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Government Grant",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Government Investment Unit - Indonesia",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Government Of Singapore Investment Corporation - GIC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Government Paper",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Government Pension Fund of Norway",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Government Purchases",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Government Securities Clearing Corporation - GSCC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Government Security",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Government Shutdown",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Government-Owned Property",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Government-Sponsored Enterprise - GSE",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Government-Sponsored Retirement Arrangement - GSRA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Government-Wide Acquisition Contract - GWAC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Grace Period",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Grace Period \\(Credit\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Graded Vesting",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Grading Certificate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Graduate Management Admission Test \\(GMAT\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Graduate Record Examination \\(GRE\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Graduated Lease",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Graduated Payment Mortgage \\(GPM\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Graduated Security",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Graduated Vesting",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Graduation Period",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Graduation Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Graham Number",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Graham-Cassidy Healthcare Bill",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Grain Futures Act of 1922",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Grandfather Clause",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Grandfathered Activities",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Grandfathered Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Grandfathered Health Plan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Grant",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Grant Deed",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Grant-in-Aid",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Grantee",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Grantor",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Grantor Retained Annuity Trust \\(GRAT\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Grantor Trust Rules",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Granular Portfolio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Graphics Processing Unit \\(GPU\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gravestone Doji",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Graveyard Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gray Box",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gray Charges",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gray Knight",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gray List",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gray Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Great Depression",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Great Leap Forward",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Great Society",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Greater Fool Theory",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Greek Drachma",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Greeks",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Green Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Green Book",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Green Card",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Green Chip Stocks",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Green collar",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Green Economics",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Green Field Investment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Green Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Green Investing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Green Levy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Green Marketing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Green Monday",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Green Shoots",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Green Tech",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Greenback",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Greenmail",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Greensheet",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Greenshoe Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Greenspan Put",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Greenwashing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gregg L. Engles",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gresham's Law",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Grexit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Grey Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Grey Swan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Grey Wave",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Grid Trading",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gridlock",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Grinder",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gross Acres",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gross Cash Recovery \\(GCR\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gross Coupon",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gross Debt Service Ratio - GDS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gross Dividends",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gross Domestic Income - GDI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gross Domestic Product - GDP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gross Earnings",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gross Estate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gross Expense Ratio - GER",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gross Exposure",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gross Income",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gross Income Multiplier",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gross Interest",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gross Lease",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gross Leverage Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gross Line",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gross Margin",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gross Margin Return On Investment - GMROI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gross Merchandise Value",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gross National Happiness - GNH",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gross National Income \\(GNI\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gross National Product \\(GNP\\) Deflator",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gross National Product - GNP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gross Negative Fair Value - GNFV",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gross Net Written Premium Income",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gross Processing Margin - GPM",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gross Production Tax",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gross Profit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gross Profit Margin",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gross Profits Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gross Rate of Return",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gross Receipts",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gross Revenue Pledge",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gross Sales",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gross Spread",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gross Value Added - GVA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gross Working Capital",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gross Yield",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gross-Income Test",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gross-Up",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ground Lease",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ground-Rent Arrangement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ground-Up Loss",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Groundwater",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Group Banking",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Group Carve-Out Plan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Group Depreciation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Group Health Insurance Plan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Group Life Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Group of 11 - G11",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Group of 22 \\(G22\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Group Of 24 - G-24",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Group of 3 - G3",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Group Of 30 - G30",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Group of 77",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Group of Eight - G-8",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Group of Five – G5",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Group Of Seven - G-7",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Group of Ten - G10",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Group Of Twenty - G-20",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Group Term Life Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Group Universal Life Policy \\(GULP\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Group-Home Care",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Groupon",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Groupthink",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Growing-Equity Mortgage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Growth Accounting",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Growth And Income Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Growth at a Reasonable Price \\(GARP\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Growth Company",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Growth Curve",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Growth Firm",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Growth Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Growth Industry",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Growth Investing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Growth Of 10K",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Growth Rates",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Growth Recession",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Growth Stock",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "H",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "H-Shares",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Haas School of Business",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Habendum Clause",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hacktivism",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Haggle",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Haircut",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Half Stock",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Half-Commission Man",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Half-Life",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Half-Year Convention For Depreciation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Halloween Massacre",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Halloween Strategy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Halo Effect",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Halted Issue",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hamada Equation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hamburg Stock Exchange \\(HAM\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hammer",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hammer Clause",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hammering",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hamptons Effect",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Handelsgesetzbuch \\(HGB\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Handle",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hands-Off Investor",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hands-On Investor",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hang Seng Index \\(HSI\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hanging Man",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hanover Stock Exchange \\(HAN\\) .HA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Happiness Economics",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Haptics",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hara-Kiri Swap",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Harami Cross",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hard Asset",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hard Call Protection",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hard Currency",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hard Dollars",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hard Fork",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hard Inquiry",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hard Landing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hard Loan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hard Money",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hard Money Loan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hard Sell",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hard Skills",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hard Stop",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hard-Coded Stock",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hard-To-Borrow List",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hard-To-Sell Asset",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hardening",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hardship Exemption",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hardship Withdrawal",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Harmless Warrant",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Harmonic Mean",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Harmonized Index of Consumer Prices \\(HICP\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Harmonized Sales Tax \\(HST\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "HARPEX Shipping Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Harry Markowitz",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Harry Potter Stock Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hart-Scott-Rodino Antitrust Improvements Act of 1976",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Harvard Business School",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Harvard MBA Indicator",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Harvest Strategy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hash",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hashed Timelock Contract",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hashgraph Consensus Mechanism",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Haurlan Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hawala",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hawk",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hawthorne Effect",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hazard Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hazard Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hazardous Activity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "HD Wallet \\(Hierarchical Deterministic Wallet\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Head And Shoulders Pattern",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Head Of Household",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Head Trader",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Head-Fake Trade",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Headhunter",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Headline Earnings",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Headline Effect",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Headline Inflation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Headline Risk",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Heads of Agreement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Health Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Health Insurance Marketplace",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Health Insurance Portability and Accountability Act \\(HIPAA\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Health Maintenance Organization - HMO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Health Plan Categories",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Health Reimbursement Account \\(HRA\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Health Savings Account - HSA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Healthcare Power Of Attorney - HCPA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Healthcare Sector",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hearsay",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Heath-Jarrow-Morton Model - HJM Model",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Heating Degree Day - HDD",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Heatmap",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Heavy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Heavy Industry",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "HEC International Business School",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Heckscher-Ohlin Model",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hedge",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hedge Accounting",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hedge Clause",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hedge Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hedge Fund Manager",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hedge Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hedge-Like Mutual Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hedged Tender",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hedgelet",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "HedgeStreet",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hedging Transaction",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hedonic Pricing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hedonic Regression",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hedonic Treadmill",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Heikin-Ashi Technique",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Heir",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Held",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Held at the Opening",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Held By Production Clause",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Held Order",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Held-For-Trading Security",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Held-to-Maturity Securities",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Helicopter Drop \\(Helicopter Money\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hell or High Water Contract",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Help-Wanted Index - HWI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Henri de Castries",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Henry A. McKinnell Jr.",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Henry B. Tippie College Of Business",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Henry Hub",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Henry Paulson",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Her Majesty's \\(HM\\) Treasury",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Herbert A. Simon",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Herbert Demel",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Herbert M. Allison Jr.",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Herd Instinct",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Herfindahl-Hirschman Index - HHI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Heritage and Stabilization Fund - HSF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Heroes Earned Retirement Opportunities Act - HERO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Herrick Payoff Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hersey-Blanchard Model",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Heston Model",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Heterodox Economics",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Heteroskedastic",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Heteroskedasticity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Heuristics",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hiccup",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hidden Load",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hidden Taxes",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hidden Values",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hierarchy Of GAAP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hierarchy-of-Effects Theory",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "High Beta Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "High Close",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "High Earners",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Not Rich Yet - HENRYs",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "High Flier",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "High Income No Taxes \\(HINTs\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "High Minus Low - HML",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "High Net Worth Individual - HNWI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "High Ratio Loan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "High Street Bank",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "High-Deductible Health Plan - HDHP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "High-Frequency Trading - HFT",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "High-Low Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "High-Low Method",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "High-Speed Data Feed",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "High-Water Mark",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "High-Yield Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "High-Yield Bond Spread",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "High-Yield Investment Program - HYIP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Highest In",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "First Out - HIFO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Highly Compensated Employee",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Highly Leveraged Transaction - HLT",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hikkake Pattern",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Himalayan Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hindenburg Omen",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hindsight Bias",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "HIPAA Waiver of Authorization",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hire Purchase",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hiring Freeze",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Histogram",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Historic Pricing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Historic Structure",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Historical Cost",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Historical Currency Exchange Rates",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Historical Returns",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Historical Volatility - HV",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hit The Bid",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "HKD \\(Hong Kong Dollars\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "HKUST Business School",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "HM Revenue and Customs \\(HMRC\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "HNL",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "HNL \\(Honduran Lempira\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hoarding",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hobby Loss",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hockey Stick Bidding",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hockey Stick Chart",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "HODL",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hodrick-Prescott \\(HP\\) Filter",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Holacracy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hold",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hold Harmless Clause",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Holdco",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Holder Of Record",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Holding Company",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Holding Company Depository Receipt - HOLDR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Holding Costs",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Holding Period",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Holding Period Return/Yield",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Holding The Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Holdings",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Holdover Tenant",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Holdovers",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hole-In-One Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hollowing Out",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hollywood Stock Exchange - HSX",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Holocaust Restitution Payments",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Holographic Will",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Home Affordable Modification Program \\(HAMP\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Home Affordable Refinance Program \\(HARP\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Home Banking",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Home Bias",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Home Buyers' Plan - HBP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Home Country Bias",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Home Debtor",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Home Equity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Home Equity Conversion Mortgage \\(HECM\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Home Inspection",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Home Lien",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Home Market Effect",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Home Modification",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Home Mortgage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Home Mortgage Disclosure Act \\(HMDA\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Home Office",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Home Office Expense",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Home Warranty",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Home-Equity Loan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Homemade Dividends",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Homemade Leverage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Homeowner Affordability And Stability Plan or HASP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Homeowners Association - HOA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Homeowners Association Fee - HOA Fee",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Homeowners Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Homeowners Protection Act",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Homestead Exemption",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Homo Economicus",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Homogeneous Expectations",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Homoskedastic",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Honesty Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Honeypot",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hong Kong Exchanges and Clearing Limited \\(HKEx\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hong Kong Interbank Offered Rate - HIBOR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hong Kong Monetary Authority - HKMA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hong Kong Monetary Authority Investment Portfolio - HKMA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hong Kong SAR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "China",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hong Kong Stock Exchange \\(HKG\\) .HK",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Honorable Undertaking",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Honorarium",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Honorary International Investors Council or HIIC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hook Reversal",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hope Credit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "HOPE For Homeowners",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hope Now Alliance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Horizon Analysis",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Horizontal Acquisition",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Horizontal Analysis",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Horizontal Audit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Horizontal Channel",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Horizontal Equity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Horizontal Integration",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Horizontal Line",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Horizontal Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Horizontal Merger",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Horizontal Skew",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Horizontal Spread",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Horizontal Well",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hospital Insurance Trust Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hospital Revenue Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hospital Visitation Authorization",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hostile Bid",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hostile Takeover",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hostile Takeover Bid",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hot Hand",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hot IPO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hot Issue",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hot Money",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hot Waitress Economic Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hot Wallet",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hotelling's Theory",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hourly Clause",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "House Call",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "House Excess",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "House Maintenance Requirement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "House Money Effect",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "House Poor",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "House Price Index \\(HPI\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "House Swap",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Houseable",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Household Employee",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Household Expenses",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Household Income",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Icahn Lift",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Icarus Factor",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Iceberg Order",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Iceland Stock Exchange – ICEX",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Icelandic Króna - ISK",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ichimoku Cloud",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ichimoku Kinko Hyo",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ICON Cryptocurrency \\(ICX\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ICSC-UBS Store Sales",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ideation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Identifiable Asset",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Identity Fraud Reimbursement Program",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Identity Theft",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Idiosyncratic Risk",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Idle Funds",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Idle Time",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "IDR \\(Indonesian Rupiah\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "IDR \\(Indonesian Rupiah\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "IE Business School",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "IEP \\(Irish Pound\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "IESE Business School",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "If-Converted Method",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ifo Business Climate Survey",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Illegal Dividend",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Illiquid",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Illiquid Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ILS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ILS \\(Israeli New Shekel\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Imbalance of Orders",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Imbalance Only Orders \\(IO\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ImClone - IMCL",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "IMF Nonfuel Commodity Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Immediate Beneficiary",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Immediate Credit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Immediate Family",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Immediate Or Cancel Order - IOC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Immediate Payment Annuity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Immediate Variable Annuity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Immunity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Immunization",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Impact Day",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Impact Fee",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Impact Investing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Impaired Asset",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Impaired Capital",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Impaired Credit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Impaired Insurer",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Impairment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Impeachment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Imperfect Competition",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Imperfect Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Implementation Lag",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Implementation Shortfall",
+      "FINTERM": "FINTERM"
+    }
+  ]
+}

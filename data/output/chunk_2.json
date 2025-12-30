@@ -1,0 +1,4011 @@
+{
+  "metadata": {
+    "chunk_index": 2,
+    "total_chunks": 16,
+    "chunk_size": 1000,
+    "total_records": 15884,
+    "created_time": "2025-12-30T21:13:59.808536"
+  },
+  "data": [
+    {
+      "A": "Assessable Profit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Assessable Security",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Assessable Stock",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Assessed Value",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Assessment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Assessor",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Asset",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Asset Accumulation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Asset Acquisition Strategy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Asset Allocation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Asset Allocation Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Asset Availability",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Asset Base",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Asset Class",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Asset Class Breakdown",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Asset Condition Assessment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Asset Coverage Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Asset Deficiency",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Asset Depreciation Range - ADR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Asset Disposal Plan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Asset Earning Power - AEP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Asset Financing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Asset Ledger",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Asset Liquidation Agreement \\(ALA\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Asset Management",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Asset Management and Disposition Agreement \\(AMDA\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Asset Management Company - AMC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Asset Mix",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Asset Performance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Asset Play",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Asset Protection",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Asset Protection Trust",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Asset Quality Rating",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Asset Rationalization",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Asset Redeployment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Asset Retirement Obligation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Asset Sales",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Asset Size",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Asset Specialist",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Asset Specificity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Asset Stripper",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Asset Stripping",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Asset Substitution Problem",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Asset Swap",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Asset Swapped Convertible Option Transaction - ASCOT",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Asset Turnover Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Asset Valuation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Asset Valuation Reserve \\(AVR\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Asset Valuation Review \\(AVR\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Asset Value Per Share",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Asset-Backed Commercial Paper - ABCP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Asset-Backed Commercial Paper Money Market Fund Liquidity Facility - AMLF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Asset-Backed Credit Default Swap -  ABCDS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Asset-Backed Security - ABS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Asset-Based Approach",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Asset-Based Finance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Asset-Based Lending",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Asset-Conversion Loan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Asset-Liability Committee - ALCO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Asset-Light Debt",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Asset-Or-Nothing Call Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Asset-or-Nothing Put Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Asset/Liability Management",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Assets under Administration - AUA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Assets Under Management - AUM",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Assign",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Assignable Contract",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Assigned Risk",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Assignee",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Assignment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Assignment Method",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Assignment Of Accounts Receivable",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Assignment Of Proceeds",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Assignment of Trade \\(AOT\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Assignor",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Assimilation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Assistance Agreement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Assisted Living",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Assisted Merger",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Associate Bank",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Associate Company",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Associate In Claims \\(AIC\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Associate In Commercial Underwriting - AU",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Associate In Fidelity And Surety Bonding \\(AFSB\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Associate In Information Technology \\(AIT\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Associate In Insurance Accounting And Finance - AIAF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Associate In Insurance Services \\(AIS\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Associate In Loss Control Management - ALCM",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Associate In Management \\(AIM\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Associate In Marine Insurance Management - AMIM",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Associate In Personal Insurance \\(API\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Associate In Premium Auditing - APA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Associate In Reinsurance \\(ARe\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Associate In Research And Planning \\(ARP\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Associate in Risk Management \\(ARM\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Associate In Surplus Lines Insurance \\(ASLI\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Associated Person",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Association Of British Insurers - ABI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Association Of Certified Fraud Examiners",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Association Of Futures Brokers And Dealers - AFBD",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Association of Government Accountants \\(AGA\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Association of International Bond Dealers - AIBD",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Association of Latino Professionals In Finance and Accounting \\(ALPFA\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Association of Southeast Asian Nations – ASEAN",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Assortment Strategy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Assumable Mortgage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Assumed Interest Rate \\(AIR\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Assuming Institution",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Assumption Clause",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Assumption Endorsement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Assurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Assurance Services",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Asteroid Event",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Asymmetric Digital Subscriber Line - ADSL",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Asymmetric Information",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Asymmetric Volatility Phenomenon - AVP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Asymmetrical Distribution",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "At a Discount",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "At A Premium",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "At Best",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "At Limit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "At Par",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "At Risk Rules",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "At Sight",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "At The Highest Possible Price",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "At The Lowest Possible Price",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "At The Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "At The Money",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "At-Or-Better",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "At-The-Close Order",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "At-The-Opening Order",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ATA Carnet",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Athens Stock Exchange - ATHEX",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Athleisure",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Atlanta Fed Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Atlantic Spread",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Atlas Options",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Atmospherics",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Atomic Swaps",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ATS \\(Austrian Schilling\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Attachment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Attained Age",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Attest Function",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Attestation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Attorney In Fact",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Attorney's Fee Awards",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Attorney's Letter",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Attornment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Attractive Nuisances",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Attribute Bias",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Attribute Sampling",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Attribution Analysis",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Attribution Rules",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Attrition",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Auction",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Auction House",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Auction Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Auction Market Preferred Stock - AMPS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Auction Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Auction Rate Bond \\(ARB\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Auction Rate Security - ARS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "AUD",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "AUD \\(Australian Dollar\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "AUD/USD \\(Australian Dollar/U.S. Dollar\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Audit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Audit Committee",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Audit Cycle",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Audit Department",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Audit Risk",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Audit Trail",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Auditability",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Auditing Evidence",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Auditing Standards Board \\(ASB\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Auditor",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Auditor's Opinion",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Auditor's Report",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Augmented Product",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Augmented Reality",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Augur",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Augur REP Token",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Auroracoin",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Aussie",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Austerity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Australian Bankers Association \\(ABA\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Australian Bureau of Statistics - ABS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Australian Future Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Australian Securities And Investments Commission - ASIC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Australian Stock Exchange \\(ASX\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Australian Stock Price Riskless Indexed Note - ASPIRIN",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Austrian School",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Autarky",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "AUTEX",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Authority Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Authorization Code",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Authorization Date",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Authorization Only",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Authorized Amount",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Authorized Forex Dealer",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Authorized Investment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Authorized Participant",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Authorized Settlement Agent",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Authorized Share Capital",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Authorized Stock",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "B-money",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "B-Note",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "B-School",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "B-Share",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "B-Shares",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "B/C Loan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "B1/B+",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "B2/B",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "B2B Robo-Advisor",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "B3/B-",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ba1/BB+",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ba2/BB",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ba3/BB-",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "BAADD",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Babcock Graduate School of Management",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Baby Bells",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Baby Berkshire",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Baby Bills",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Baby Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Baby Boomer",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Baby Boomer Age Wave Theory",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Baccalaureate Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Back Charge",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Back Door Listing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Back Fee",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Back Month Contract",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Back Months",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Back Office",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Back Order",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Back Pay",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Back Stop",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Back Taxes",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Back Up",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Back Up The Truck",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Back-End Load",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Back-End Plan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Back-End Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Back-Of-The-Envelope Calculation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Back-to-Back Commitment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Back-To-Back Deductible",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Back-To-Back Letters Of Credit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Back-to-Back Loan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Backdated Liability Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Backdating",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Backdoor",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Backdoor Roth IRA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Backflip Takeover",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Backflush Costing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Backing Away",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Backlog",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Backorder",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Backorder Costs",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Backpricing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Backspread",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Backstop Purchaser",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Backtesting",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Backup Line",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Backup Withholding",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Backward Induction",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Backward Integration",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Backwardation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bad Bank",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bad Check",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bad Credit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bad Debt",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bad Debt Expense",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bad Debt Recovery",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bad Debt Reserve",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bad Faith Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bad Paper",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bad Title",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Badwill",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bag Holder",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bagel Land",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bagging the Street",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bagman",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bahrain Stock Exchange - BSE",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Baidu",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bail Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bail-In",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bailard",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Biehl And Kaiser Five-Way Model",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bailee",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bailee's Customers Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bailment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bailor",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bailout",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bailout Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bailout Takeover",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bait and Switch",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bait Record",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Baked In The Cake",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Balance Billing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Balance Chasing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Balance of Payments \\(BOP\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Balance Of Trade - BOT",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Balance Protection",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Balance Reporting",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Balance Sheet",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Balance Sheet Reserves",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Balance Transfer Fee",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Balance-To-Limit Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Balanced ANOVA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Balanced Budget",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Balanced Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Balanced Investment Strategy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Balanced Score Card \\(BSC\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Balanced Scorecard",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Balanced Trade",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Balassa-Samuelson Effect",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Balloon Interest",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Balloon Loan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Balloon Maturity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Balloon Mortgage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Balloon Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Balloon Payment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ballot",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ballpark Figure",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Baltic Dry Index - BDI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Baltic Exchange",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Baltic Tiger",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "BAM \\(Bosnia-Herzegovina Convertible Mark\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bamboo Network",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bananacoin",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bancassurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bancor \\(BNT\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bandwagon Effect",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bandwidth",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bank",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bank Administration Institute - BAI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bank Bill Swap Bid Rate - BBSY",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bank Bill Swap Rate \\(BBSW\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bank Capital",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bank Card",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bank Card Association",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bank Confirmation Letter - BCL",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bank Credit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bank Debits",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bank Deposits",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bank Discount Basis",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bank Discount Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bank Draft",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bank Endorsement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bank Examination",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bank Failure",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bank Fees",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bank For Cooperatives",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bank for International Settlements - BIS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bank Giro Transfer",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bank Guarantee",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bank Holiday",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bank Identification Number - BIN",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bank Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bank Insurance Fund \\(BIF\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bank Investment Contract \\(BIC\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bank Lending Survey",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bank Letter Of Credit Policy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bank Levy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bank Marketing Association - BMA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bank Of Canada - BOC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bank Of Central African States",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bank of England - BoE",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bank of First Deposit - BOFD",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bank Of Japan - BoJ",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bank Panic of 1907",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bank Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bank Rate Monitor Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bank Rating",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bank Reconciliation Statement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bank Reserve",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bank Restriction Act of 1797",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bank Run",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bank Secrecy Act \\(BSA\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bank Statement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bank Stress Test",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bank Trust Custodial Account",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bank Wire",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bank-Owned Life Insurance - BOLI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bank-Owned Property",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bankable Funds",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Banker Trojan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Banker's Acceptance - BA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Banker's Blanket Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bankers Professional Liability \\(BPL\\) Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bankers' Bank",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Banking And Securities Industry Committee - BASIC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Banking Department",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bankmail",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Banknet",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Banknote",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bankruptcy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bankruptcy Abuse Prevention And Consumer Protection Act - BAPCPA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bankruptcy Court",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bankruptcy Financing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bankruptcy Risk",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bankruptcy Trustee",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Banner Advertising",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Banque D'Affaires",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "BanxQuote Money Markets Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Baptism by Fire",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Baptism of Fire",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bar",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bar Chart",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bar Graph",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Barbell",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Barcelona Stock Exchange",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Barcode",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bare Trust",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bare Walls Coverage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Barefoot Pilgrim",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bargain Purchase",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bargain Purchase Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bargain Renewal Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bargain Sale To A Charitable Organization",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Barings Bank",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Barometer",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Barometer Stock",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Barone-Adesi And Whaley Model",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Barra Risk Factor Analysis",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Barratry",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Barrel Of Oil Equivalent \\(BOE\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Barrels Of Oil Equivalent Per Day - BOE/D",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Barrels Per Day - B/D",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Barrier Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Barriers to Entry",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Barriers to Exit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Barron's Confidence Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Barry Diller",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Barter",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Base Currency",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Base Effect",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Base I",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Base II",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Base Metals",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Base Pay",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Base Period",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Base Rate Fallacy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Base Year",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Base-Year Analysis",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Basecoin",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Basel Accord",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Basel Committee on Banking Supervision",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Basel I",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Basel II",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Basel III",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Baseline",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Basic Attention Token",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Basic Balance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Basic Earnings Per Share",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Basic Extended Reporting Period \\(BERP\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Basic Income",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Basic Materials Sector",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Basic Premium Factor",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Basic Reparations Benefits",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Basing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Basing Point",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Basing Point Pricing System",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Basis",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Basis Differential",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Basis Grade",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Basis Point \\(BPS\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Basis Price",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Basis Quote",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Basis Rate Swap",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Basis Risk",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Basis Trading",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Basis Value",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Basket",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Basket Deductible",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Basket Of Goods",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Basket Of USD Shorts",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Basket Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Basket Retention",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Basket Trade",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "BAT Stocks",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Batch Clause",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Batch Credit Card Processing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Batch Header Record",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Batch Processing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Batch Trading",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Batch-Level Activities",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Batting Average",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "BATX Stocks",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "BAX Contract",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bay Street",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Baycorp Advantage \\(Veda Advantage\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bayes' Theorem",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "BBA Mortgage Approvals",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "BBD \\(Barbados Dollar\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "BCG Growth Share Matrix",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "BDT \\(Bangladesh Taka\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Beach Plan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Beacon Score",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bear",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bear Call Spread",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bear CD",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bear Closing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bear Flattener",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bear Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bear Hug",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bear Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bear Market Rally",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bear Position",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bear Put Spread",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bear Raid",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bear Spread",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bear Squeeze",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bear Stearns",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bear Steepener",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bear Straddle",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bear Tack",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bear Trap",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bearer Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bearer Form",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bearer Instrument",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bearer Share",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bearish Abandoned Baby",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bearish Belt Hold",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bearish Engulfing Pattern",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bearish Harami",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Beating The Gun",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bed And Breakfast Deal",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Beep",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Before Reimbursement Expense Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Beggar-Thy-Neighbor",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Beginning Inventory",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Beginning Market Value \\(BMV\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Behavior-Based Repricing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Behavioral Accounting",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Behavioral Analytics",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Behavioral Economics",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Behavioral Finance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Behavioral Funds",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Behavioral Modeling",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Behaviorist",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Beige Book",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Beirut Stock Exchange - BSE",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bell Curve",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bellwether",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bellwether Stock",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Belly Up",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Below Full Employment Equilibrium",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Below Market Interest Rate - BMIR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Below Par",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Below The Line Advertising",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Below the Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Belt And Suspenders",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ben Bernanke",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Benchmark",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Benchmark Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Benchmark Crude Oil",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Benchmark Error",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Benchmark For Correlation Values",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Benchmark Surplus",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Benefactor",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Beneficial Interest",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Beneficial Owner",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Beneficiary",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Beneficiary Clause",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Beneficiary Of Trust",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Benefit Allocation Method",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Benefit Allowance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Benefit Cost Ratio - BCR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Benefit Offset",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Benefit Period",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Benefit-Expense Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Benefits Payable Exclusion",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Benefits Received Rule",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Beneish Model",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Benjamin Graham",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Benjamin Method",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bequest",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "BerkShares",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Berkshire Hathaway",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Berlin Stock Exchange \\(BER\\) .B",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bermuda Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bermuda Stock Exchange - BSX",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bermuda Swaption",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bernard Arnault",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Berne Exchange - BX",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bernie Madoff",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bernoulli's Hypothesis",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Berry Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bertil Ohlin",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bespoke CDO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Best Alternative to a Negotiated Agreement \\(BATNA\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Best and Final Offer",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Best Ask",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Best Bid",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Best Efforts",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Best Efforts Mortgage Lock",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Best Endeavors",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Best Execution",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Best of Breed",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Best Practices",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Best To Deliver",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Best's Capital Adequacy Relativity \\(BCAR\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Best-Interest Contract Exemption \\(BICE\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Best-Price Rule - Rule 14D-10",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Beta",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Beta Alpha Psi",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Beta Risk",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Better Alternative Trading System \\(BATS\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Better Business Bureau \\(BBB\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Betterment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Betterment Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "BGN \\(Bulgarian Lev\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "BHD \\(Bahraini Dinar\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "BHD \\(Berhad\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bhutan Ngultrum \\(BTN\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bi-Monthly Mortgage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bi-weekly Mortgage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bias",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Biased Expectations Theory",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bicameral System",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bid",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bid and Ask",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bid Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bid Deduct",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bid Price",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bid Rigging",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bid Size",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bid Support",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bid Tick",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bid Wanted",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bid Wanted In Competition \\(BWIC\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bid Whacker",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bid-Ask Spread",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bid-to-Cover Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bidder",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bidding Ring",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bidding Up - Securities",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bidding War",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "BIF - Burundi Franc",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Biflation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bifurcation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Big Bang",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Big Bath",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Big Ben",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Big Blue",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Big Board",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Big Box Retailer",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Big Data",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Big Figure",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Big Five Banks",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Big Four",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Big Hairy Audacious Goal \\(BHAG\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Big Mac PPP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Big Six Banks",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Big Three",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Big Ticket Item",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Big Uglies",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bikini Deductible",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bilateral Contract",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bilateral Credit Limit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bilateral Extended Reporting Period Provision",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bilateral Monopoly",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bilateral Netting",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bilateral Tax Agreement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bilateral Trade",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bilbao Stock Exchange",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bill and Hold",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bill Announcement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bill Auction",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bill Gross",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bill Miller",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bill of Exchange",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bill Of Lading",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bill of Materials - BOM",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bill Of Sale",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bill Presentment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bill-And-Hold Basis",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Billing Cycle",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Billing Statement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Billionaire",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Billions Of Cubic Feet Equivalent - BCFE",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bills Payable",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bimetallic Standard",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Binance Coin \\(BNB\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Binance Exchange",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Binary Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bingo Card Program",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Binomial Distribution",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Binomial Option Pricing Model",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Binomial Tree",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bioavailability",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Biodiesel",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bioeconomics",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bioequivalence",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Biofuel",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bioinformatics",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Biometrics",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bioremediation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Biotech Compound",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Biotechnology",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Biotechnology Industry ETF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Biothermal Energy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Birake",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bird Dog",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bird In Hand",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Birth-Death Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bit Gold",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bitcoin",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bitcoin ATM",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bitcoin Cash",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bitcoin Classic",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bitcoin Core",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bitcoin Dust",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bitcoin Exchange",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bitcoin Faucets",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bitcoin Improvement Proposal \\(BIP\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bitcoin IRA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bitcoin Maximalism",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bitcoin Mining",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bitcoin Misery Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bitcoin Private \\(BTCP\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bitcoin Unlimited",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bitcoin Wallet",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bitcoin Whale",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bitcoin XT",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bitomat",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "BitPay Card",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bitumen",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Biweekly Mortgage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bjerksund-Stensland Model",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Black",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Black Box Accounting",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Black Box Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Black Box Model",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Black Economy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Black Friday",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Black Knight",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Black Liquor Tax Credit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Black Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Black Monday",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Black Money",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Black Scholes Model",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Black Swan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Black Thursday",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Black Tuesday",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Black Wednesday",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Black's Model",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Black-Litterman Model",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Blackberry Addiction",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Blackboard Trading",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Blacklist",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Blackout Period",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Blamestorming",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Blank Check Company",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Blank Check Preferred Stock",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Blank Endorsement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Blanket Additional Insured Endorsement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Blanket Appropriation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Blanket Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Blanket Contractual Liability Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Blanket Honesty Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Blanket Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Blanket Lien",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Blanket Medical Expense",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Blanket Mortgage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Blanket Recommendation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bleeding Edge",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bleeding Edge Technology",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Blend Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Blended Covers",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Blended Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Blind Bid",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Blind Brokering",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Blind Entry",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Blind Pool",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Blind Taxpayer",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Blind Trust",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Blitzkrieg Tender Offer",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Block",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Block \\(Bitcoin Block\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Block Explorer",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Block Grant",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Block Header \\(Cryptocurrency\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Block Height",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Block House",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Block Order",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Block Policy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Block Positioner",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Block Reward",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Block Time \\(Cryptocurrency\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Block Trade",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Block Trading Facility \\(BTF\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Blockage Discount",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Blockbuster Drug",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Blockchain",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Blockchain ETF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Blockchain Operating System",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Blockchain Wallet",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Blockchain-as-a-Service \\(BaaS\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Blocked Account",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Blocked Currency",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Blocked Period",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Blockholder",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Blockstack",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bloodletting",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bloomberg",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bloomberg Terminal",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Blotter",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Blow Up",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Blow-Off Top",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Blowoff",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Blue Book",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Blue Chip",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Blue Chip Indicator",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Blue Chip Swap",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Blue Collar",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Blue Collar Trader",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Blue List",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Blue Month",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Blue Ocean",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Blue Sheets",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Blue Sky Laws",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Blue-Chip Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Blue-Chip Stock",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "BMD \\(Bermudian Dollar\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "BND \\(Brunei Dollar\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Board Broker",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Board Broker System",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Board Certified In Estate Planning - BCE",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Board Lot",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Board of Directors \\(B of D\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Board of Governors",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Board of Trustees",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Boardroom",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Boat Owners' Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "BOB \\(Bolivian Boliviano\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "BOBL Futures Contract",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bobtail Liability",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Body of Knowledge - BOK",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Boehner Bill",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bogey",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "BOGO Loan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Boil The Ocean",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Boiler And Machinery \\(BM\\) Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Boiler Room",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Boilerplate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bollinger Band®",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bombay Stock Exchange \\(BSE\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bon Voyage Bonus",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bona Fide Error",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bona Fide Foreign Resident",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bona Vacantia",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bond Anticipation Note - BAN",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bond Attorney",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bond Bank",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bond Broker",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bond Buyer 11",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bond Buyer 20",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bond Buyer Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bond Circular",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bond Covenant",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bond Crowd",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bond Discount",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bond Equity Earnings Yield Ratio - BEER",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bond Equivalent Yield - BEY",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bond ETF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bond Floor",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bond for Bond Lending",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bond Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bond Futures",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bond Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bond Ladder",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bond Laddering",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bond Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bond Market Association \\(BMA\\) Swap",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bond Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bond Power",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bond Purchase Agreement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bond Quote",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bond Rating",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bond Rating Agencies",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bond Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bond Resolution",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bond Swap",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bond Trustee",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bond Valuation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bond Violation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bond Washing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bond Yield",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bonded Bronze",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bondholder",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Boneyard",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bonferroni Test",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bonhams",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bonus",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bonus Depreciation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bonus Issue",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Book",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Book Balance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Book Building",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Book Closure",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Book Runner",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Book To Ship Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Book Transfer",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Book Value",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Book Value Of Equity Per Share - BVPS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Book Value Per Common Share",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Book Value Reduction",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Book-Entry Securities",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Book-to-Bill Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Book-to-Market Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bookie",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Booking the Basis",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bookout",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Boolean Algebra",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Boom",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Boom And Bust Cycle",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Boom Coverage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Boomer Effect \\(Baby Boomer Factor\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Boomerang",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Boomernomics",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Boomlet",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Boon",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Booster Shot",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Boot",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Booth School of Business",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bootstrap",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bootstrapping",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Border Adjustment Tax",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bordereau",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Borderline Risk \\(Insurance\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bornhuetter-Ferguson Technique",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Borrowed Capital",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Borrowed Servant Rule",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Borrowing Base",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Borrowing Power Of Securities",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Boston Equities Exchange - BEX",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Boston Options Exchange - BOX",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Boston Snow Indicator",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Boston Stock Exchange \\(BSE\\) .B",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Boston University School Of Management",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Both-To-Blame Collision Clause",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Botnet",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bottleneck",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bottom",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bottom Fisher",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bottom Fishing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bottom Line",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bottom-Dollar Scam",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bottom-Up Investing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bottomry",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bought Deal",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bounced Check",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Boundary Conditions",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bounty",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bounty Hunter \\(ICO\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bounty Programs \\(ICO\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bourse",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Boutique",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bow Tie Loan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bowie Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Box Size",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Box Spread",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Box-Jenkins Model",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Box-Top Order",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "BP Oil Spill",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bpifrance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Brace Gatarek Musiela Model - BGM",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bracket Creep",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bracketed Buy Order",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bracketed Sell Order",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Brad Anderson",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Brady Bonds",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Brain Drain",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Branch Accounting",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Branch Automation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Branch Banking",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Branch Manager",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Branch Office",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Brand",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Brand Awareness",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Brand Equity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Brand Extension",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Brand Identity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Brand Loyalty",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Brand Management",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Brand Personality",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Brand Piracy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Brand Potential Index \\(BPI\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Brand Recognition",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Brazil ETF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Brazil",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Russia",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "India and China \\(BRIC\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Brazil",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Russia",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "India",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "China And South Africa \\(BRICS\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bre-X Minerals Ltd.",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Breach of Contract",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Breadth Indicator",
+      "FINTERM": "FINTERM"
+    }
+  ]
+}

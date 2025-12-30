@@ -1,0 +1,4011 @@
+{
+  "metadata": {
+    "chunk_index": 5,
+    "total_chunks": 16,
+    "chunk_size": 1000,
+    "total_records": 15884,
+    "created_time": "2025-12-30T21:13:59.824795"
+  },
+  "data": [
+    {
+      "A": "Cushion Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cushion Theory",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CUSIP Number",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Custodial Account",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Custodial Agreement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Custodial Care",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Custodial Receipt",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Custodian",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Custody-Only Trading",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Custom Adjustable Rate Debt Structure - CARDS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Customer",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Customer Information File \\(CIF\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Customer Relationship Management - CRM",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Customer Service",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Customer To Customer \\(C2C\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Customer Type Indicator Codes - CTI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Customer's Loan Consent",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Customer-Driven Pricing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "D-Mark \\(Deutsche Mark\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "DAGMAR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Daily Average Revenue Trades - DARTs",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Daily Chart",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Daily Cut-Off",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Daily Factor",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Daily Money Manager - DMM",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Daily Trading Limit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Daisy Chain",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dalal Street",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dalian Commodities Exchange",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dangerous Asset",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dangling Debit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Daniel Kahneman",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Daniel L. McFadden",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Daniel P. Amos",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dark Cloud Cover",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dark Money",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dark Pool",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dark Pool Liquidity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dark Wallet",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dark Web",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Darknet Market \\(Cryptomarket\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Darvas Box Theory",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dash",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dash to Trash",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Data Analytics",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Data Anonymization",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Data Breach",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Data Exhaust",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Data Loss",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Data Migration",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Data Mining",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Data On-Boarding",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Data Protection Officer \\(DPO\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Data Science",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Data Smoothing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Data Warehousing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Data-Directed Decision Making",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Date Certain",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dated Date",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "David Dreman",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "David Einhorn",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "David F. D'Alessandro",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "David Hasselhoff Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "David Koch",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "David M. Cote",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "David Ricardo",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "David Tepper",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "David W. Dorman",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Davos Man/Davos Woman",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Davos World Economic Forum",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dawn Raid",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "DAX",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Day Cycle",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Day Loan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Day Order",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Day Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Day Rate \\(Oil Drilling\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Day Trader",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Day-Around Order",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Day-Count Convention",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Daylight Overdraft",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dayrate Volatility",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Days Payable Outstanding - DPO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Days Sales Of Inventory - DSI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Days Sales Outstanding - DSO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Days To Cover",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Days Working Capital",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "DB\\(k\\) Plan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "De Jure Corporation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "De Minimis Tax Rule",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "De Novo Judicial Review",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "De-Anonymization",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "De-Escalation Clause",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "De-hedge",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "De-Merger",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dead Cat Bounce",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dead Hand Provision",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dead Money",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Deadbeat",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Deadweight Loss",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Deadweight Loss Of Taxation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Deal Blotter",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Deal Breaker",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Deal Flow",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Deal Slip",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Deal Ticket",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dealer",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dealer Bank",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dealer Financing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dealer Incentive",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dealer Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dealer Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dealer-Median Prepayment Speed",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dealing Desk",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dean Analytic Schedule",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dear Money",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Death Benefit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Death Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Death By A Thousand Cuts",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Death Cross",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Death Knell Stocks",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Death Master File \\(DMF\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Death Put",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Death Spiral",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Death Star IPO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Death Taxes",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Death Valley Curve",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Debasement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Debenture",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Debenture Redemption Reserve",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Debit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Debit Balance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Debit Card",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Debit Memorandum",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Debit Note",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Debit Spread",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Debit Ticket",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Debris Removal Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Debt",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Debt Accordions",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Debt Assignment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Debt Avalanche",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Debt Bomb",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Debt Buyer",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Debt Cancellation Contract \\(DCC\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Debt Ceiling",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Debt Collector",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Debt Consolidation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Debt Deflation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Debt Discharge",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Debt Exchangeable for Common Stock - DECS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Debt Fatigue",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Debt Financing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Debt For Bond Swap",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Debt Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Debt Instrument",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Debt Issue",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Debt Limitation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Debt Load",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Debt Loading",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Debt Overhang",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Debt Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Debt Relief",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Debt Rescheduling",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Debt Restructuring",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Debt Restructuring Fraud",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Debt Security",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Debt Service",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Debt Signaling",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Debt Snowball",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Debt Tender Offer",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Debt-Adjusted Cash Flow - DACF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Debt-Service Coverage Ratio \\(DSCR\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Debt-To-Capital Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Debt-To-GDP Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Debt-To-Income Ratio - DTI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Debt-To-Limit Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Debt/EBITDA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Debt/Equity Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Debt/Equity Swap",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Debtonation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Debtor",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Debtor in Possession \\(DIP\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Debtor Nation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Debtor-in-Possession Financing \\(DIP Financing\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Decabillionaire",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Decamillionaire",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Deceased Account",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Deceased Alert",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Decedent",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Decentralized Applications or dApps",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Decentralized Dark Pool Trading Platforms",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Decentralized Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Decile",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Decimal Trading",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Decimalization",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Decision Analysis - DA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Decision Support System - DSS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Decision Theory",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Decision Tree",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Deck",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Declaration Date",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Declaration of Conformity \\(DoC\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Declaration Of Trust",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Declaratory Judgment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Decline",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Decline Curve",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Declining Balance Method",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Declining Industry",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Decoupling",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Decreasing Term Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Decred \\(DCR\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Decree Of Foreclosure And Sale",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dedicated Portfolio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dedicated Short Bias",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dedication Strategy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Deductible",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Deduction",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Deed",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Deed in Lieu of Foreclosure",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Deed Of Reconveyance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Deed of Release",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Deed of Surrender",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Deep Assortment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Deep Discount Broker",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Deep In The Money",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Deep Learning",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Deep Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Deep Out Of The Money",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Deep Web",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Deep-Discount Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Deer Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Defalcation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Defamation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Default",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Default Judgment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Default Model",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Default Premium",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Default Probability",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Default Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Default Risk",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Defeasance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Defeasance Clause",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Defeasance Process",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Defeased Securities",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Defect Of Record",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Defective Title",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Defensive Acquisition",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Defensive Buy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Defensive Company",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Defensive Interval Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Defensive Investment Strategy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Defensive Stock",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Deferment Period",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Deferred Account",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Deferred Acquisition Costs \\(DAC\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Deferred Annuity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Deferred Availability",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Deferred Billing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Deferred Charge",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Deferred Compensation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Deferred Credit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Deferred Equity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Deferred Gain On Sale Of Home",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Deferred Income Tax",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Deferred Interest",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Deferred Interest Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Deferred Interest Mortgage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Deferred Load",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Deferred Long-Term Liability Charges",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Deferred Month",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Deferred Option Month",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Deferred Payment Annuity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Deferred Payment Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Deferred Profit Sharing Plan \\(DPSP\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Deferred Revenue",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Deferred Share",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Deferred Tax Asset",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Deferred Tax Liability",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Deficiency",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Deficiency Agreement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Deficiency Balance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Deficiency Judgment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Deficiency Letter",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Deficit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Deficit Hawk",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Deficit Net Worth",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Deficit Spending",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Deficit Spending Unit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Defined Portfolio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Defined-Benefit Plan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Defined-Contribution Plan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Definitive Securities",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Deflation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Deflationary Spiral",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Defunct",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Degearing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Degree Of Combined Leverage - DCL",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Degree of Financial Leverage - DFL",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Degree Of Operating Leverage - DOL",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Degree Of Relative Liquidity - DRL",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Degrees of Freedom",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Del Credere Agency",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Delaware Corporation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Delay In Completion Coverage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Delayed Annuity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Delayed Disbursement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Delayed Draw Term Loan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Delayed Perpetuity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Delayed Rate Setting Swap",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Deleverage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Deleveraged Floater",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Delinquency Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Delinquent",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Delinquent Account",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Delinquent Mortgage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Delisting",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Deliverable Grades",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Deliverables",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Delivered At Frontier - DAF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Delivered At Place \\(DAP\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Delivered Duty Paid - DDP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Delivered Duty Unpaid - DDU",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Delivered Ex Quay - DEQ",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Delivered Ex Ship - DES",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Delivery",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Delivery Date",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Delivery Instrument",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Delivery Month",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Delivery Notice",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Delivery Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Delivery Point",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Delivery Price",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Delivery Risk",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Delivery Versus Payment \\(DVP\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Delphi Method",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Delta",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Delta Hedging",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Delta Neutral",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Delta-Gamma Hedging",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Demand",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Demand Curve",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Demand Deposit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Demand Draft",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Demand Elasticity/Elasticity of Demand",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Demand For Labor",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Demand Guarantee",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Demand Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Demand Letter",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Demand Note",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Demand Schedule",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Demand Shock",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Demand Theory",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Demand-Pull Inflation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "DeMarker Indicator",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dematerialization \\(DEMAT\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Demo Account",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Demographic Dividend",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Demographics",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Demolition Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Demonetization",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Demurrage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Demutualization",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Denationalization",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Denial Of Service Attack \\(DoS\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Denomination",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Department of Commerce",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Department Of Labor \\(DOL\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Departmental Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Departugal",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dependency Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dependent",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dependent Care Benefits",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dependent Care Credit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dependent Care Flexible Spending Account \\(FSA\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Depletion",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Deposit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Deposit Broker",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Deposit In Transit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Deposit Insurance Fund \\(DIF\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Deposit Interest Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Deposit Multiplier",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Deposit Slip",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Deposit/Withdrawal At Custodian - DWAC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Depositary Receipt",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Deposition",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Depository",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Depository Institutions Act of 1982",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Depository Institutions Deregulation Committee – DIDC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Depository Transfer Check",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Depository Trust & Clearing Corporation \\(DTCC\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Depository Trust Company - DTC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Depository Trust Company IPO Tracking System",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Depreciable Property",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Depreciated Cost",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Depreciation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Depreciation Recapture",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Depreciation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Depletion and Amortization – DD&A",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Depressed",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Depression",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Deprivatization",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Depth",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Depth of Market \\(DOM\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Deregulation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Derivative",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Derivative Oscillator",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Derivative Product Company - DPC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Derivatives Time Bomb",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Derivatives Transaction Execution Facility - DTEF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Derived Demand",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Derived Investment Value \\(DIV\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Derogatory Information",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Descending Channel",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Descending Tops",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Descending Triangle",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Descriptive Analytics",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Descriptive Billing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Descriptive Statement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Descriptive Statistics",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Design Patent",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Designated Beneficiary",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Designated Market Maker \\(DMM\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Designated Order Turnaround - DOT \\(SuperDOT\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Designated Roth Account",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Desk Trader",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Destructive Creation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Detachable Warrant",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Detariffing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Detection Risk",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Detective Control",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Determination Letter",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Detrend",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Detrended Price Oscillator \\(DPO\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Deutsche Aktien Xchange 30 - DAX 30",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Deutscher Aktienindex 100 - DAX 100",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Deutschmark",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Devaluation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Developed Economy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Developed Premium",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Developed To Net Premiums Earned",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Development Economics",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Development Stage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Development To Policyholder Surplus",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Development Well",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Devolvement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dhaka Stock Exchange \\(DSE\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Diagonal Spread",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dial-Up Card Reader",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dialing and Smiling",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Diamond Top Formation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Diamonds",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Difference In Conditions \\(DIC\\) Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Differential",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Difficulty \\(Cryptocurrencies\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Difficulty Bomb",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Diffusion Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Diffusion Of Innovations Theory",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Digested Security",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "DigiCash",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Digital Asset Framework",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Digital C-Type Print",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Digital Copy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Digital Currency",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Digital Currency Exchanger \\(DCE\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Digital Gold Currency \\(DGC\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Digital Immigrant",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Digital Insurance Concierge",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Digital Marketing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Digital Money",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Digital Native",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Digital Nomad",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Digital Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Digital Transaction",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Digital Transaction Management \\(DTM\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Digital Wallet",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Digits Deleted",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Diluted Earnings Per Share - Diluted EPS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Diluted Founders",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Diluted Normalized Earnings Per Share",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dilution",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dilution Protection",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dilutive Acquisition",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dim Sum Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Diner's Dilemma",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Direct Access Trading - DAT",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Direct Bidder",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Direct Consolidation Loan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Direct Cost",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Direct Deposit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Direct Investment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Direct Mail",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Direct Market Access - DMA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Direct Marketing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Direct Method",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Direct Participation Program \\(DPP\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Direct Premiums Written",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Direct Public Offering - DPO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Direct Quote",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Direct Repurchase",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Direct Rollover",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Direct Stock Purchase Plan \\(DSPP\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Direct Tax",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Direct to Consumer Advertising \\(DTC Advertising\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Direct Transfer",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Direct Writer",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Direct-Access Broker",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Directed Order",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Directional Drilling",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Directional Movement Index - DMI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Directional Trading",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Director Rotation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Directorate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Directors And Officers Liability Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dirks Test",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dirty Float",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dirty Price",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dirty Stock",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Disability Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Disability Insurance Trust Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Disability-Income \\(DI\\) Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Disaffirmance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Disaster Loss",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Disaster Recovery Site",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Disaster Relief Act",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Disbursement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Discharge In Bankruptcy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Disclaim",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Disclaimer Trust",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Disclosable Event",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Disclosure",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Disclosure of Tax Avoidance Schemes \\(DOTAS\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Disclosure Statement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Discontinued Operations",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Discount",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Discount Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Discount House",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Discount Margin - DM",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Discount Note",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Discount Points",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Discount Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Discount Spread",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Discount to Net Asset Value",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Discount Window",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Discount Yield",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Discounted After-Tax Cash Flow",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Discounted Cash Flow \\(DCF\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Discounted Future Earnings",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Discounted Payback Period",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Discounted Payoff",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Discounted Stop-Loss Cover",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Discounting",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Discounting Mechanism",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Discounts For Lack Of Marketability - DLOM",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Discouraged Worker",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Discover Card",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Discovery Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Discovery Cover",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Discovery Value Accounting",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Discrete Compounding",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Discrete Distribution",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Discretionary Account",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Discretionary ARM",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Discretionary Beneficiary",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Discretionary Cash Flow",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Discretionary Expense",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Discretionary Income",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Discretionary Investment Management",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Discretionary Order",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Discriminating Monopoly",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Discussion Memorandum",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Disease Management Program",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Diseconomies of Scale",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Disequilibrium",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Disgorgement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Disguised Unemployment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dishonor",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Disinflation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Disintermediary",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Disintermediation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Disinvestment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dismal Science",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Disparity Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dispersion",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Displaced Moving Average",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Display Book",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Disposable Income",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Disposition",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Disqualifying Income",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Disruptive Innovation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Disruptive Technology",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dissaving",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dissenters' Rights",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Distinct Business Entity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Distress Cost",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Distress Price",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Distress Termination",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Distressed Borrower",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Distressed Sale",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Distressed Securities",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Distributable Net Income - DNI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Distributed Applications \\(DApps\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Distributed Ledger Technology",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Distributed Ledgers",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Distributing Syndicate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Distribution",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Distribution Channel",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Distribution Clause",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Distribution In Kind",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Distribution Management",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Distribution Network",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Distribution Reinvestment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Distribution Stock",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Distribution Waterfall",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Distribution Yield",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Divergence",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Diversification",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Diversification Acquisition",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Diversified Carry Basket",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Diversified Common Stock Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Diversified Company",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Diversified Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Diversity Score",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Divestiture",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Divestment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dividend",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dividend Arbitrage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dividend Aristocrat",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dividend Capture",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dividend Clawback",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dividend Clientele",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dividend Discount Model - DDM",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dividend Drag",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dividend Enhanced Convertible Stock - DECS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dividend ETF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dividend Exclusion",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dividend Frequency",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dividend Growth Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dividend Imputation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dividend Irrelevance Theory",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dividend Payout Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dividend Per Share - DPS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dividend Policy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dividend Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dividend Recapitalization",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dividend Reinvestment Plan - DRIP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dividend Rollover Plan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dividend Selling",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dividend Signaling",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dividend Tax Credit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dividend Yield",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dividend-Adjusted Return",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dividends Received Deduction - DRD",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Division Of Corporation Finance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Division Of Enforcement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Division of Investment Management",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Division Of Reserve Bank Operations And Payment Systems – RBOPS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Diworsification",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "DJF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "DKK \\(Danish Krone\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Do It Right The First Time - DRIFT",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Do Not Increase - DNI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Do Not Reduce \\(DNR\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Do-It-Yourself \\(DIY\\) Investing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Do-Over Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Doctor Copper",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Doctrine Of Utmost Good Faith",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Documentary Collection",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dodd-Frank Wall Street Reform and Consumer Protection Act",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dog",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dog And Pony Show",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dog Eat Dog",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dogecoin",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dogs of the Dow",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Doing the Reverse Desk",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Doji",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dojima Rice Exchange",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dollar Auction",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dollar Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dollar Bond Index-Linked Securities - Dollar BILS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dollar Bull",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dollar Drain",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dollar Duration",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dollar Price",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dollar Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dollar Roll",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dollar Shortage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dollar Volume Liquidity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dollar-Bear",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dollar-Cost Averaging \\(DCA\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dollar-Value LIFO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dollarization",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Domestic Box Office Receipt \\(DBOR\\) Futures Contracts",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Domestic Corporate Goods Price Index Japan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Domestic Corporation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Domestic Production Activities Deduction",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Domestic Relations Order \\(DRO\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Domicile",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dominican Republic-Central America Free Trade Area \\(CAFTA-DR\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Don't Know - DK",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Donation-Based Crowd Funding",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Donchian Channels",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Donee Beneficiary",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dongle",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Donor Advised Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Doomsday Call",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Door Crasher",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Doorbuster",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "DOP \\(Dominican Peso\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dormancy Fee",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dormant Account",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dotcom",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dotcom Bubble",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Double Advantage Safe Harbor 401\\(k\\) - DASH 401\\(k\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Double Barreled",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Double Barrier Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Double Bottom",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Double Declining Balance Depreciation Method \\(DDB\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Double Dipping",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Double Entry",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Double Exempt",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Double Exponential Moving Average - DEMA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Double Gearing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Double Gold ETF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Double Hedging",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Double Irish With A Dutch Sandwich",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Double Leverage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Double Net Lease",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Double No-Touch Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Double One-Touch Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Double Taxation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Double Taxing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Double Top",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Double Top and Bottom",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Double Up",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Double Witching",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Double-Cycle Billing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Double-Dip Recession",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Double-Spending",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Doubling Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Doubtful Loan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Douglas Amendment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Douglas R. Conant",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Douglass C. North",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dove",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dow 30",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dow Divisor",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dow Jones 65 Composite Average",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dow Jones AIG Commodity Index \\(DJ-AIGCI\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dow Jones Asian Titans 50 Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dow Jones BRIC 50 Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dow Jones Global Titans 50 Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dow Jones Industrial Average \\(DJIA\\) Yield",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dow Jones Industrial Average - DJIA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dow Jones STOXX 50",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dow Jones STOXX Sustainability Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dow Jones Sustainability North America Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dow Jones Sustainability United States Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dow Jones Sustainability World Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dow Jones Transportation Average \\(DJTA\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dow Jones U.S. Total Market Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dow Jones Utility Average - DJUA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dow Jones Wilshire Large-Cap Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dow Jones Wilshire Mid-Cap Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dow Jones Wilshire Small-Cap Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dow Theory",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dower",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Down Payment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Down Round",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Down Transition Probability",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Down Volume",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Down-and-In Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Down-and-Out Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Down-Market Capture Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Downgrade",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "DownREIT",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Downshifting",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Downside",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Downside Deviation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Downside Protection",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Downside Risk",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Downside Tasuki Gap",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Downsizing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Downstream",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Downstream Guarantee",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Downswing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Downtick",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Downtick Volume",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Downtrend",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Doxing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Drag-Along Rights",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Draghi Effect",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dragon Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dragonfly Doji",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dram Shop Laws",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Drawback",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Drawdown",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Drawdown Percentage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Drawee",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Drawing Account",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dread Disease Rider",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Drill-Bit Stock",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Drilling Mud",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Drip Feed",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Drip Marketing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Drip Pricing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Drive-By Deal",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Driver",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Drop",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Drop Dead Date",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Drop Dead Fee",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Drop Lock",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Drought Sale",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Drug",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dry Bulk Commodity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dry Closing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dry Hole",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dry Loan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dry Powder",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "E",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "e-CBOT",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "E-Meeting",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "E-Micro Forex Futures",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "E-Mini",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "E. Linn Draper Jr.",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Each Way",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "EAFE Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "EAGLES Investing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Early Adopter",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Early Amortization",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Early Exercise",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Early Majority",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Early Warning Tests",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Early Withdrawal",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Earmarking",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Earned Income",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Earned Income Credit - EIC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Earned Premium",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Earnest Money",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Earning Assets",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Earning Potential",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Earning The Points",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Earnings",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Earnings Allowance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Earnings Announcement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Earnings Before Interest & Tax - EBIT",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Earnings Before Interest After Taxes - EBIAT",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Earnings Before Interest",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Depreciation and Amortization - EBIDA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Earnings Before Interest",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Depreciation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Amortization and Exploration - EBIDAX",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Earnings Before Interest",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tax and Depreciation - EBITD",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Earnings Before Interest",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tax",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Amortization And Exceptional Items - EBITAE",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Earnings Before Interest",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Taxes",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Depreciation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Amortization And Special Losses - EBITDAL",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Earnings Before Interest",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Taxes",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Depreciation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Depletion",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Amortization and Exploration Expenses - EBITDAX",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Earnings Before Tax \\(EBT\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Earnings Call",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Earnings Credit Rate \\(ECR\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Earnings Estimate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Earnings Management",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Earnings Momentum",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Earnings Multiplier",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Earnings Per Share - EPS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Earnings Power",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Earnings Power Value - EPV",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Earnings Recast",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Earnings Season",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Earnings Stripping",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Earnings Surprise",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Earnings Withholding Order",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Earnings Yield",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Earnout",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ease Of Movement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Easement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Easement In Gross",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Easy Money",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Easy-To-Borrow List",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Eat Well",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sleep Well",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Eat Your Own Dog Food",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Eating Someone's Lunch",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Eating Stock",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Eavesdropping Attack",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "EBIT/EV Multiple",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "EBITA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "EBITDA - Earnings Before Interest",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Taxes",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Depreciation and Amortization",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "EBITDA Margin",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "EBITDA To Fixed Charges",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "EBITDA To Sales Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "EBITDA-To-Interest Coverage Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "EBITDA/EV Multiple",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "EBITDAR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "EBITDARM",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "eCash",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ECB Announcement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Echo Bubble",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Eclectic Paradigm",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ECN Broker",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Eco-Communalism",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Econometrician",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Econometrics",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Economic And Social Stabilization Fund - Chile",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Economic Blight",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Economic Calendar",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Economic Capital",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Economic Collapse",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Economic Conditions",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Economic Cycle",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Economic Depreciation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Economic Derivative",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Economic Efficiency",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Economic Equilibrium",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Economic Espionage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Economic Exposure",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Economic Forecasting",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Economic Growth",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Economic Growth And Tax Relief Reconciliation Act of 2001 - EGTRRA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Economic Growth Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Economic Indicator",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Economic Integration",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Economic Justice",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Economic Life",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Economic Man",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Economic Moat",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Economic Network",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Economic Order Quantity - EOQ",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Economic Profit \\(Or Loss\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Economic Recovery",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Economic Recovery Tax Act Of 1981 - ERTA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Economic Refugee",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Economic Rent",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Economic Secession",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Economic Shock",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Economic Spread",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Economic Stimulus",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Economic Think Tank",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Economic Tsunami",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Economic Value",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Economic Value Added - EVA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Economic Value Of Equity - EVE",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Economics",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Economies of Scale",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Economies of Scope",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Economist",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Economist Intelligence Unit - EIU",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Economy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "EDGAR Public Dissemination Service \\(PDS\\) System",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Edge Act Corporation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Edgeworth Price Cycle",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "EDGX",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Edmund S. Phelps",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Edouard Michelin",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "EdTech",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Education Credit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Education IRA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Education Loan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Educator Expenses Deduction",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Edward C. Prescott",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Effective Annual Interest Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Effective Date",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Effective Debt",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Effective Duration",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Effective Gross Income - EGI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Effective Interest Method",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Effective Net Worth",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Effective Tax Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Effective Yield",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Effects Test",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Efficiency",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Efficiency Principle",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Efficiency Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Efficiency Variance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Efficient Frontier",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Efficient Market Hypothesis - EMH",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Egalitarianism",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Egan-Jones Rating Company",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "EGP \\(Egyptian Pound\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "EIA Natural Gas Report",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "EIA Petroleum Status Report",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "eIDV \\(Electronic Identity Verification\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Eighthed",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Einhorn Effect",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Either-Way Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Elastic",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Elasticity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Elder Care",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Elder Law",
+      "FINTERM": "FINTERM"
+    }
+  ]
+}

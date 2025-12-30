@@ -1,0 +1,4011 @@
+{
+  "metadata": {
+    "chunk_index": 11,
+    "total_chunks": 16,
+    "chunk_size": 1000,
+    "total_records": 15884,
+    "created_time": "2025-12-30T21:13:59.850869"
+  },
+  "data": [
+    {
+      "A": "Paper Money",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Paper Profit \\(Paper Loss\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Paper Trade",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Paper Wallet",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Par",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Par Value",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Par Yield Curve",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Parabolic Indicator",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Paradigm Shift",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Paradise Papers",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Paradox of Rationality",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Paradox Of Thrift",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Parallel Loan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Paraplanning",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Parasitic Advertising",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Parent Company",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pareto Analysis",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pareto Efficiency",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pareto Improvement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pareto Principle",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pari-Mutuel Revenues",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pari-passu",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Paris Agreement/COP21",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Paris Club",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Paris Hilton Stock Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Paris Pair",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Paris Stock Exchange",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Parity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Parity Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Parity Price",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Parity Product",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Parking",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Parking Violation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Parsonage Allowance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Partial Redemption",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Partial Release",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Partially Convertible Debenture \\(PCD\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Participating Convertible Preferred Share \\(PCP\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Participating Policy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Participating Preferred Stock",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Participation Mortgage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Participation Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Participatory Notes",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Partnership",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Party Wall",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pass-Through Certificate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pass-Through Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pass-Through Security",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Passbook Loan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Passive Activity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Passive Activity Loss Rules",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Passive ETF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Passive Foreign Investment Company - PFIC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Passive Income",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Passive Investing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Passive Loss",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Passive Management",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Passporting",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Past Due",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Past Due Balance Method",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Past Service",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Patent",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Patent Agent",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Patent Attorney",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Patent Cliff",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Patent Pending",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Patent Reexamination",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Patent Share",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Patent Troll",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "PATH Act",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Path Dependency",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Path Dependent Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Path To Profitability \\(P2P\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pathfinder Prospectus",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Patrick J. Moore",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Patronage Dividend",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pattern",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pattern Day Trader",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Paul Krugman",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Paul Samuelson",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pay As You Earn \\(PAYE\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pay Czar",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pay Czar Clause",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pay To Bearer",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pay to Order",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pay Yourself First",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pay-As-You-Go Pension Plan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pay/Collect",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Payable On Death - POD",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Payable Through Draft",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Payback Period",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Paycation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Paycheck to Paycheck",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Payday Loan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Paydown",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Paydown Factor",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Payee",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Payer",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Paying Agent",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Payment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Payment Date",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Payment For Order Flow",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Payment Gateway",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Payment Option ARM",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Payment Option ARM Minimum Payment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Payment Protection Plan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Payment Shock",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Payment-In-Kind - PIK",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Payment-In-Kind Bonds",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Payoff Statement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Payout",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Payout Phase",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Payout Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "PayPal",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Payroll",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Payroll Card",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Payroll Deduction Plan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Payroll Tax",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Payza",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "PCI Compliance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "PDCA Cycle",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Peace Dividend",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Peak",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Peak Debt",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Peak Globalization",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Peak Oil",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Peak Pricing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Peak Stuff",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Peak-to-Valley Drawdown",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pearson Coefficient",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Peer Group",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Peer Perform",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Peer Review",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Peer-to-Peer \\(P2P\\) Economy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Peer-to-Peer \\(P2P\\) Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Peer-to-Peer \\(P2P\\) Service",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Peer-To-Peer \\(Virtual Currency\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Peer-To-Peer Lending \\(P2P\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Peercoin",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "PEG Payback Period",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pegging",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pell Grant",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "PEN \\(Peruvian Nuevo Sol\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "PEN \\(Peruvian Sol\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Penalty Bid",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Penalty Repricing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pending Home Sales Index \\(PHSI\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Penetration Pricing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pennant",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Penny Stock",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Penny Stock Reform Act",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pension Adjustment - PA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pension Adjustment Reversal - PAR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pension Benefit Guaranty Corporation - PBGC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pension Maximization",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pension Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pension Pillar",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pension Plan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pension Plan Administrator",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pension Protection Act of 2006 - PPA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pension Risk Transfer",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pension Shortfall",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pensionable Service",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pent Up Demand",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pentamillionaire",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "People Poison Pill",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "People's Bank of China \\(PBOC\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Per Capita",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Per Capita GDP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Per Diem Interest",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Per Diem Payments",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Per Share Basis",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Per Stirpes",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Per Transaction Fees",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Perceived Value",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Percentage Change",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Percentage Depletion",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Percentage Lease",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Percentage Of Completion Method",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Percentage Price Oscillator - PPO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Perfect Competition",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Perfect Hedge",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Perfect Title",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Perfected Lien",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Performance Appraisal",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Performance Audit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Performance Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Performance Bonus",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Performance Budget",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Performance Drag",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Performance Fee",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Performance Index Paper \\(PIP\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Performance Management",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Performance Shares",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Performance-Based Compensation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Performance-Based Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Peri-Retirement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Period Certain",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Period Of Indemnity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Periodic Interest Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Periodic Interest Rate Cap",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Periodic Inventory",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Periodic Payment Plan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Periodic Payment Plan Certificate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Perjury",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Perkins Loan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "PerksCoin",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Permanent Capital Vehicle - PCV",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Permanent Current Asset",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Permanent Income Hypothesis",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Permanent Life Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Permanent Loan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Permanent Open Market Operations \\(POMO\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Permanent Portfolio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Permanent Wyoming Mineral Trust Fund - PWMTF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Permanently Restricted Assets",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Permissible Non-Bank Activities",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Permission Marketing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Permissioned Blockchains",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Permitted Currency",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Permutation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Perpetual Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Perpetual Inventory",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Perpetual Option - XPO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Perpetual Preferred Stock",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Perpetual Subordinated Loan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Perpetuity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Perseroan Terbatas \\(PT\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Personal Consumption Expenditures - PCE",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Personal Equity Plan \\(PEP\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Personal Exemption",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Personal Finance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Personal Financial Advisor",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Personal Financial Specialist - PFS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Personal Financial Statement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Personal Guarantee",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Personal Identification Number \\(PIN\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Personal Income",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Personal Income And Outlays",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Personal Injury Protection - PIP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Personal Interest",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Personal Lines Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Personal Property",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Personal Property Securities Register \\(PPSR\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Personal Representative",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Personal Service Corporation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Personal Spending Plan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Personal Trust",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Personal Use Property",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Personal-Service Activity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Personally Identifiable Information \\(PII\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "PERT Chart",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "PEST Analysis",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pet Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Peter Lynch",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Peter Pan Syndrome",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Peter Principle",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Peter R. Dolan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Petition",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Petro \\(Cryptocurrency\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Petro Gold",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Petrodollars",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Petroleum",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Petty Cash",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pfandbriefe",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "PGK",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "PGK \\(Papua New Guinea Kina\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Phantom Gain",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Phantom Income",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Phantom Stock Plan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pharmaceutical Industry ETF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pharmacology",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pharmacovigilance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Phase 1",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Phase 2",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Phase 3",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Phase 4",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Phase Out",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Phased Retirement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Phases Of Retirement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Phenotype",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Phi Ellipses",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Phi-Ellipse",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Phil Condit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Philadelphia Fed Survey",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Philadelphia Federal Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Philadelphia Semiconductor Index \\(SOX\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Philadelphia Stock Exchange - PHLX",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Philanthropy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Philip Fisher",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Philippe Citerne",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Phillips",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Phillips Curve",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Phishing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "PHLX Housing Sector Index - HGX",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Phoenix Dollars",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "PHP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "PHP \\(Philippine Peso\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Physical Asset",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Physical Capital",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Physical Delivery",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Physical Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Physical-Presence Test",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pick-And-Shovel Play",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pick-Up Tax",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pickup",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Piecemeal Opinion",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Piercing Pattern",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pig",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Piggyback Mortgage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Piggyback Registration",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Piggyback Registration Rights",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Piggyback Warrants",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pigou Effect",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pigovian Tax",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "PIIGS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Piker",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pilot Fishing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "PIMCO \\(Pacific Investment Management Co.\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "PIN Cashing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pin Risk",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pink Sheets",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pink Slip",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pink Slip Party",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pinning the Strike",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Piotroski Score",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pip",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pip-Squeak Pop",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "PIPE Deal",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pipeline",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pipeline Theory",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pirate Bank",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pitchbook",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pivot",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pivot Point",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "PKR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "PKR \\(Pakistani Rupee\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Placed-In-Service",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Placement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Placement Agent",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Placement Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Plain Vanilla",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Plain Vanilla Card",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Plain Vanilla Swap",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Plaintiff",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Plan Participant",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Plan Sponsor",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Planned Amortization Class \\(PAC\\) Tranche",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Planned Obsolescence",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Planned Urban Development - PUD",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Plant Patent",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Platinum",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Platykurtic",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Platykurtosis",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Play",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Plaza Accord",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pledge Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pledged Asset",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pledging Requirement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "PLN",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "PLN \\(Polish Zloty\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Plottage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Plowback Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Plum",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Plunge Protection Team - PPT",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Plunge Team",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "PLUS Loan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Plus Tick",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Plutocracy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Plutonomy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pocket Listing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Point Balance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Point of Purchase - POP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Point Of Sale - POS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Point-And-Figure Chart",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Point-Of-Sale Terminal",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Point-of-Service Plan \\(POS\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Point-To-Point Encryption \\(P2PE\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Points",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Poison Pill",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Poison Put",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Poisson Distribution",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Polarized Fractal Efficiency - PFE",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Policy Loan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Policy Mix",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Policy Or Sales Illustration",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Policy Year Experience",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Policyholder Dividend Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Policyholder Surplus",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Political Action Committee / Super PAC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Political Arbitrage Activity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Political Economy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Political Futures",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Political Risk",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Political Risk Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Polynomial Trending",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ponzi Mania",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ponzi Scheme",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ponzimonium",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pool Factor",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pooled Cost Of Funds",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pooled Funds",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pooled Income Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pooled Internal Rate Of Return - PIRR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pooling-of-Interests",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Poop",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Poop And Scoop",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pop-Up Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pop-Up Retail",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Population",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Populous \\(Cryptocurrency\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pork Bellies",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pork Chop",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pork-Barrel Politics",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Portability",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Portable Alpha",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Portable Benefits",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Porter Diamond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Porter's 5 Forces",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Portfolio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Portfolio Entry",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Portfolio Income",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Portfolio Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Portfolio Investment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Portfolio Lender",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Portfolio Management",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Portfolio Manager",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Portfolio Margin",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Portfolio Plan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Portfolio Pumping",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Portfolio Reinsurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Portfolio Return",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Portfolio Runoff",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Portfolio Sale",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Portfolio Turnover",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Portfolio Variance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Portfolio Weight",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Position",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Position Limit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Position Sizing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Position Trader",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Positional Goods",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Positive Authorization",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Positive Butterfly",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Positive Carry",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Positive Confirmation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Positive Correlation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Positive Directional Indicator \\(+DI\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Positive Economics",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Positive Feedback",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Positive Pay",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Positive Volume Index \\(PVI\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Possessory Lien",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Possibility Of Failure \\(POF\\) Rates",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Possible Reserves",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Post Date",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Post-9/11 GI Bill",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Post-Modern Portfolio Theory - PMPT",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Post-Money Valuation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Post-Retirement Risk",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Post-Trade Processing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Postdated",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Posted Price",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Posterior Probability",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Postnuptial Agreement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pot",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pot Is Clean",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Potash",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Potcoin",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pound the Pavement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pour-Over Will",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Poverty",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Poverty Gap",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Poverty Trap",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Power Broker",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Power Center",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Power of Attorney",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Power of Attorney of Property",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Power of Sale",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Power Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Power-Distance Index - PDI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "PowerShares",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "PPI \\(Pixels Per Inch\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Prague Stock Exchange \\(PSE\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "PRAM Model",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pre-Approval",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pre-Arranged Trading",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pre-Depreciation Profit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pre-Disability Earnings",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pre-Encashable Deposit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pre-Existing Condition",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pre-Existing Condition Exclusion Period",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pre-Foreclosure",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pre-Funded Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pre-IPO Placement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pre-Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pre-Money Valuation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pre-Provision Operating Profit \\(PPOP\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pre-Qualification",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pre-Refunding Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pre-Settlement Risk",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pre-Syndicate Bid",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Preaudit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Precedent Transaction Analysis",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Precious Metals",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Precision Score",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Predator",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Predators' Ball",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Predatory Dumping",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Predatory Lending",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Predatory Pricing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Prediction Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Predictive Analytics",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Predictive Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Predictive Modeling",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Preemptive Right",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Preference Equity Redemption Cumulative Stock - PERCS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Preference Shares",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Preferred Auto Coverage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Preferred Creditor",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Preferred Debt",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Preferred Dividend",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Preferred Dividend Coverage Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Preferred Equity Redemption Stock - PERC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Preferred Habitat Theory",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Preferred Provider Organization \\(PPO\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Preferred Redeemable Increased Dividend Equity Security - PRIDES",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Preferred Stock",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Preferred Stock ETF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Preliminary Prospectus",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Premature Distribution",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Premining",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Premium",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Premium Adjustable Convertible Security - PEACS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Premium Balance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Premium Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Premium Income",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Premium Put Convertible",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Premium Raid",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Premium to Net Asset Value",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Premium to Surplus Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Prenuptial Agreement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Prepackaged Bankruptcy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Prepaid Cards Processor",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Prepaid Credit Card",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Prepaid Expense",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Prepaid Finance Charge",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Prepaid Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Prepaid Interest",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Prepaid Tuition Program",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Preparer Tax Identification Number - PTIN",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Prepayment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Prepayment Model",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Prepayment Penalty",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Prepayment Privilege",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Prepayment Risk",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Prepetition Liability",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Prescriptive Analytics",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Present Situation Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Present Value - PV",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Present Value Interest Factor - PVIF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Present Value Interest Factor Of Annuity - PVIFA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Present Value Of An Annuity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Presenteeism",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Preservation Of Capital",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Presidential Election Cycle Theory",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Press Conference",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Press Release",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pretax Contribution",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pretax Earnings",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pretax Operating Income - PTOI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pretax Profit Margin",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pretax Rate Of Return",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Preventive Services",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Previous Balance Method",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Previous Close",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Price Action",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Price Band",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Price Basing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Price By Volume Chart - PBV",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Price Ceiling",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Price Change",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Price Channel",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Price Continuity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Price Controls",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Price Creep",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Price Discovery",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Price Discrimination",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Price Efficiency",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Price Elasticity of Demand",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Price Fixing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Price Improvement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Price Inflation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Price Leadership",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Price Level",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Price Level Adjusted Mortgage \\(PLAM\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Price Level Targeting",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Price Maker",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Price Multiple",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Price Per Flowing Barrel",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Price Persistence",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Price Protection",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Price Ratchet",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Price Rate Of Change - ROC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Price Rigging",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Price Risk",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Price Scissors",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Price Sensitivity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Price Skimming",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Price Stickiness",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Price Swap Derivative",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Price Talk",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Price Target",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Price Tension",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Price to Free Cash Flow",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Price to Tangible Book Value - PTBV",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Price Transparency",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Price Value of a Basis Point - PVBP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Price War",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Price Zone Oscillator",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Price-Based Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Price-Cap Regulation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Price-Earnings Ratio - P/E Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Price-Earnings Relative",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Price-Taker",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Price-To-Book Ratio - P/B Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Price-To-Cash-Flow Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Price-To-Innovation-Adjusted Earnings",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Price-to-Rent Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Price-To-Research Ratio - PRR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Price-To-Sales Ratio - PSR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Price-Weighted Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Price/Earnings To Growth - PEG Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Price/Earnings to Growth and Dividend Yield - PEGY Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Price/Growth Flow",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Priced Out",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pricing Power",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Prima Facie",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Primary Account Holder",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Primary Account Number \\(PAN\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Primary Beneficiary",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Primary Business Purpose",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Primary Dealer",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Primary Dealer Credit Facility - PDCF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Primary Distribution",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Primary Earnings Per Share \\(EPS\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Primary Exchange",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Primary Instrument",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Primary Insurance Amount - PIA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Primary Listing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Primary Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Primary Mortgage Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Primary Offering",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Primary Recovery",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Primary Regulator",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Primary Reserves",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Prime",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Prime Bank",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Prime Borrower",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Prime Brokerage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Prime Conforming",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Prime Cost",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Prime Credit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Prime Of Prime - PoP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Prime Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Prime Underwriting Facility",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Primed",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Priming Loan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Principal",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Principal Exchange Rate Linked Security - PERL",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Principal Only Strips - PO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Principal Orders",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Principal Place of Business",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Principal Private Residence \\(Canada\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Principal Reduction",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Principal Residence",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Principal Shareholder",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Principal",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Interest",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Taxes",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Insurance \\(PITI\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Principal-Agent Problem",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Principal-Agent Relationship",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Principal-Protected Note - PPN",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Print",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Prior Acts Coverage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Prior Lien",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Prior Preferred Stock",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Prior Probability",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Priori Loss Estimates",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Prisoner's Dilemma",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Private Activity Bond - PAB",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Private Annuity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Private Banking",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Private Brand",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Private Buyer",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Private Carrier",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Private Company",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Private Conduit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Private Currency",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Private Equity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Private Equity Real Estate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Private Export Funding Corporation - PEFCO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Private Finance Initiative - PFI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Private Foundation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Private Good",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Private Investment Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Private Investment in Public Equity - PIPE",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Private Key",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Private Label Credit Card",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Private Letter Ruling - PLR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Private Placement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Private Purchase",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Private Purpose Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Private Sector",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Private Sector Adjustment Factor - PSAF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Private Securities Litigation Reform Act – PSLRA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Private-Passenger Auto Insurance Policyholder Risk Profile",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Privately Owned",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Privatization",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Privatizing Profits And Socializing Losses",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Privilege Dealer",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Privileged Communication",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Privity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Prize Indemnity Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pro Bono",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pro Forma",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pro-Forma Earnings",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pro-Forma Forecast",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pro-Forma Invoice",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pro-Rata",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pro-Rata Tranche",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pro-Tanto",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Probability Density Function - PDF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Probability Distribution",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Probable Cause",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Probable Maximum Loss \\(PML\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Probable Reserves",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Probate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Probate Court",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Problem Child",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Problem Loan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Problem Loan Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Process Value Analysis - PVA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Processing Date",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Procurement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Procyclic",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Produced Water",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Producer Price Index - PPI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Producer Surplus",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Product Differentiation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Product Family",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Product Life Cycle",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Product Lifecycle Management \\(PLM\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Product Line",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Product Placement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Product Portfolio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Product Recall",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Product Recall Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Production Cost",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Production Credit Association - PCA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Production Efficiency",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Production Externality",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Production Gap",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Production Per Share",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Production Possibility Frontier - PPF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Production Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Production Volume Variance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Productivity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Productivity And Costs",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Productize",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Professional Liability Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Professional Risk Manager - PRM",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Profit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Profit and Loss Statement \\(P&L\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Profit Before Tax - PBT",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Profit Center",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Profit Margin",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Profit Motive",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Profit Range",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Profit Taking",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Profit Target",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Profit Warning",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Profit-Sharing Plan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Profit-Volume \\(PV\\) Chart",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Profit/Loss Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Profitability Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Profitability Index Rule",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Profitability Ratios",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Profits Interest",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Program Manager",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Program Trading",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Progress Billings",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Progressive Tax",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Project Completion Restriction",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Project Finance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Project Management",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Project Notes",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Projected Benefit Obligation \\(PBO\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Promissory Estoppel",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Promissory Note",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Promoter",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Promotion",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Promotion Expense",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Promotional Budget",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Promotional CD Rate \\(Bonus CD Rate\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Proof",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Proof of Activity \\(Cryptocurrency\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Proof of Assignment \\(PoA\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Proof of Burn \\(Cryptocurrency\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Proof of Capacity \\(Cryptocurrency\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Proof of Charitable Contributions",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Proof Of Deposit - POD",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Proof of Elapsed Time \\(Cryptocurrency\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Proof of Funds \\(POF\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Proof of Stake \\(PoS\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Proof of Work",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Prop Shop",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Propco \\(Property Company\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Property",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Property Assessed Clean Energy \\(PACE\\) Loan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Property Derivative",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Property Dividend",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Property Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Property Inventory",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Property Lien",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Property Management",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Property Manager",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Property Rights",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Property Tax",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Property Tax Deduction",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Property",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Plant",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "and Equipment \\(PP&E\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Prophet's Reputation Management Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Proportional Consolidation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Proportional Spread",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Proportional Tax",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Proprietary Reverse Mortgage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Proprietary Technology",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Proprietary Trading",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Proration",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ProShares",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Prospect Theory",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Prospective Reinsurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Prospectus",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Protected Cell Company \\(PCC\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Protected Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Protectionism",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Protective Put",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Protective Stop",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Protest Divestment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Proved Reserves",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Proven Reserves",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Provident Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Provincial Parental Insurance Plan - PPIP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Provision",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Provision For Credit Losses - PCL",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Provisional Call Feature",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Provisional Income",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Provisional Notice Of Cancellation \\(PNOC\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Provisional Patent Application",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Proxy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Proxy Directive",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Proxy Fight",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Proxy Materials",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Proxy Statement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Q",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Q Ratio \\(Tobin's Q Ratio\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "QAR \\(Qatari Riyal\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Qatar Investment Authority - QIA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "QQQQ",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "QSEHRA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Qstick Indicator",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Qtum",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Quadrix",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Quadruple Witching",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Qualification Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Qualified Acquisition Cost",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Qualified Adoption Expenses - QAE",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Qualified Annuity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Qualified Appraisal",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Qualified Appraiser",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Qualified Automatic Contribution Arrangements \\(QACAs\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Qualified Charitable Organization",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Qualified Disclaimer",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Qualified Distribution",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Qualified Dividend",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Qualified Domestic Institutional Investor \\(QDII\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Qualified Domestic Relations Order \\(QDRO\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Qualified Electric Vehicle",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Qualified Eligible Participant \\(QEP\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Qualified Exchange Accommodation Arrangements",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Qualified Foreign Institutional Investor - QFII",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Qualified Higher Education Expense",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Qualified Institutional Buyer - QIB",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Qualified Institutional Placement - QIP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Qualified Joint and Survivor Annuity \\(QJSA\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Qualified Longevity Annuity Contract \\(QLAC\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Qualified Mortgage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Qualified Mortgage Insurance Premium \\(MIP\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Qualified Opinion",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Qualified Personal Residence Trust \\(QPRT\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Qualified Pre-Retirement Survivor Annuity - QPSA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Qualified Production Activities Income - QPAI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Qualified Professional Asset Manager - QPAM",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Qualified Reservist",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Qualified Retirement Plan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Qualified Retirement Savings Contribution Credit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Qualified Savings Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Qualified Small Business Stock \\(QSBS\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Qualified Special Representative Agreement - QSR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Qualified Terminable Interest Property \\(QTIP\\) Trust",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Qualified Trust",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Qualified Widow Or Widower",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Qualifying Annuity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Qualifying Disposition",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Qualifying Domestic Trust - QDOT",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Qualifying Event",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Qualifying Investment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Qualifying Ratios",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Qualifying Relative",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Qualifying Transaction",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Qualifying Widow/Widower",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Qualitative Analysis",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Quality Control",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Quality Control Chart",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Quality Management",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Quality Of Earnings",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Quality of Life",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Quality Spread Differential \\(QSD\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Quant Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Quantified Self",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Quantitative Analysis \\(QA\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Quantitative Easing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Quantitative Easing 2 – QE2",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Quantitative Trading",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Quantity Demanded",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Quantity Discount",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Quantity Supplied",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Quantity Theory of Money",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Quantity-Adjusting Option - Quanto Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Quanto Swap",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Quantum Computing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Quarter - Q1",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Q2",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Q3",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Q4",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Quarter On Quarter - QOQ",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Quarter Over Quarter - Q/Q",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Quarter-To-Date \\(QTD\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Quarterly Earnings Report",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Quarterly Income Debt Securities - QUIDS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Quarterly Income Preferred Securities - QUIPS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Quarterly Revenue Growth",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Quarterly Services Survey",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Quartile",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Quasi Contract",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Quasi-Public Corporation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Quasi-Reorganization",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Questioned Document Investigation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Queuing Theory",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Quick Assets",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Quick Liquidity Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Quick Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Quick Response \\(QR\\) Code",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Quick-Rinse Bankruptcy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Quid",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Quid Pro Quo",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Quid Pro Quo Contribution",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "R",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "R-Squared",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Rabbi Trust",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Race to the Bottom",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Racketeering",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Radio Frequency Identification \\(RFID\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Radner Equilibrium",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Rafael Miranda Robredo",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ragnar Frisch",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Raiden Network",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Raider",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Rain Check",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Rainbow Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Rainmaker",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Rally",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ralph Wanger",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "RAM Scraping Attack",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ramani Ayer",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ramp Up",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Random Factor Analysis",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Random Variable",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Random Walk Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Random Walk Theory",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Range",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Range Accrual",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Range Forward Contract",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Range-Bound Trading",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ransomware",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ras Al Khaimah Investment Authority - RAKIA",
+      "FINTERM": "FINTERM"
+    }
+  ]
+}

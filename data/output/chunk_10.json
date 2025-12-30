@@ -1,0 +1,4011 @@
+{
+  "metadata": {
+    "chunk_index": 10,
+    "total_chunks": 16,
+    "chunk_size": 1000,
+    "total_records": 15884,
+    "created_time": "2025-12-30T21:13:59.844508"
+  },
+  "data": [
+    {
+      "A": "Moral Obligation Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Moral Suasion",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Moratorium",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Morbidity Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Morganization",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Morning Star",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Morningstar Inc.",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Morningstar Risk Rating",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Morningstar Sustainability Rating",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Morris Chang",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Morris Plan Bank",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mortality And Expense Risk Charge",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mortality Table",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mortgage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mortgage Accelerator",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mortgage Allocations",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mortgage Application",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mortgage Banker",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mortgage Bankers Association - MBA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mortgage Bankers Association's National Delinquency Survey or NDS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mortgage Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mortgage Broker",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mortgage Cash Flow Obligation - MCFO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mortgage Constant",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mortgage Credit Certificates",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mortgage Electronic Registration System \\(MERS\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mortgage Equity Withdrawal",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mortgage Equity Withdrawal - MEW",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mortgage Excess Servicing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mortgage Fallout",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mortgage Forbearance Agreement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mortgage Fraud",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mortgage Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mortgage Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mortgage Interest",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mortgage Interest Deduction",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mortgage Life Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mortgage Modification",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mortgage Originator",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mortgage Par Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mortgage Participation Certificate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mortgage Pipeline",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mortgage Pool",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mortgage Putback",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mortgage Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mortgage Rate Lock",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mortgage Rate Lock Deposit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mortgage Rate Lock Float Down",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mortgage Recast",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mortgage Revenue Bond \\(MRB\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mortgage Servicing Rights - MSR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mortgage Short Sale",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mortgage Subsidy Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mortgage Suitability",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mortgage-Backed Note",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mortgage-Backed Revenue Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mortgage-Backed Security \\(MBS\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mortgagee",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mortgagor",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mosaic Theory",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mossack Fonseca",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Most Active",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Most Active List",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Most Favored Nation Clause",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Most Recent Quarter - MRQ",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mothballing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Motor Vehicle Sales",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mountain Range Options",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Moving Average - MA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Moving Average Chart",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Moving Average Convergence Divergence - MACD",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Moving Average Ribbon",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Moving Expenses",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mr. Copper",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mr. Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "MRO \\(Mauritanian Ouguiya\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "MRO \\(Mauritanian Ouguiya\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mrs. Watanabe",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "MSCI ACWI - All Country World Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "MSCI All Country World Commodity Producers Sector Capped Index  \\(MSCI AWC\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "MSCI BRIC Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "MSCI Emerging Markets Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "MSCI EMU Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "MSCI Inc",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "MSCI KLD 400 Social Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mt. Gox",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "MTL \\(Maltese Lira\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "MTL \\(Maltese Lira\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mubadala Development Company",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Muhammad Yunus",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mukesh Ambani",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Multi Index Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Multi-Advisor Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Multi-Asset Class",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Multi-Callable Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Multi-currency Note Facility",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Multi-Discipline Account",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Multi-Factor Model",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Multi-Leg Options Order",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Multi-Level Marketing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Multibank Holding Company",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Multicollinearity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Multicultural Organization",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Multifiber Arrangement - MFA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Multijurisdictional Disclosure System - MJDS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Multilateral Development Bank - MDB",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Multilateral Investment Guarantee Agency - MIGA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Multilateral Netting",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Multilateral Trading Facility - MTF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Multiline Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Multinational Corporation - MNC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Multinational Pooling",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Multinomial Distribution",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Multiple",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Multiple Capital Structure",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Multiple Column Tariff",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Multiple Compression",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Multiple Discriminant Analysis - MDA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Multiple Employer Welfare Arrangement \\(MEWA\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Multiple Linear Regression - MLR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Multiple Listing Service \\(MLS\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Multiple Managers",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Multiple Support Agreement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Multiple Tops",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Multiples Approach",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Multiplier",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Multiplier Effect",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Multistage Dividend Discount Model",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Multivariate Model",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mumbai Interbank Bid Rate - MIBID",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mumbai Interbank Forward Offer Rate - MIFOR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mumbai Interbank Offered Rate - MIBOR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mumtalakat Holding Company",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Munich Stock Exchange \\(MUN\\) .MU",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Municipal Assistance Corporation - MAC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Municipal Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Municipal Bond Arbitrage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Municipal Bond Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Municipal Convertible",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Municipal Inflation-Linked Securities",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Municipal Investment Trust",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Municipal Note",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Municipal Securities Rulemaking Board \\(MSRB\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Municipals-Over-Bonds Spread \\(MOB\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Munifacts",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Muppet Bait",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "MUR \\(Mauritius Rupee\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "MUR \\(Mauritius Rupee\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Murabaha",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Muriel Siebert",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Murray N. Rothbard",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Musawamah",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Musharakah",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Must Be Filled - MBF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mustard Seed",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mutilated Security",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mutual Company",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mutual Exclusion Doctrine",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mutual Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mutual Fund Cash Level",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mutual Fund Custodian",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "N.V. \\(Naamloze Vennootschap\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "NAB Business Confidence Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "NACHA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "NAD",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "NAD \\(Namibian Dollar\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Nadex",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "NAHB/Wells Fargo Housing Market Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Nakahara Prize",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Naked Call",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Naked Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Naked Position",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Naked Put",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Naked Shorting",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Naked Trust",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Naked Warrant",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Naked Writer",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Namecoin",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Named Beneficiary",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Named Perils Insurance Policy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Namespace \\(Cryptocurrency\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Nanny Tax",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Nano Cap",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Nanyang Business School",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Naoyuki Akikusa",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Narrow Basis",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Narrow Moat",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Narrow Money",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Narrow-Based Weighted Average",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "NASD Rule 2790",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Nasdaq",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Nasdaq 100 Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Nasdaq Capital Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Nasdaq Composite Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "NASDAQ Global Market Composite",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "NASDAQ Global Select Market Composite",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Nasdaq Intermarket",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Nasdaq National Market Securities - Nasdaq-NM",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "NASDAQ OMX 100 Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "NASDAQ-100 Equal Weighted Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Nasdaq-100 Pre-Market Indicator",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Nash Equilibrium",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Nataros v. Fine Arts Gallery of Scottsdale",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "National Association Of Certified Valuation Analysts - NACVA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "National Association Of Estate Planners And Councils - NAEPC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "National Association Of Federal Credit Unions - NAFCU",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "National Association Of Insurance And Financial Advisors - NAIFA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "National Association of Insurance Commissioners \\(NAIC\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "National Association of Investors Corp. - NAIC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "National Association Of Mortgage Brokers - NAMB",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "National Association of Personal Financial Advisors \\(NAPFA\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "National Association of Purchasing Management Chicago - NAPM Chicago",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "National Association Of Purchasing Managers Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "National Association Of Real Estate Investment Trusts - Nareit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "National Association of Realtors \\(NAR\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "National Association of Securities Dealers \\(NASD\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "National Association Of State Boards Of Accountancy - NASBA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "National Australia Bank \\(NAB\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "National Average Wage Index - NAWI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "National Bank",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "National Bank Surveillance System",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "National Best Bid and Offer - NBBO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "National Bureau of Economic Research - NBER",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "National Commodities And Derivatives Exchange - NCDEX",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "National Credit Union Administration or NCUA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "National Currency",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "National Diamond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "National Foundation For Consumer Credit \\(NFCC\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "National Fund For Hydrocarbon Reserves \\(Mauritania\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "National Futures Association - NFA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "National Housing Act",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "National Income Accounting",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "National Insurance Contributions \\(NIC\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "National Issuers",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "National Market System - NMS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "National Market System Plan \\(NMSP\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "National Motor Freight Traffic Association \\(NMFTA\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "National Organization Of Life And Health Insurance Guaranty Associations - NOLHGA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "National Pensions Reserve Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "National Quotation Bureau - NQB",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "National Registration Database - NRD",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "National Retail Federation - NRF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "National Savings Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "National Securities Clearing Corporation \\(NSCC\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "National Securities Markets Improvement Act - NSMIA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "National Social Security Fund \\(China\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "National Stock Exchange",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "National Stock Exchange of India Limited \\(NSE\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "National Treatment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "National Welfare Fund \\(Russia\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Nationalization",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Nationally Recognized Statistical Ratings Organization - NRSRO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Native Advertising",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Natural Capital",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Natural Gas Equivalent",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Natural Gas ETF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Natural Gas Liquids - NGL",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Natural Gas Storage Indicator - EIA Report",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Natural Guardian",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Natural Hedge",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Natural Language Processing \\(NLP\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Natural Law",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Natural Monopoly",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Natural Selection",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Natural Unemployment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "NAV Return",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "NCUA-Insured Institution",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Near Field Communication \\(NFC\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Near Money",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Near Term",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Near The Money",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Nearby Month",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Neckline",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Needs Approach",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Negative Amortization",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Negative Amortization Limit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Negative Arbitrage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Negative Assurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Negative Authorization",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Negative Bond Yield",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Negative Butterfly",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Negative Carry",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Negative Carry Pair",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Negative Confirmation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Negative Convexity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Negative Correlation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Negative Covenant",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Negative Directional Indicator \\(-DI\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Negative Equity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Negative Feedback",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Negative Float",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Negative Gap",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Negative Gearing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Negative Goodwill",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Negative Growth",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Negative Income Tax \\(NIT\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Negative Information",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Negative Interest Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Negative Interest Rate Environment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Negative Interest Rate Policy \\(NIRP\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Negative Obligation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Negative Option Deals",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Negative Pledge Clause",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Negative Points",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Negative Return",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Negative Verification",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Negative Volume Index \\(NVI\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Negative Watch",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Negatively Amortizing Loan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Neglected Firm Effect",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Negotiable",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Negotiable Bill Of Lading",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Negotiable Certificate Of Deposit \\(NCD\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Negotiable Instrument",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Negotiable Order of Withdrawal \\(NOW\\) Account",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Negotiated Dealing System - NDS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Negotiated Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Negotiated Sale",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Negotiated Underwriting",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Negotiation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Nellie Mae",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Nelson Complexity Index \\(NCI\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "NEM",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Neoclassical Economics",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Neoclassical Growth Theory",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Neoliberalism",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Nepalese Rupee - NPR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Nervous Nellie",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Nest Egg",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Net Acres",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Net Advantage to Leasing \\(NAL\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Net Amount at Risk",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Net Asset Value - NAV",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Net Asset Value Per Share - NAVPS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Net Borrowed Reserves",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Net Borrower",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Net Cash",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Net Change",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Net Charge-Off - NCO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Net Charge-Off Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Net Collections",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Net Current Asset Value Per Share - NCAVPS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Net Debt",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Net Debt Per Capita",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Net Debt to Assessed Valuation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Net Debt To EBITDA Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Net Debt To Estimated Valuation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Net Domestic Product \\(NDP\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Net Exporter",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Net Exports",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Net Exposure",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Net Foreign Assets \\(NFA\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Net Foreign Factor Income \\(NFFI\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Net Free Reserves",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Net Importer",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Net Income - NI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Net Income After Taxes - NIAT",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Net Institutional Sales - NIS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Net Interest Cost \\(NIC\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Net Interest Income",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Net Interest Margin",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Net Interest Margin Securities - NIMS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Net Interest Rate Differential",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Net Interest Rate Spread",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Net International Investment Position \\(NIIP\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Net Investment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Net Investment Income \\(NII\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Net Lease",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Net Lending",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Net Leverage \\(Insurance\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Net Liabilities To Policyholders' Surplus",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Net Line",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Net Liquid Assets",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Net Long",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Net Loss",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Net National Product - NNP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Net Neutrality",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Net of Tax",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Net Operating Income - NOI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Net Operating Loss - NOL",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Net Operating Profit After Tax - NOPAT",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Net Operating Profit Less Adjusted Taxes - NOPLAT",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Net Option Premium",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Net Order Imbalance Indicator \\(NOII\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Net Payoff",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Net Premium",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Net Premiums Written",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Net Premiums Written To Policyholder Surplus",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Net Present Value - NPV",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Net Present Value Of Growth Opportunities - NPVGO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Net Present Value Rule",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Net Proceeds",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Net Profit Margin",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Net Profits Interest",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Net Realizable Value - NRV",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Net Receivables",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Net Revenue Pledge",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Net Sales",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Net Settlement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Net Short",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Net Tangible Assets",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Net Unrealized Appreciation - NUA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Net Volume",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Net Worth",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Net-Net",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Net-Worth Certificate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Netback",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Netfile",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Netscaped",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Netting",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Network Effect",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Network Marketing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Networking",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Neural Network",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Neuroeconomics",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Neutral",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Neutrality Of Money",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Nevada Corporation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Never Pay Strategy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "New Alternative Transportation to Give Americans Solutions Act of 2011",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "New Balance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "New Drug",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "New Drug Application \\(NDA\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "New Economy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "New Fund Offer - NFO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "New Growth Theory",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "New Home Sales",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "New Indications",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "New Issue",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "New Keynesian Economics",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "New Mexico State Investment Office Trust",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "New Paradigm",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "New York Board of Trade \\(NYBOT\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "New York Clearing House Association",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "New York Dollar",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "New York Futures Exchange \\(NYFE\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "New York Mercantile Exchange - NYMEX",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "New York Stock Exchange - NYSE",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "New Zealand Stock Exchange \\(NZE\\) .NZ",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "New Zealand Superannuation Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Newly Industrialized Country - NIC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "News Trader",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "NEX",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Next Eleven",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Next Generation Fixed Income \\(NGFI\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Next Generation Fixed Income \\(NGFI\\) Manager",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Next Of Kin",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Next-Day Funds",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Next-In",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "First-Out - NIFO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "NEXUS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "NFA Compliance Rule 2-43b",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "NGN",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "NGN \\(Nigerian Naira\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Niche Banks",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Nicholas D. Chabraja",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Nick Leeson",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Nickel",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Nielsen Corporation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Nifty 50",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Nigerian Barge Deal",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Nigerian Scam",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Night Cycle",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Night Depository",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Nikkei",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Nil-Paid",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Nine-Bond Rule",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ninety-Day Savings Account",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "NINJA Loan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "NIO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "NIO \\(Nicaraguan Cordoba\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Nixon Shock",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "NMF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "No Cash-Out Refinance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "No Dealing Desk",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "No Documentation Mortgage \\(No Doc\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "No Income / No Asset Mortgage \\(NINA\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "No Protest - NP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "No Quote",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "No Shoring",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "No Transaction Fee Mutual Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "No-Appraisal Loan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "No-Appraisal Mortgage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "No-Appraisal Refinancing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "No-Cost Mortgage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "No-Fee ETF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "No-Fee Mortgage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "No-Load Annuity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "No-Load Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "No-Load Life Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "No-Par Value Stock",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "No-Ratio Mortgage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "No-Shop Clause",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Nobel Memorial Prize In Economic Sciences",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Noise",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Noise Trader",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Noise Trader Risk",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "NOK",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "NOK \\(Norwegian Krone\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Nominal",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Nominal Effective Exchange Rate - NEER",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Nominal Gross Domestic Product",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Nominal Interest Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Nominal Quotation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Nominal Rate Of Return",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Nominal Value",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Nominal Yield",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Nominal Yield Spread",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Nominalism",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Nominated Advisor - NOMAD",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Nomination Committee",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Nominee",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Nominee Distribution",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Nominee Dividend",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Nominee Interest",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Non-Accelerating Inflation Rate Of Unemployment - NAIRU",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Non-Accountable Plan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Non-Accredited Investor",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Non-Amortizing Loan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Non-Assessable Policy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Non-Assessable Stock",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Non-Banking Financial Company - NBFC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Non-Borrowed Reserves",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Non-Capped Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Non-Cash Charge",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Non-Client Order",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Non-Commercial Trader",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Non-Compete Agreement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Non-Competition Agreement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Non-Competitive Tender",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Non-Contestability Clause",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Non-Controlling Interest",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Non-Core Assets",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Non-Core Item",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Non-Covered Security",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Non-Deliverable Forward \\(NDF\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Non-Deliverable Swap - NDS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Non-Directed Order",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Non-Disclosure Agreement - NDA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Non-Equity Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Non-Executive Director",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Non-exempt Employee",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Non-Fluctuating",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Non-GAAP Earnings",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Non-Hydraulic Fracturing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Non-Interest Income",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Non-Interest-Bearing Current Liability - NIBCL",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Non-Issuer Transaction",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Non-Marginable Securities",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Non-Marketable Security",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Non-Member Banks",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Non-Member Trader",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Non-Negotiable",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Non-Notification Loan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Non-Objecting Beneficial Owner - NOBO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Non-Open Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Non-Operating Asset",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Non-Operating Cash Flows",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Non-Operating Expense",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Non-Operating Income",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Non-Owner Occupied",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Non-Performing Asset \\(NPA\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Non-Possessory Lien",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Non-Publicly Offered Mutual Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Non-Purpose Loan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Non-Qualified Deferred Compensation - NQDC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Non-Qualified Distribution",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Non-Qualified Plan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Non-Qualified Stock Option \\(NSO\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Non-Qualifying Investment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Non-Recourse Debt",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Non-Recourse Expense",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Non-Recourse Finance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Non-Recourse Sale",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Non-Refundable Tax Credit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Non-Registered Account \\(Canada\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Non-Renounceable Rights",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Non-REO Foreclosure",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Non-Resident",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Non-Resident Entertainers' Tax",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Non-Sampling Error",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Non-Scheduled Personal Property",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Non-Security",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Non-Spouse Beneficiary Rollover",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Non-standard Monetary Policy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Non-Sufficient Funds \\(NSF\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Non-Traded REIT",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Nonaccrual Experience Method - NAE",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Nonaccrual Loan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Nonadmitted Balance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Nonbank Banks",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Noncallable",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Noncancellable Insurance Policy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Noncash Item",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Nonce",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Nonconforming Mortgage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Nonconvertible Currency",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Noncredit Services",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Noncumulative",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Noncurrent Assets",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Noncurrent Liabilities",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Nondischargeable Debt",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Nondiscrimination Rule",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Nondisturbance Clause",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Nonelective Contribution",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Nonfarm Payroll",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Nonfeasance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Nonfinancial Asset",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Nonforfeiture Clause",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Noninterest Expense",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Nonledger Asset",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Nonlegal Investment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Nonlinear Regression",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Nonlinearity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Nonmonetary Assets",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Nonmonetary Transaction",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Nonpar Item",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Nonparametric Method",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Nonparametric Statistics",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Nonpassive Income and Losses",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Nonperforming Asset",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Nonperforming Loan - NPL",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Nonperiodic Distribution",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Nonpersonal Time Deposit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Nonprofit Marketing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Nonprofit Organization",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Nonrecurring Charge",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Nonrecurring Gain Or Loss",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Nonrenewable Resource",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Nonresident Alien",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Nonrevolver",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Nonsegregated Disclosures",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Nonstandard Auto Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Nontariff Barrier",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Nontaxable Distribution",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Nontaxable Dividends",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Nontraditional Mortgage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Noon Average Rate Contract \\(NARC\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Noon Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Nordic Model",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Nordic Tiger",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Normal Distribution",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Normal Good",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Normal Loss Expectancy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Normal Market Size",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Normal Profit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Normal Retirement Age \\(NRA\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Normal Spoilage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Normal Wear-And-Tear",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Normal Yield Curve",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Normal-Course Issuer Bid \\(NCIB\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Normalized Earnings",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Normative Economics",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "North American Free Trade Agreement - NAFTA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "North American Industry Classification System - NAICS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "North American Securities Administrators Association \\(NASAA\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "North Korean Won \\(KPW\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "North Sea Brent Crude",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Norton High/Low Indicator",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Nostro Account",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Not For Profit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Not-Held Order",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "O",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Obamanomics",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Obelisk Consensus Algorithm",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Objective Probability",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Obligation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Obligation Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Obligatory Reinsurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Obligor",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Obsolescence Risk",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Obsolete Inventory",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Occupancy Fraud",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Occupancy Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Occupational Labor Mobility",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Occupational Safety And Health Act",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Occurrence Policy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ocean Bill Of Lading",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "October Effect",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Odd Date",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Odd Lot",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Odd Lot Theory",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Odd Lotter",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Odd-Days Interest",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Odious Debt",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "OEX",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Off Board",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Off-Balance Sheet \\(OBS\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Off-Balance Sheet Financing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Off-Chain Transactions \\(Cryptocurrency\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Off-Floor Order",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Off-Premise Banking",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Off-The-Run Treasuries",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Off-The-Run Treasury Yield Curve",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Offensive Competitive Strategy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Offer",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Offer In Compromise",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Offering",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Offering Circular",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Offering Memorandum",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Offering Price",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Office Audit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Office Fed. Housing Enterprise Oversight \\(OFHEO\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Office of Foreign Asset Control \\(OFAC\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Office of the Comptroller of the Currency \\(OCC\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Office Of The Superintendent Of Financial Institutions - OSFI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Office Of Thrift Supervision - OTS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Official Committee Of Equity Security Holders",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Official Settlement Account",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Official Staff Commentary",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Official Strike",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Offline Debit Card",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Offset",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Offset Mortgage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Offsetting Transaction",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Offshore",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Offshore Banking Unit \\(OBU\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Offshore Mutual Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Offshore Portfolio Investment Strategy - OPIS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Offtake Agreement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "OHLC Chart",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Oil ETF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Oil Field",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Oil Initially In Place - OIIP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Oil Pollution Act Of 1990",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Oil Price to Natural Gas Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Oil Refinery",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Oil Reserves",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Oil Sands",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Oil Services Industry ETF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Oil Shale",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Oil Stabilization Fund \\(Iran\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Okun Gap",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Okun's Law",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Old Economy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Old Lady",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Old-Age and Survivors Insurance \\(OASI\\) Trust Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Old-Age",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Survivors and Disability Insurance Program - OASDI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Oligopoly",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Oligopsony",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Oliver E. Williamson",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Oman Investment Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Oman Rial - OMR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ombudsman",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Omega",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Omission",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Omnibus Account",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Omnibus Clause",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "OMR \\(Oman Rial\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "On Account",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "On Chain Transactions \\(Cryptocurrency\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "On Neck Pattern",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "On Stream",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "On Track",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "On-Balance Volume \\(OBV\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "On-Chain Governance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "On-The-Run Treasuries",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "On-The-Run Treasury Yield Curve",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "On-Us Item",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "One Belt One Road \\(OBOR\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "One Night Stand Investment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "One Percent Rule",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "One-Bank Holding Company",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "One-Cancel-All Order",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "One-Cancels-the-Other Order - \\(OCO\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "One-Child Policy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "One-Day Certificate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "One-Man Picture",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "One-Sided Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "One-Stop Shop",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "One-Tailed Test",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "One-Third Rule",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "One-Time Charge",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "One-Time Item",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "One-To-Many",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "One-Touch Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "One-Way Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "One-Year Constant Maturity Treasury - 1-Year CMT",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "OneCoin",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Onerous Contract",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Online Banking",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Online Currency Exchange",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Online Shoplifting",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Online-to-Offline Commerce",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ontario Securities Commission - OSC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ontario Teachers' Pension Plan Board - OTPPB",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Opaque Pricing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Opco",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "OPEC Basket",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Open",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Open Architecture",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Open Banking",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Open Cover",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Open Ended Investment Company - OEIC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Open House",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Open Interest",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Open Kimono",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Open Listing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Open Loop Card",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Open Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Open Market Operations - OMO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Open Mouth Operations",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Open Offer",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Open Order",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Open Outcry",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Open Position",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Open Position Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Open Rotation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Open Source",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Open Trade Equity \\(OTE\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Open-End Credit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Open-End Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Open-End Indenture",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Open-End Lease",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Open-End Management Company",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Open-End Mortgage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Open-Market Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Open-Market Transaction",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "OpenCoin",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Opening Bell",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Opening Cross",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Opening Imbalance Only Order \\(OIO\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Opening Price",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Opening Range",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Opening Transaction",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Operating Activities",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Operating Cash Flow \\(OCF\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Operating Cash Flow Demand - OCFD",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Operating Cash Flow Margin",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Operating Cash Flow Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Operating Company/Property Company Deal",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Operating Cost",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Operating Earnings",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Operating Expense",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Operating Expense Ratio - OER",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Operating Income",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Operating Income Before Depreciation And Amortization - OIBDA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Operating Lease",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Operating Leverage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Operating Loss - OL",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Operating Margin",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Operating Netback",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Operating Profit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Operating Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Operating Revenue",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Operation Twist",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Operational Efficiency",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Operational Risk",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Operational Target",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Operations Management",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Opinion Of Title",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Opinion Shopping",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Opportunity Cost",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Oprah Effect",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Opt Out Right",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Opt-Out Plan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Opt-Out Vote",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Optimal Capital Structure",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Optimal Currency Area",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Optimization",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Optimized Portfolio As Listed Securities - OPALS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Optimum Currency Area Theory \\(OCA\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Option Adjustable-Rate Mortgage \\(Option ARM\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Option Agreement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Option Chain",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Option Class",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Option Cycle",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Option Disclosure Document",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Option Income Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Option Margin",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Option Pool",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Option Premium",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Option Pricing Theory",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Option Schedule",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Option Series",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Option-Adjusted Spread \\(OAS\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Optionable Stock",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Options Backdating",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Options Clearing Corporation \\(OCC\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Options Contract",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Options Industry Council - OIC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Options On Futures",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Options Price Reporting Authority - OPRA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Options Roll Up",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Oral Contract",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Oral Will",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Orange Book",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Order",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Order Audit Trail System - OATS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Order Book",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Order Book Official",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Order Driven Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Order Imbalance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Order Management System - OMS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Order Paper",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Order Protection Rule",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Order Splitting",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ordering Rules",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Orderly Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ordinary And Necessary Expenses - O & NE",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ordinary Annuity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ordinary Dividends",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ordinary Income",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ordinary Loss",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ordinary Shares",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Organic Act of the Department of Labor",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Organic Growth",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Organic Reserve Replacement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Organic Sales",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Organisation for Economic Co-operation and Development - OECD",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Organisation of Eastern Caribbean States \\(OECS\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Organization Of Arab Petroleum Exporting Countries - OAPEC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Organization Of Petroleum Exporting Countries - OPEC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Organizational Behavior \\(OB\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Organizational Chart",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Organizational Economics",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Organizational Structure",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Organized Labor",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Original Cost",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Original Equipment Manufacturer - OEM",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Original Face",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Original Issue Discount - OID",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Original Print",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Origination",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Origination Fee",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Origination Points",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Orphan Block \\(Cryptocurrency\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Orphan Drug",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Orphan Drug Credit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Osborning",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Oscillator",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Oslo Stock Exchange \\(OSL\\) .OL",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "OsMA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ostrich",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "OTC Markets Group Inc.",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "OTC Options",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "OTC Pink",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "OTCQB",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "OTCQX",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Other Comprehensive Basis of Accounting - OCBOA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Other Current Assets - OCA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Other Current Liabilities",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Other Long-Term Liabilities",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Other Post-Employment Benefits \\(OPEB\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Other Post-Retirement Benefits",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Other Real Estate Owned - OREO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Oustria",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Out Of The Money \\(OTM\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Out Trade",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Out-Of-Pocket Expenses",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Out-of-Pocket Limit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Outbound Cash Flow",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Outcome Bias",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Outlay Cost",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Outperform",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Outperformance Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Outplacement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Output Gap",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Outright Forward",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Outright Futures Position",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Outright Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "P",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "P-Test",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "P-Value",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "P/E 10 Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "P/E 30 Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "P45 Tax",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "P5+1 Countries",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "PAB",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "PAB \\(Panamanian Balboa\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pac-Man",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pac-Man Defense",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pacific Exchange - PCX",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pacific Rim",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Package Deal",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Packaged Retail Investment and Insurance-Based Products - PRIIPs",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Paga",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Paid Syndication",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Paid-In Capital",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Paid-Up",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Paid-Up Additional Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Paid-Up Capital",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pain Trade",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Painting The Tape",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Paired Shares",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pairing Off",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pairoff",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pairs Trade",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pale Recession",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Palisades Water Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Palladium",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Panama Papers",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Panel Bank",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Panic Buying",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Panic Selling",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Paper Dealer",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Paper Industry ETF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Paper Millionaire",
+      "FINTERM": "FINTERM"
+    }
+  ]
+}

@@ -1,0 +1,4011 @@
+{
+  "metadata": {
+    "chunk_index": 14,
+    "total_chunks": 16,
+    "chunk_size": 1000,
+    "total_records": 15884,
+    "created_time": "2025-12-30T21:13:59.863588"
+  },
+  "data": [
+    {
+      "A": "Subprime",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Subprime Auto Loan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Subprime Borrower",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Subprime Credit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Subprime Credit Card",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Subprime Lender",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Subprime Loan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Subprime Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Subprime Meltdown",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Subprime Mortgage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Subprime Rates",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Subrogation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Subscribed",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Subscription Agreement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Subscription Price",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Subscription Right",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Subsequent Offering",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Subsidiary",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Subsidiary Bank",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Subsidy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Substandard Health Annuity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Substandard Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Substantial Gainful Activity - SGA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Substantially Equal Periodic Payment - SEPP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Substantially Identical Security",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Substitute",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Substitute Check",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Substitute Return",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Substitution Effect",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Substitution Swap",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Subvented Lease",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Subvention Income",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Succession",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Succession Planning",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Successive Periods",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sucker Rally",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sucker Yield",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sudden Stop",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sudden Wealth Syndrome \\(SWS\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sugar No.11",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Suggestive Selling \\(Upselling\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Suicide Pill",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Suitable \\(Suitability\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sukuk",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sum Certain",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sum Of Squares",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sum-Of-Parts Valuation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sum-Of-The-Years' Digits",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Summa Cum Laude",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Summary Plan Description",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sundry Income",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sunk Cost",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sunk Cost Dilemma",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sunk Cost Trap",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sunrise Industry",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sunrise Provision",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sunset Provision",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sunshine Laws",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sunshine Trade",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sunspot",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Super Bowl Indicator",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Super Currency",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Super Floater",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Super NOW Account",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Super PO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Super Regional Bank",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Super Sinker",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Super Tuesday",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Super Upside Note - SUN",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Super-Hedging",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Super-Prime Credit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Superannuation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Superiority Trap",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Supermajority",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SuperMontage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Supernormal Dividend Growth",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Supernormal Growth Stock",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Supervisory Capital Assessment Program - SCAP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Supplemental Executive Retirement Plan - SERP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Supplemental Liquidity Provider \\(SLP\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Supplemental Security Income - SSI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Supply",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Supply Chain",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Supply Chain Attack",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Supply Chain Finance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Supply Chain Management \\(SCM\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Supply Curve",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Supply Management",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Supply Shock",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Supply-Side Theory",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Support \\(Support Level\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Support Test",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Supranational",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Surcharge",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Surety",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Suriname Dollar - SRD",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Suriname Guilders",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Surplus",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Surplus Lines Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Surplus Share Treaty",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Surplus Spending Unit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Surrender Charge",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Surrender Fee",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Surrender Period",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Surrender Rights",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Surtax",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Survival Analysis",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Survivor Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Survivorship Bias",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Survivorship Bias Risk",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sushi Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sushi Roll",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Suspended Loss",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Suspended Trading",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Suspense Account",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Suspicious Activity Report - SAR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sustainability",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sustainable Business 20 - SB20",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sustainable Growth Rate - SGR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SVC \\(El Salvador Colon\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Swap",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Swap Bank",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Swap Curve",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Swap Dealer",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Swap Execution Facility - SEF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Swap Network",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Swap Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Swap Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Swap Spread",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Swap Transferring Risk With Participating Element - STRIPE",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Swaption \\(Swap Option\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sweat Equity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sweep Account",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sweep-To-Fill Order",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sweet Crude",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sweet Spot",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sweetener",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sweetheart Deal",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Swing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Swing for the Fences",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Swing High",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Swing Low",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Swing Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Swing Trading",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Swingline Loan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Swiss Federal Statistical Office - FSO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Swiss National Bank",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Swissie",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Switch",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Switching",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Switching Costs",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SWOT Analysis",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Symmetrical Distribution",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Symmetrical Triangle",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Syndicate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Syndicate Bid",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Syndicated Loan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Synergy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Synthetic",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Synthetic Biology",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Synthetic Call",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Synthetic CDO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Synthetic Dividend",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Synthetic ETF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Synthetic Forward Contract",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Synthetic Futures Contract",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Synthetic Identity Theft",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Synthetic Lease",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Synthetic Letter of Credit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Synthetic Put",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SYP - Syrian Pound",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "System Open Market Account - SOMA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Systematic Investment Plan - SIP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Systematic Manager",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Systematic Risk",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "T Distribution",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "T Shares",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "T+1 \\(T+2",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "T+3\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "T-Account",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "T-Test",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "TAAPS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tactical Asset Allocation - TAA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tactical Trading",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Taft-Hartley Act",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tag-Along Rights",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Taguchi Method of Quality Control",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tail Risk",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tailgating",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tailored Advertising",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tainted Alpha",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Taiwan OTC Exchange \\(TWO\\) .TWO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Taiwan Stock Exchange \\(TAI\\) .TW",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Taiwan Stock Exchange Corporation \\(TSEC\\) Weighted Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Taiwan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Israel",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Chile and Korea - TICK",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Takaful",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Take a Bath",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Take A Flier",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Take a Report",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Take or Pay",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Take-Home Pay",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Take-Out Commitment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Take-Out Lender",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Take-Out Loan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Take-Profit Order - T/P",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Takedown",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Takeout",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Takeout Value",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Takeover",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Takeover Artist",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Takeover Bid",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Takeunder",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Taking the Street",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tandem Loan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tandem Plan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tangible Asset",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tangible Book Value Per Share - TBVPS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tangible Common Equity \\(TCE\\) Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tangible Common Equity - TCE",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tangible Cost",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tangible Net Worth",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tangible Personal Property",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tangle \\(Cryptocurrency\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tankan Survey",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tap Issue",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tape Is Late",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tape Reading",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tape Shredding",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Taper Tantrum",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tapering",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Taping Rule",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Target Cash Balance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Target Firm",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Target Hash",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Target Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Target Payout Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Target Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Target Return",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Target Risk \\(Insurance\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Target-Benefit Plan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Target-Date Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Target-Risk Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Targeted Accrual Redemption Note - TARN",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Targeted Amortization Class - TAC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Targeted-Distribution Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tariff",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tariff War",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "TARP Bonuses",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tatra Tiger",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tax Accounting",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tax Advisor",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tax And Price Index - TPI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tax Anticipation Bill - TAB",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tax Anticipation Note - TAN",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tax Arbitrage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tax Attribute",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tax Avoidance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tax Base",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tax Benefit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tax Bracket",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tax Break",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tax Cheat",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tax Clawback Agreement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tax Code",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tax Court",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tax Credit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tax Deductible Interest",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tax Deduction",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tax Deed",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tax Deferred",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tax Differential View Of Dividend Policy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tax Drag",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tax Efficiency",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tax Equity And Fiscal Responsibility Act Of 1982 - TEFRA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tax Evasion",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tax Exempt",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tax Expense",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tax Exporting",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tax Fairness",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tax Fraud",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tax Free",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tax Freedom Day",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tax Haven",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tax Holiday",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tax Home",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tax Identification Number - TIN",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tax Incidence",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tax Increase Prevention and Reconciliation Act of 2005 - TIPRA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tax Indexing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tax Liability",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tax Lien",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tax Lien Certificate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tax Lien Foreclosure",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tax Loss Carryforward",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tax Lot Accounting",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tax Planning",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tax Preference Item",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tax Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tax Reform Act Of 1986",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tax Reform Act Of 1993",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tax Refund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tax Refund Anticipation Loan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "RAL",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tax Relief",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tax Return",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tax Roll",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tax Sale",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tax Schedule",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tax Season",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tax Selling",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tax Service Fee",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tax Shelter",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tax Shield",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tax Swap",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tax Table",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tax Treaty",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tax Umbrella",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tax Wedge",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tax Year",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tax-Advantaged",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tax-Deferred Savings Plan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tax-Efficient Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tax-Equivalent Yield",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tax-Exempt Commercial Paper",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tax-Exempt Interest",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tax-Exempt Sector",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tax-Exempt Security",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tax-Free Savings Account - TFSA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tax-Free Spinoff",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tax-Loss Harvesting",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tax-Sheltered Annuity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tax-To-GDP Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Taxable Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Taxable Estate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Taxable Event",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Taxable Gain",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Taxable Income",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Taxable Municipal Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Taxable Preferred Securities",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Taxable Spinoff",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Taxable Wage Base",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Taxation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Taxation Without Representation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Taxes",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Taxpayer",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Taxpayer Advocate Service",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Taxpayer Bill Of Rights -TABOR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Taxpayer Identification Number \\(TIN\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Taxpayer Relief Act Of 1997",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Taylor's Rule",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Teacher Retirement System - TRS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tear Sheets",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Teaser",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Teaser Loan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Teaser Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tech Bubble",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tech Street",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Technical Analysis",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Technical Analysis of Stocks and Trends",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Technical Analyst",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Technical Bankruptcy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Technical Correction",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Technical Decline",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Technical Default",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Technical Indicator",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Technical Job Skills",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Technical Progress Function",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Technical Rally",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Technical Skills",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Technically Strong Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Technically Weak Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Technocracy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Technology Sector",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Technology",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Media",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "and Telecom \\(TMT\\) Sector",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ted English",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ted Spread",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Teenie",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tel Aviv Stock Exchange \\(TASE\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Telecom Arbitrage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Telecom ETF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Telecommunications Consumer Protection Act of 1991 \\(TCPA\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Telefile",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Telegraphic Transfer - TT",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Telemarketing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Telephone Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Telephone Booth",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Teletax",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Temasek Holdings",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Temporal Method",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Temporary Default",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Temporary Lender",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Temporary Liquidity Guarantee Program \\(TLGP\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Temporary New Account",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tenancy at Sufferance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tenancy at Will",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tenancy by the Entirety",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tenancy In Common \\(TIC\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tenants by Entirety \\(TBE\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tenbagger",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tender",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tender Offer",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tender Panel",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tenement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tenkan-Sen",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tenor",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tenure Payment Plan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tenured Capital",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tequila Effect",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Term",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Term Asset-Backed Securities Loan Facility - TALF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Term Auction Facility - TAF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Term Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Term Certain Annuity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Term Certain Method",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Term Deposit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Term Fed Funds",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Term Federal Funds",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Term Life Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Term Loan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Term Out",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Term Payment Plan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Term Repurchase Agreement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Term Securities Lending Facility \\(TSLF\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Term Sheet",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Term Structure Of Interest Rates",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Term To Maturity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Terminal Capitalization Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Terminal Elevator",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Terminal Value \\(TV\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Terminal Year",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Terminally Ill",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Termination Clause",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Termination Date",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Termination Event",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Termination of Employment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Termination Statement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Terms And Conditions \\(Credit Card\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Terms of Employment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Terms of Trade - TOT",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Terotechnology",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tertiary Industry",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tertiary Recovery",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Test",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Testamentary Trust",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Testamentary Will",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tether \\(USDT\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Texas Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Texas Sharpshooter Fallacy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Textile Industry ETF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tezos",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "THB \\(Thai Baht\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "The Accountant's Magazine",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "The Accounting Review",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "The Advertising Club of New York",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "The Australian School Of Business",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "The Bond Buyer",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "The Celler-Kefauver Act",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "The Clark Medal",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "The Coinage Act Of 1792",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "The Conference Board",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "The European Free Trade Association \\(EFTA\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "The Global Dow",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "The Government Pension Investment Fund \\(Japan\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "The Gramm-Leach-Bliley Act of 1999 \\(GLBA\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "The Great Moderation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "The Great Recession",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "The Greatest Generation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "The Higher Education Act of 1965 \\(HEA\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "The Hough Graduate School of Business",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "The Infinite Shelf",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "The Institute Of Chartered Accountants Of Scotland - ICAS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "The Johnson School at Cornell University",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "The Jones Act",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "The Kelly Criterion",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "The LIBOR Scandal",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "The Marshall School Of Business - USC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "The McCombs School Of Business At The University Of Texas At Austin",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "The Medicare Catastrophic Coverage Act of 1988 \\(MCCA\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "The Moore School Of Business At The University of South Carolina",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "The Morgan Stanley Capital International All Country World Index Ex-U.S. \\(MSCI ACWI Ex-U.S.\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "The National Association of College and University Business Officers",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "The Net Internal Rate of Return \\(Net IRR\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "The New Deal",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "The Oracle Of Omaha",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "The Paul Merage School of Business",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "The Political Economy Research Institute",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "The Singularity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "The Smith Maneuver",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "The Toxic 100",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "The Wealth Effect",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "The World Bank",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Theo Albrecht",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Theodore W. Schultz",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Theoretical Dow Jones Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Theoretical Ex-Rights Price",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Theoretical Value \\(Of A Right\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Theory Of Price",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Theory of the Firm",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "There Ain't No Such Thing as a Free Lunch \\(TANSTAAFL\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Theta",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Thin File",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Thin Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Thinly Traded",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Third Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Third Market Maker",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Third Party",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Third Party Beneficiary",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Third World",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Third-Party Beneficiary",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Third-Party Claims Administrator",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Third-Party Distributor",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Third-Party Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Third-Party Mortgage Originator",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Third-Party Technique",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Third-Party Transaction",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Third-Party Verification - TPV",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Thirty-Year Treasury",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Thomas C. Schelling",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Thomas J. Engibous",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Thomas Malthus",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Thomas Rowe Price",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Jr.",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Thomson First Call",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Thorstein Veblen",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Threat Modeling",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Three Black Crows",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Three Inside Up/Down",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Three Outside Up/Down",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Three Stars in the South",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Three White Soldiers",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Three-Sigma Limits",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Three-Way ANOVA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Three-Year Rule",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Threshold List",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Thrift",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Thrift Bank",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Thrift Institutions Advisory Council",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Thrift Savings Plan - TSP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Through Bill Of Lading",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Through Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Throughput",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Throwback",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Throwback Rule",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Thrusting Line",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Thrusting Pattern",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Thunderbird School of Global Management",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "TIAA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tianjin",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "China",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "TIBOR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tick",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tick Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tick Size",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tick Test Rules",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ticker Symbol",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ticker Tape",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tide",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tied Selling",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tier 1 Capital",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tier 1 Capital Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tier 1 Common Capital Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tier 1 Leverage Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tier 1 Spill",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tier 2 Capital",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tier 2 Spill",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tier 3 Capital",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tier 3 Spill",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tiered Rewards",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tiered-Rate Account",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tiger Cub Economies",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tiger Economy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tight Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tight Monetary Policy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tight Money",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tilt Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tim Geithner",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tim M. Donahue",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Timber Investment Management Organization - TIMO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Timberland Investment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Time and Distance Policy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Time and Sales",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Time Arbitrage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Time Banking",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Time Charter Equivalent - TCE",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Time Decay",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Time Deposit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Time Draft",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Time Horizon",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Time In Force",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Time Segmented Volume - TSV",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Time Series",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Time Value",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Time Value of Money - TVM",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Time-Barred Debt",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Time-Based Currency",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Time-Of-Day Order",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Time-Period Basis",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Time-Preference Theory Of Interest",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Time-Sale Financing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Time-sharing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Time-Varying Volatility",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Time-Weighted Rate of Return",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Timeliness",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Times Interest Earned - TIE",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Times Revenue Method",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Timeshare",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Timing Risk",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Timor-Leste Petroleum Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "TINA: There Is No Alternative",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tip From A Dip",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tip Income",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tipping",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "TIPS Spread",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tirone Levels",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tit For Tat",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Title",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Title Binder",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Title Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Title Loan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Title Search",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tjalling C. Koopmans",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "TMX Group",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "TND \\(Tunisian Dinar\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "To Be Announced - TBA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "To Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tobacco Tax / Cigarette Tax",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tobin Tax",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Today's High",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Today's Low",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Toehold Purchase",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Toggle Note",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tokenized Equity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tokyo Commodity Exchange \\(TOCOM\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tokyo Price Index - TOPIX",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tokyo Stock Exchange \\(TSE\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Toll Revenue Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tombstone",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tomorrow Next - Tom Next",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tontine",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Too Big To Fail",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Top",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "TOP -Tonga Pa'anga",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Top Hat Plan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Top Holdings",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Top Line",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Top-Down Analysis",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Top-Down Investing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Topix Core 30 Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Topless Meeting",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Topping-Up Clause",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Topple Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Toppy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Topside",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tor",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Toraku Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Toronto Dollar",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Toronto Stock Exchange \\(TSX\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Torpedo Stock",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Torrens Certificate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tort Law",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tortfeasor",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tortoise Economy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tortoise Rally",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Total Annual Fund Operating Expenses",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Total Annual Loan Cost \\(TALC\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Total Asset-To-Capital Ratio - TAC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Total Bond Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Total Cost Of Ownership - TCO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Total Debt Service Ratio - TDS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Total Debt to Total Assets",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Total Debt-to-Capitalization Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Total Enterprise Value - TEV",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Total Expense Ratio \\(TER\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Total Finance Charge",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Total Housing Expense",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Total Insurable Value",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Total Liabilities",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Total Permanent Disability \\(TPD\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Total Project Approach",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Total Quality Management - TQM",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Total Return",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Total Return Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Total Return Swap",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Total Revenue Test",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Total Shareholder Return - TSR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Total Stock Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Total Tax",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Total Utility",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Totnes Pound",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Touchline",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Toxic Assets",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Toxic Debt",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Toxic Waste",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tracker Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tracking Error",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tracking Stock",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Trade",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Trade Act Of 1974",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Trade Adjustment Allowance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Trade Adjustment Assistance - TAA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Trade Credit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Trade Date",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Trade Date Accounting",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Trade Deficit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Trade Finance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Trade Hill Exchange",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Trade in Value Added \\(TiVA\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Trade Liberalization",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Trade Line",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Trade Or Fade Rule",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Trade Price Response",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Trade Reporting and Compliance Engine \\(TRACE\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Trade Resumption",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Trade Sanction",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Trade Secret",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Trade Signal",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Trade Surplus",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Trade Through",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Trade Trigger",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Trade Volume Index \\(TVI\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Trade War",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Trade Working Capital",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Trade-Weighted Dollar",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Traded Average Price Option \\(TAPO\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Trademark",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Trader",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Trading Account",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Trading Ahead",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Trading Arcade",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Trading Assets",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Trading Authorization",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Trading Below Cash",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Trading Book",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Trading Channel",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Trading Curb",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Trading Desk",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Trading Dollars",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Trading Effect",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Trading Floor",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Trading Halt",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Trading House",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Trading Margin Excess",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Trading Partner Agreement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Trading Plan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Trading Platform",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Trading Psychology",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Trading Range",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Trading Rut",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Trading Session",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Trading Software",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Trading Strategy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Traditional IRA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Traditional Theory Of Capital Structure",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Traditional Whole Life Policy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Traffic Acquisition Cost - TAC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tragedy Of The Commons",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Trailer Fee",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Trailer Interchange Agreement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Trailing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Trailing 12 Months \\(TTM\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Trailing EPS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Trailing FCF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Trailing Price-To-Earnings - Trailing P/E",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Trailing Stop",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tranches",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Trans-Pacific Partnership \\(TPP\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Transaction",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Transaction Authentication Number \\(TAN\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Transaction Costs",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Transaction Date",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Transaction Deposit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Transaction Exposure",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Transaction Identifier",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Transaction Risk",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Transactor",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Transatlantic Trade and Investment Partnership \\(TTIP\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Transfer",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Transfer Agent",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Transfer of Mortgage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Transfer Of Physical Assets - TPA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Transfer of Risk",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Transfer On Death - TOD",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Transfer Payment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Transfer Price",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Transfer Pricing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Transfer Procedures",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Transfer Risk",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Transfer Tax",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Transfer-For-Value Rule",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Transferable Insurance Policies - TIPS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Transferable Letter of Credit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Transferable Points Programs",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Transferable Underwriting Facility \\(TRUF\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Transferor",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Transferred-In Costs",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Transit Item",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Translation Exposure",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Translation Risk",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Transloading",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Transparency",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Transportation And Storage Costs",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Transportation Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Transportation Expenses",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Transportation Sector",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Transposition Error",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Transumer",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Transumerism",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Traunch",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Travel Expenses",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Travel Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Traveler's Check",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Traveler's Dilemma",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Traveling Auditor",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Treasurer's Draft",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Treasury Bill - T-Bill",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Treasury Bond - T-Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Treasury Budget",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Treasury Direct",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Treasury DRIP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Treasury General Account",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Treasury Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Treasury Inflation Protected Securities - TIPS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Treasury International Capital - TIC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Treasury Investment Growth Receipts \\(TIGRs\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Treasury Lock",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Treasury Note",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Treasury Offering",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Treasury Receipt",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Treasury Secretary",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Treasury Stock \\(Treasury Shares\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Treasury Stock Method",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Treasury STRIPS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Treasury Yield",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Treaty Reinsurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Treble Damages",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tree Diagram",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Trembling Hand Perfect Equilibrium",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Trend",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Trend Analysis",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Trend Trading",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Trending Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Trendline",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Treynor Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Treynor Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Treynor-Black Model",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tri-Party Agreement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tri-Star",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Triage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Trial Balance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Triangle",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Triangular Arbitrage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Trickle-Down Effect",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Trickle-Down Theory",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Trigger Line",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Triggering Event",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Triggering Term",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Trilateral Commission",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Trilemma",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Trillion Cubic Feet - Tcf",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Trillion Dollar Coin",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Trimmed Mean",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Trinomial Option Pricing Model",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Triple Bottom",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Triple Bottom Line \\(TBL\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Triple Exponential Average - TRIX",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Triple Exponential Moving Average - TEMA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Triple Net Lease \\(NNN\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Triple Play",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Triple Top",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Triple Witching",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Triple-Tax-Free",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tron",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Troubled Asset",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Troubled Asset Relief Program - TARP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Trough",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Troy Ounce",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Truck Tonnage Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "True Cost Economics",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "True Interest Cost - TIC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "U-6 Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "U-Shaped Recovery",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "U.S. Agency for International Development - USAID",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "U.S. Bureau of Engraving and Printing \\(BEP\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "U.S. Department of Health and Human Services \\(HHS\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "U.S. Department of Housing and Urban Development - HUD",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "U.S. Department of Veterans Affairs",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "U.S. Dollar Index - USDX",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "U.S. House Financial Services Committee",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "U.S. League Of Savings Institutions",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "U.S. Savings Bond Adjustment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "U.S. Savings Bonds",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "U.S. Treasury",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "U.S.-Mexico Trade Agreement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "UAH \\(Ukraine Hryvnia\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Uberrimae Fidei Contract",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "UBS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "UCC-1 Statement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "UCLA Anderson School of Management",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "UDAAP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ugly Duckling Stock",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "UGX \\(Ugandan Shilling\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ulcer Index - UI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ultima",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ultimate Mortality Table",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ultimate Net Loss",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ultimate Oscillator",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ultimogeniture",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ultra ETF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ultra Vires Acts",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ultra-High Net-Worth Individual \\(UHNWI\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ultra-Short Bond Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ultrafast Trading",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Umberto Agnelli",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Umbrella Insurance Policy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Umbrella Personal Liability Policy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Umpire Clause",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "UN Principles for Responsible Investment \\(PRI\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unadjusted Basis",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unaffiliated Investments",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unallocated Benefit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unallocated Loss Adjustment Expenses \\(ULAE\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unamortized Bond Discount",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unamortized Bond Premium",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unannualized",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unappropriated Retained Earnings",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unaudited Opinion",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unauthorized Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unauthorized Insurer",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unauthorized Investment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unbanked",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unbiased Predictor",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unbundled Life Insurance Policy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unbundling",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "UNC Kenan-Flagler Business School",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unchanged",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unclaimed Funds",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Uncle Block \\(Cryptocurrency\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Uncle Sam",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Uncollected Funds",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Uncommitted Facility",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unconditional Probability",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unconditional Vesting",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unconsolidated Subsidiary",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unconstrained Investing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unconventional Cash Flow",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unconventional Oil",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Uncovered Interest Arbitrage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Uncovered Interest Rate Parity \\(UIP\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Uncovered Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Undated Issue",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Under Reporting",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Underapplied Overhead",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Underbanked",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Undercapitalization",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Undercast",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Underconsumption",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Underemployment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Underemployment Equilibrium",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Underfunded Pension Plan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Underground Economy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Underinsurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Underinsured Motorist Coverage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Underinsured Motorist Coverage Limits Trigger",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Underinsured Motorist Endorsement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Underinvestment Problem",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Underlying",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Underlying Asset",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Underlying Cost",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Underlying Debt",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Underlying Mortality Assumption",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Underlying Option Security",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Underlying Profit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Underlying Retention",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Underlying Security",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Underpayment Penalty",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Underperform",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Underpricing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Undersubscribed",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Undertakings For The Collective Investment Of Transferable Securities - UCITS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Undervalued",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Underwater",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Underwater Mortgage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Underweight",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Underwithholding",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Underwriter",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Underwriter Syndicate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Underwriters Association",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Underwriters Laboratories - UL",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Underwriting",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Underwriting Agreement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Underwriting Capacity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Underwriting Cycle",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Underwriting Expenses",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Underwriting Fees",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Underwriting Group",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Underwriting Income",
+      "FINTERM": "FINTERM"
+    }
+  ]
+}

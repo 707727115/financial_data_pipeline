@@ -1,0 +1,23 @@
+{
+  "metadata": {
+    "source": "example.md",
+    "type": "markdown"
+  },
+  "tables": [
+    [
+      {
+        "Company": "Alpha Corp",
+        "Revenue": 1200000,
+        "EPS": 2.35,
+        "ROI": "12%"
+      },
+      {
+        "Company": "Beta Ltd",
+        "Revenue": 850000,
+        "EPS": 1.82,
+        "ROI": "9%"
+      }
+    ]
+  ],
+  "text": "# Financial Report (Sample)\n\n| Company     | Revenue | EPS  | ROI |\n|-------------|---------|------|-----|\n| Alpha Corp  | 1200000 | 2.35 | 12% |\n| Beta Ltd    | 850000  | 1.82 | 9%  |\n\nThis is a sample markdown file for parsing tables and text."
+}

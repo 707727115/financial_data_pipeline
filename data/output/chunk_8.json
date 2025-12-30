@@ -1,0 +1,4011 @@
+{
+  "metadata": {
+    "chunk_index": 8,
+    "total_chunks": 16,
+    "chunk_size": 1000,
+    "total_records": 15884,
+    "created_time": "2025-12-30T21:13:59.836409"
+  },
+  "data": [
+    {
+      "A": "Implicit Cost",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Implicit Rental Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Implied Authority",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Implied Call",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Implied Contract",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Implied Contract Terms",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Implied Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Implied Repo Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Implied Volatility - IV",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Implied Warranty",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Implied Warranty Of Habitability",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Import",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Import And Export Price Indexes \\(MXP\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Import Duty",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Import Substitution Industrialization \\(ISI\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Impose",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Impound",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Impression",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Imprest",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Impulse Wave Pattern",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Imputed Cost",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Imputed Interest",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Imputed Value",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "In And Out",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "In Escrow",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "In Play",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "In Sight",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "In Specie",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "In Street Name",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "In Street Name",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "In The Money \\(ITM\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "In the Penalty Box",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "In The Pink",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "In the Tank",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "In-App Purchasing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "In-House",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "In-House Financing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "In-Neck Pattern",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "In-Service Withdrawal",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Inactive Bond Crowd",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Inactivity Fee",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Inbound Cash Flow",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Incentive Distribution Rights \\(IDR\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Incentive Fee",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Incentive Stock Option \\(ISO\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Incentive Trust",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Incestuous Dealing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Inchmaree Clause",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Inchoate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Inchoate Interest",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Incidence Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Incidental Expenses",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Incidents of Ownership",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Incipient Default",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Inclusion Amount",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Income",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Income Annuity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Income Approach",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Income Basket",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Income Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Income Deposit Security - IDS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Income Effect",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Income Elasticity of Demand",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Income Exclusion Rule",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Income From Operations - IFO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Income Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Income In Respect Of A Decedent - IRD",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Income Inequality",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Income Investment Company",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Income Participating Security - IPS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Income Per Capita",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Income Property",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Income Property Mortgage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Income Risk",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Income Sensitive Repayment - ISR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Income Share",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Income Shifting",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Income Smoothing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Income Splitting",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Income Spreading",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Income Statement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Income Stock",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Income Tax",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Income Tax Payable",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Income Trust",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Incontestability Clause",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Inconvertible Currency",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Incorporated Trustee",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Incorporation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Incorporeal Rights",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Incoterms",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Incremental Analysis",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Incremental Capital Output Ratio - ICOR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Incremental Cash Flow",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Incremental Cost",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Incremental Cost of Capital",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Incremental Dividend",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Incremental Marketing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Incremental Tax",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Incremental Value At Risk",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Incubated Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Incubation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Incubator Firm",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Incumbency Certificate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Incumbent",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Incurred But Not Reported \\(IBNR\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Indemnification Method",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Indemnity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Indemnity Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Indenture",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Indentured Servitude",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Independent 401\\(k\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Independent Agent",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Independent Auditor",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Independent Community Bankers Of America - ICBA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Independent Contractor",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Independent Insurance Adjuster",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Independent Insurance Agents & Brokers of America",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Independent Outside Director",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Index Amortizing Note - IAN",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Index Amortizing Swap - IAS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Index Arbitrage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Index Divisor",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Index ETF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Index Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Index Futures",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Index Hugger",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Index Investing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Index of Economic Freedom",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Index Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Index Roll",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Index-Linked Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Index-Linked Certificates Of Deposit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Indexation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Indexed Annuity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Indexed ARM",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Indexed Certificate Of Deposit - Indexed CD",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Indexed Earnings",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Indexed Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Indexing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "India ETF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Indian Employment Credit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Indian Rupee - INR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Indian School of Business \\(ISB\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Indicated Dividend",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Indicated Yield",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Indication of Interest \\(IOI\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Indicative Match Price",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Indicative Net Asset Value - iNAV",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Indicative Quote",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Indicator",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Indictment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Indifference Curve",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Indirect Bidder",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Indirect Loan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Indirect Method",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Indirect Quote",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Indirect Rollover",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Indirect Sales",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Indirect Tax",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Individual Development Account - IDA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Individual Retirement Account - IRA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Individual Retirement Annuity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Individual Tax Return",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Individual Transfer Quota - ITQ",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Indonesia Stock Exchange \\(IDX\\) .ID",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Induced Taxes",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Industrial Bank",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Industrial Espionage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Industrial Goods Sector",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Industrial Organization",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Industrial Park",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Industrial Production Index - IPI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Industrial Revenue Bonds - IRBs",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Industrial Revolution",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Industrialization",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Industry",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Industry Bet",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Industry Classification Benchmark - ICB",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Industry Group",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Industry Life Cycle Analysis",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Industry Lifecycle",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Industry Loss Warranty",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Inefficient Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Inefficient Portfolio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Inelastic",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ineligible Accounts",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Infant-Industry Theory",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Infectious Greed",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Inferior Good",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Inflation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Inflation Accounting",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Inflation Derivatives",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Inflation Hedge",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Inflation Protected",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Inflation Swap",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Inflation Targeting",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Inflation Trade",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Inflation-Adjusted Return",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Inflation-Indexed Security",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Inflation-Linked Certificates of Deposit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Inflation-Linked Savings Bond \\(I Bond\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Inflation-Protected Annuity - IPA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Inflation-Protected Security - IPS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Inflationary Gap",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Inflationary Psychology",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Inflationary Risk",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Inflection Point",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Inflexible Expense",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Infomercial",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Information Circular",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Information Coefficient - IC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Information Management Technology \\(IMT\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Information Ratio \\(IR\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Information Silo",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Informationally Efficient Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Informed Consent",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Infrastructure",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Infrastructure Trust",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ingot",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ingvar Kamprad",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Inherent Risk",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Inheritance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Inheritance Tax",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Inherited IRA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Inherited Stock",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Initial Cash Flow",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Initial Claims",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Initial Coin Offering \\(ICO\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Initial Community Offering",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Initial Interest Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Initial Interest Rate Cap",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Initial Margin",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Initial Offering Date",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Initial Production",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Initial Public Offering - IPO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Initial Rate Period",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Initial Targeted Cash Value",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Injunction",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Injury-In-Fact Trigger",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Inkjet Print",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Inland Bill Of Lading",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Inland Revenue",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Innocent Purchaser For Value",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Innocent-Spouse Rule",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Inorganic Growth",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Input-Output Analysis",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "INR \\(Indian Rupee\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "INSEAD",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Inside Day",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Inside Days",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Inside Director",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Inside Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Inside Quote",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Inside Sales",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Insider",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Insider Buying",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Insider Information",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Insider Lending",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Insider Trading",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Insider Trading Act of 1988",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Insider Trading Sanctions Act Of 1984",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Insolvency",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Insolvency Clause",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Insourcing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Inspectorial Powers",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Installment Debt",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Installment Receipt",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Installment Sale",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Instamine",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Instant History Bias",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Instinet",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Institute For Divorce Financial Analysts - IDFA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Institute For Supply Management - ISM",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Institute Of Chartered Accountants In England and Wales \\(ICAEW\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Institute Of Internal Auditors - IIA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Institute Of Management Accountants - IMA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Institute of Petroleum \\(IP\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Institutional Brokers' Estimate System \\(IBES\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Institutional Buyout - IBO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Institutional Deposits Corporation \\(IDC\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Institutional Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Institutional Investor",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Institutional Investor Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Institutional Ownership",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Institutional Shares",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Instructing Bank",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Instrument",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Instrumentality",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Insufficient Funds",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Insurable Interest",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Insurance Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Insurance Claim",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Insurance Company Credit Rating",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Insurance Consortium",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Insurance Coverage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Insurance Coverage Area",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Insurance Cutoff",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Insurance Dashboard",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Insurance Defense",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Insurance Derivative",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Insurance Fraud",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Insurance Grace Period",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Insurance Guaranty Association",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Insurance Industry ETF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Insurance Inflation Protection",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Insurance Loss Control",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Insurance Premium",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Insurance Proceeds",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Insurance Regulatory Information System \\(IRIS\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Insurance Risk Class",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Insurance Score",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Insurance Trust",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Insurance Underwriter",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Insured Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Insured Financial Institution",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Insurtech",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Intangible Asset",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Intangible Cost",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Intangible Drilling Costs - IDC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Intangible Personal Property",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Intaxification",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Integrated Circuit Card",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Integrated Oil & Gas Company",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Integrated Pension Plan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Intellectual Capital",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Intellectual Property",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Intellectual Property Rights \\(Biotechnology\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Intelligent ETF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Intentionally Defective Grantor Trust - IDGT",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Inter-American Development Bank - IDB",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Inter-Dealer Broker",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Inter-Vivos Trust",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Interactive Media",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Interbank Call Money Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Interbank Deposits",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Interbank Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Interbank National Authorization System \\(INAS\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Interbank Network for Electronic Transfer - INET",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Interbank Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Interchange",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Interchange Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Intercommodity Spread",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Intercompany Products Suits Exclusion",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Intercontinental Exchange - ICE",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Intercorporate Investment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Interdealer Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Interdealer Quotation System",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Interdelivery Spread",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Interdistrict Settlement Account",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Interest",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Interest Cost",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Interest Coverage Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Interest Deduction",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Interest Due",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Interest Equalization Tax",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Interest Expense",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Interest Only \\(IO\\) Strips",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Interest Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Interest Rate Call Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Interest Rate Cap Structure",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Interest Rate Ceiling",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Interest Rate Collar",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Interest Rate Differential - IRD",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Interest Rate Floor",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Interest Rate Future",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Interest Rate Gap",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Interest Rate Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Interest Rate Options",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Interest Rate Parity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Interest Rate Reduction Refinance Loan \\(IRRRL\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Interest Rate Risk",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Interest Rate Sensitivity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Interest Rate Swap",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Interest Sensitive Assets",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Interest Sensitive Liabilities",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Interest Sensitive Stock",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Interest Shortfall",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Interest-Crediting Methods",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Interest-On-Interest",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Interest-Only ARM",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Interest-Only Mortgage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Interest-Rate Derivative",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Interested Shareholder",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Interim CEO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Interim Dividend",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Interim Earnings Per Share",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Interim Statement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Interledger Protocol",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Interlisted Stock",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Interlocking Clause",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Interlocking Directorates",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Interlocking Shareholdings",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Intermarket Analysis",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Intermarket Sector Spread",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Intermarket Spread",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Intermarket Spread Swap",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Intermarket Surveillance Group - ISG",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Intermarket Surveillance Information System - ISIS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Intermarket Trading System \\(ITS\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Intermediary Clause",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Intermediate Good",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Intermediate Targets",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Intermediate/Medium-Term Debt",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Intermodal Freight",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Internal Audit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Internal Auditor",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Internal Capital Generation Rate - ICGR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Internal Claim",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Internal Controls",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Internal Growth Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Internal Rate of Return - IRR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Internal Revenue Code - IRC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Internal Revenue Service - IRS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Internalization",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "International Accounting Standards - IAS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "International Association Of Financial Engineers - IAFE",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "International Bank Account Number - IBAN",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "International Bank Of Reconstruction And Development - IBRD",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "International Banking Act of 1978",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "International Banking Facility - IBF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "International Beta",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "International Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "International Capital Asset Pricing Model \\(CAPM\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "International Chamber Of Commerce - ICC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "International Clearing System",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "International Commerce",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "International Commodities Clearing House \\(ICCH\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "International Competitive Bidding \\(ICB\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "International Currency Converter",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "International Currency Exchange Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "International Currency Markets",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "International Depository Receipt \\(IDR\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "International Energy Agency \\(IEA\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "International Equity Style Box",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "International ETF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "International Federation Of Accountants - IFAC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "International Finance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "International Finance Corporation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "International Financial Reporting Standards - IFRS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "International Fisher Effect - IFE",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "International Foreign Exchange Master Agreement - IFEMA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "International Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "International Institute for Management Development - IMD",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "International Investing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "International Labor Organization - ILO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "International Maritime Organization - IMO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "International Monetary Fund - IMF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "International Monetary Market \\(IMM\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "International Organization for Standardization - ISO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "International Organization Of Securities Commissions - IOSCO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "International Petroleum Exchange \\(IPE\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "International Petroleum Investment Company - IPIC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "International Portfolio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "International Poverty Line",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "International Reply Coupon - IRC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "International Reserves",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "International Securities Association for Institutional Trade Communication - ISITC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "International Securities Exchange - ISE",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "International Securities Identification Number \\(ISIN\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "International Securities Market Association \\(ISMA\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "International Swaps and Derivatives Association - ISDA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Internationalization",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Internet Bubble",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Internet of Energy - IoE",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Internet of Things \\(IoT\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "InterNote®",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Interpersonal Skills",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Interpolated Yield Curve - I Curve",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Interpolation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Interpositioning",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Interpretive Letter",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Intersegment Sales",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Interstate Banking",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Interstate Commerce Commission - ICC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Intertemporal Capital Asset Pricing Model - ICAPM",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Intertemporal Choice",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Intertemporal Equilibrium",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Interval Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Intestacy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Intestate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Intraday",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Intraday Intensity Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Intraday Momentum Index - IMI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Intraday Return",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Intralinks Deal Flow Predictor - DFP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Intramarket Sector Spread",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Intrapreneur",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Intrapreneurship",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Intrastate Offering",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Intrinsic Value",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Introducing Broker - IB",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Intrusion Detection System \\(IDS\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Inventory",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Inventory Accounting",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Inventory Financing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Inventory Flipping",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Inventory Management",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Inventory Reserve",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Inventory Turnover",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Inventory Write-Off",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Inventrepreneur",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Inverse Correlation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Inverse ETF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Inverse Floater",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Inverse Head And Shoulders",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Inverse Saucer",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Inverse Transaction",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Inverse Volatility ETF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Inverted Exchange",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Inverted Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Inverted Spread",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Inverted Yield Curve",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Invest",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Then Investigate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Investability Quotient \\(IQ\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Invested Capital",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Investigational New Drug \\(IND\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Investing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Investing Fads",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Investing Sage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Investing Style",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Investment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Investment Advice",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Investment Adviser Registration Depository - IARD",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Investment Advisers Act of 1940",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Investment Advisor",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Investment Advisory Representative - IAR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Investment Analysis",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Investment Analyst",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Investment Bank \\(IB\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Investment Banker",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Investment Banking",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Investment Canada Act - ICA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Investment Center",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Investment Climate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Investment Club",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Investment Company",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Investment Company Act of 1940",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Investment Company Institute - ICI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Investment Consultant",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Investment Corporation Of Dubai \\(ICD\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Investment Counsel Association Of America - ICAA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Investment Crowdfunding",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Investment Farm",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Investment Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Investment Grade",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Investment Horizon",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Investment Ideas",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Investment in the Contract",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Investment Income",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Investment Income Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Investment Income Sharing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Investment Industry Regulatory Organization of Canada - IIROC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Investment Interest Expense",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Investment Management",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Investment Manager",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Investment Multiplier",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Investment Objective",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Investment Philosophy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Investment Policy Statement \\(IPS\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Investment Product",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Investment Property",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Investment Pyramid",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Investment Real Estate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Investment Securities",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Investment Strategy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Investment Style",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Investment Thesis",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Investment Vehicle",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Investment View",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Investopedia",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Investor",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Investor Protection Act",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Investor Relations - IR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Investor Shares",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Investors Service Bureau",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Investotainment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Invisible Assets",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Invisible Hand",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Invisible Hard Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Invisible Supply",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Invisible Trade",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Invitation For Bid - IFB",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Invoice",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Invoice Financing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Involuntary Bankruptcy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Involuntary Cash-Out",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Involuntary Conversion",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Involuntary Foreclosure",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Inward Arbitrage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Inward Investment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "IOTA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "IOU",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "IP Address",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "IPO Advisor",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "IPO ETF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "IPO Lock-Up",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "IQD",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "IQD \\(Iraqi Dinar\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "IRA Adoption Agreement and Plan Document",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "IRA Asset Will",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "IRA Plan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "IRA Rollover",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "IRA Transfer",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Iraqi Central Bank",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Irexit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Iridium",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Iron Butterfly",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Iron Condor",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "IRR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "IRR \\(Iranian Rial\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "IRR Rule",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Irrational Exuberance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Irredeemable Convertible Unsecured Loan Stock - ICULS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Irrelevance Proposition Theorem",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Irrelevant Cost",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Irrevocable Beneficiary",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Irrevocable Income-Only Trust \\(IIOT\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Irrevocable Letter Of Credit - ILOC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Irrevocable Trust",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "IRS Form 4562: Depreciation and Amortization",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "IRS Form 4868",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "IRS Form 706",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "IRS Form 8379: Injured Spouse Allocation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "IRS Notice 433 - Interest and Penalty Information",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "IRS Publication 1",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "IRS Publication 1244: Employee's Daily Record of Tips and Report to Employer",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "IRS Publication 15 - Employer's Tax Guide",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "IRS Publication 15-A - Employer's Supplemental Tax Guide",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "IRS Publication 15-B",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Employer's Tax Guide to Fringe Benefits",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "IRS Publication 17",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "IRS Publication 225 or Farmer's Tax Guide",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "IRS Publication 3 - Armed Forces' Tax Guide",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "IRS Publication 334: Tax Guide For Small Business",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "IRS Publication 463: Travel",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Entertainment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gift",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "And Car Expenses",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "IRS Publication 470: Limited Practice Without Enrollment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "IRS Publication 5 - Your Appeal Rights And How To Prepare A Protest If You Don't Agree",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "IRS Publication 501",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "IRS Publication 502: Medical And Dental Expenses",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "IRS Publication 503: Child And Dependent Care Expenses",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "IRS Publication 504",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "IRS Publication 505",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "IRS Publication 509: Tax Calendars",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "IRS Publication 51",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "IRS Publication 510",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "J",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "J Curve",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "J-Curve Effect",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "J. Harold Chandler",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Jack Welch",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Jackpot",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Jackson Hole Economic Symposium",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Jacob Schiff",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "JAJO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "James A. Mirrlees",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "James E. Meade",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "James H. Clark",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "James J. Heckman",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "James M. Buchanan Jr.",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "James P. Mooney",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "James R. Crosby",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "James Tobin",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Jamming",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Jan Tinbergen",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "January Barometer",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "January Effect",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Japan Association Of Securities Dealers Automated Quotation - Jasdaq",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Japan Credit Rating Agency - JCR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Japan ETF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Japan Inc.",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Japanese Government Bond - JGB",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Japanese Housewives",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Jarrow Turnbull Model",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Java",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Jay-Z",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Jean-Baptiste Say",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Jeffrey Sachs",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Jekyll and Hyde",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Jensen's Measure",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Jerome Kerviel",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Jerry A. Hausman",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Jesse H. Jones Graduate School Of Business",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Jesse L. Livermore",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Jewelry Floater",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Jim Cramer \\(James Cramer\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Jim Walton",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Jingle Mail",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Jitney",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Jitter",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "JMD",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "JMD \\(Jamaican Dollar\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Job Footprint",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Job Hunting Expenses",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Job Lot",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Job Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Job Openings and Labor Turnover Survey - JOLTS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Jobber",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Jobless Claims",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Jobless Recovery",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Jobs And Growth Tax Relief Reconciliation Act of 2003",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Jobs And Growth Tax Relief Reconciliation Act of 2003 - JGTRRA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Jobs Growth",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Jobseeker's Allowance \\(JSA\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "JOD",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "JOD \\(Jordanian Dinar\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Johannesburg Interbank Average Rate - JIBAR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "John A. Allison IV",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "John B. Taylor",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "John Bates Clark",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "John Bates Clark Medal",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "John Bogle",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "John Elkann",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "John F. Nash Jr.",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "John G. Drosdick",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "John Harsanyi",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "John Maynard Keynes",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "John Neff",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "John R. Coomber",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "John R. Hicks",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "John Stuart Mill",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "John T. Chambers",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "John T. Dillon",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "John W. Conway",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Joint",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Joint Account",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Joint and Several Liability",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Joint And Survivor Annuity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Joint Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Joint Credit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Joint Endorsement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Joint Float",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Joint Liability",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Joint Life with Last Survivor Annuity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Joint Owned Property",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Joint Probability",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Joint Return",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Joint Return Test",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Joint Stock Company",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Joint Supply",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Joint Tenancy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Joint Tenants in Common \\(JTIC\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Joint Tenants With Right of Survivorship - JTWROS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Joint Venture - JV",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Joint-Life Payout",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Jointly and Severally",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "K",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "K-Percent Rule",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "K-Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Kagi Chart",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Kairi Relative Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Kaizen",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Kakaku Yusen",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Kamikaze Defense",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Kanban",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Kangaroo Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Kangaroos",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Kappa",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Karl Albrecht",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Karl Marx",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Katie Couric Clause",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Kazakhstan National Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "KBW Bank Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Keefe Bank Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Keep And Pay",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "KeepKey \\(Cryptocurrency\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Keepwell Agreement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Keidanren",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Keiretsu",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Kelley School Of Business - Indiana University",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Kellogg School of Management",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Keltner Channel",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Kenneth Arrow",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Kenneth I. Chenault",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Kenney Rule",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Keogh Plan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "KES",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "KES \\(Kenyan Shilling\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Key Currency",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Key Employee",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Key Generator \\(KeyGen\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Key Image \\(Cryptocurrency\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Key Money",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Key Performance Indicators - KPI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Key Person Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Key Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Key Rate Duration",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Key Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Keyboard Logger",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Keynesian Economics",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Keynesian Put",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Keystone XL Pipeline",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Khazanah Nasional Berhad",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "KHR \\(Cambodian Riel\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Kiasu",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Kickback",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Kicker",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Kicker Pattern",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Kicking The Tires",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Kiddie Tax",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Kidnap Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Kids In Parents' Pockets Eroding Retirement Savings - KIPPERS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Kijun Line",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Kijun-Sen",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Kill",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Killer Application",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Killer Bees",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Kimchi Premium",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Kin \\(Cryptocurrency\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Kin Cryptocurrency",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Kiosk",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Kiting",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Kiwi",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Kiwi Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Klinger Oscillator",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "KMF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Knock-In Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Knock-Out Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Know Sure Thing \\(KST\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Know Your Client - KYC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Knowledge Capital",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Knowledge Economy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Knowledge Engineering",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Knowledge Process Outsourcing - KPO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Knuckle-Buster",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "KOF Economic Barometer",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Kondratieff Wave",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Kondratiev Wave",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Korea Investment Corporation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Korea Stock Exchange \\(KSC\\) .KS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Korean Composite Stock Price Indexes - KOSPI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Korean Won \\(KRW\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Kraken",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Krannert School of Management",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Kremlinomics",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Krugerrand Gold Coin",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "KSOP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Kuala Lumpur Stock Exchange \\(KLS\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Kurtosis",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Kuwait Investment Authority",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "KWD \\(Kuwaiti Dinar\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "KWD \\(Kuwaiti Dinar\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "KYD",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "KYD \\(Cayman Islands Dollar\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Kyoto Protocol",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Kyrgyzstani Som - KGS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "L",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "L Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "L Share Annuity Class",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "L-Shaped Recovery",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "La Paz Stock Exchange - BBV",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Labor Intensive",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Labor Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Labor Market Flexibility",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Labor Productivity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Labor Theory Of Value",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Labor Union",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Labor-Sponsored Venture Capital Corporations - LSVCC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ladder Bottom/Top",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ladder Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Laddering",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Lady Godiva Accounting Principles - LGAP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Lady Macbeth Strategy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Laffer Curve",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Laggard",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Lagged Reserves",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Lagging Indicator",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Laissez-Faire",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "LAK",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "LAK \\(Lao Kip\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Lakshmi Mittal",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Lambda",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Lame Duck",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Lancaster University Management School - LUMS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Lanchester Strategy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Land",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Land Contract",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Land Flip",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Land Lease Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Land Rehabilitation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Land Trust",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Land Value",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Land Value Tax - LVT",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Landlocked",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Landlord",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Landominium",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Lapping Scheme",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Lapse",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Lapse Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Large Cap - Big Cap",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Large Trader",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Large Value Transfer System - LVTS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Large-Line Capacity Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Large-Value Stock",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Larry Ellison",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Larry Montgomery",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Last Fiscal Year - LFY",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Last In",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "First Out - LIFO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Last Mile",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Last Trading Day",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Last Twelve Months - LTM",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Last Will And Testament",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Last-Sale Reporting",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Late Fee",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Late Majority",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Late-Day Trading",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Latin Baseball Futures",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Lattice-Based Model",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Laughing Heir",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Law Of 29",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Law of Demand",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Law Of Diminishing Marginal Productivity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Law of Diminishing Marginal Returns",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Law Of Diminishing Marginal Utility",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Law Of Large Numbers",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Law Of One Price",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Law Of Supply",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Law of Supply and Demand",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Lawful Money",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Lawrence Ellison",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Lawrence Klein",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Layaway",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Layered Fees",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Layoff",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "LBP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "LBP \\(Lebanese Pound\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Lead Bank",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Lead Magnet",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Lead Reinsurer",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Lead Time",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Lead Underwriter",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Leadership",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Leadership Grid",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Leading Indicator",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Leading Lipstick Indicator",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Leads And Lags",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "League Table",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Leakage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Lean Enterprise",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Lean Six Sigma",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Lean Startup",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Learning Curve",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Lease",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Lease Balance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Lease Extension",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Lease Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Lease Payments",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Lease Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Lease Utilization",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Leaseback",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Leased Bank Guarantee",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Leasehold",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Leasehold Improvement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Least Expensive Alternative Treatment \\(LEAT\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Least Squares",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Least Squares Method",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Least-Preferred Coworker Scale",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Leave-Sharing Plan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ledger Balance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ledger Nano S",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ledger Wallet",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "LedgerX",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Leeds School of Business",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Left-Hand Side",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Leg",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Leg Out",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Legacy Asset",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Legacy Costs",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Legacy Hedge",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Legacy Planning",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Legal Lending Limit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Legal List",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Legal Monopoly",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Legal Rate of Interest",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Legal Separation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Legal Tender",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Legatee",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Legend",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Legging In",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Legislative Overkill",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Legislative Risk",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Lehman Aggregate Bond Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Lehman Brothers",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Lehman Brothers Asset-Backed Securities Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Lehman Brothers Government/Corporate Bond Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Lehman Brothers Mortgage-Backed Securities Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Lehman Formula",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Lehman Investment Opportunity Note - LION",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Lemming",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Lemon",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Lemon Laws",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Lemons Problem",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Lender",
+      "FINTERM": "FINTERM"
+    }
+  ]
+}

@@ -1,0 +1,4011 @@
+{
+  "metadata": {
+    "chunk_index": 9,
+    "total_chunks": 16,
+    "chunk_size": 1000,
+    "total_records": 15884,
+    "created_time": "2025-12-30T21:13:59.839472"
+  },
+  "data": [
+    {
+      "A": "Lender Confirmation Auction",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Lender Of Last Resort",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Lending Facility",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Lending Freeze",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Leo F. Mullin",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Leonid Hurwicz",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Leonid Vitaliyevich Kantorovich",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Leprechaun Leader",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Leptokurtic",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Less-Developed Country \\(LDC\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Less-Than-Truckload",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Lessee",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Lessor",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Let Your Profits Run",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Letter Of Comfort",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Letter Of Comment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Letter Of Credit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Letter Of Guarantee",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Letter Of Indemnity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Letter of Intent - LOI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Letter Of Moral Intent",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Letters Patent",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Level 1",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Level 1 Assets",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Level 2",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Level 2 Assets",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Level 3",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Level 3 Assets",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Level Death Benefit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Level Load",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Level Payment Mortgage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Level-Premium Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Leverage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Leverage Build Up",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Leverage Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Leveraged Benefits",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Leveraged Buyback",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Leveraged Buyout - LBO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Leveraged Employee Stock Ownership Plan - LESOP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Leveraged ETF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Leveraged Floater",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Leveraged Lease",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Leveraged Loan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Leveraged Loan Index - LLI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Leveraged Recapitalization",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Levered Free Cash Flow",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Levy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Lewes Pound",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Lewis Ranieri",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Liability",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Liability Adjusted Cash Flow Yield - LACFY",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Liability Driven Investment - LDI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Liability Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Liability Ledger",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Liability Management",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Liability Matching",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Liability Swap",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Liar Loan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Liar's Poker",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Libel",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Liberalization Clause",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Liberty Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Liberty Dollar",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Liberty Reserve",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "LIBOR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "LIBOR Curve",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "LIBOR Flat",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "LIBOR-in-Arrears Swap",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Libyan Investment Authority",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Licensed For Reinsurance Only",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Licensed International Financial Analyst - LIFA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Licensee",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Licensing Agreement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Licensing Fee",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Licensing Revenue",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Lien",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Lien Sale",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Lien Waiver",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Life Annuity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Life Cap",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Life Cycle",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Life Estate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Life Expectancy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Life Expectancy Method",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Life Income Fund - LIF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Life Income Plan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Life Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Life Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Life Settlement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Life With Guaranteed Term",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Life-Cycle Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Life-Cycle Hypothesis \\(LCH\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Lifeline Account",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Lifelong Learning Plan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Lifestyle Creep",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Lifestyle Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Lifestyle Inflation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Lifetime Cap",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Lifetime Cost",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Lifetime Learning Credit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Lifetime Payout Annuity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Lifetime Reserve Days",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "LIFO Liquidation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "LIFO Reserve",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Lightning Network",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Lightweight Node \\(Cryptocurrency\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Like-For-Like Sales",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Like-Kind Exchange",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Like-Kind Property",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Lilly Ledbetter Fair Pay Act",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Lilly Ledbetter Fair Pay Act",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Lima Stock Exchange \\(LMA\\) .LM",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Limit Down",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Limit Move",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Limit Order",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Limit Order Book",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Limit Order Information System - LOIS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Limit Up",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Limit-On-Close \\(LOC\\) Order",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Limit-on-Open Order \\(LOO\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Limited Common Elements",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Limited Company \\(LC\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Limited Convertibility",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Limited Discretionary Account",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Limited Edition",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Limited Entrepreneur",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Limited Government",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Limited Liability",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Limited Liability Company - LLC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Limited Partner",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Limited Partnership - LP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Limited Partnership Unit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Limited Power Of Attorney - LPOA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Limited Purpose Flexible Spending Arrangement \\(LPFSA\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Limited Purpose Trust Company",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Limited Recourse Debt",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Limited Risk",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Limited Service Bank",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Limited Trading Authorization",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Lindahl Equilibrium",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Linden Dollar",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Linder Hypothesis",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "LindeX",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Lindsay Lohan Stock Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Line Chart",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Line Graph",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Line Of Best Fit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Line Of Business Limitations",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Line Of Credit - LOC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Line-of-Credit Payment Plan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Linear Price Scale",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Linear Relationship",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Linearly Weighted Moving Average",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Linkage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Linked Exchange Rate System",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Linked Savings Account",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Linked Transfer Account",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Lintner's Model",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Lion economies",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Lipper Indexes",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Lipper Leader",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Lipstick Effect",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Lipstick Entrepreneurs",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Liquefaction",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Liquefied Natural Gas \\(LNG\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Liquid Alternatives",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Liquid Asset",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Liquid Certificate Of Deposit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Liquid Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Liquid Yield Option Note \\(LYON\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Liquidate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Liquidated Damages",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Liquidating Dividend",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Liquidating Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Liquidation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Liquidation Differential",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Liquidation Level",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Liquidation Margin",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Liquidation Preference",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Liquidation Value",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Liquidator",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Liquidity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Liquidity Adjustment Facility",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Liquidity Coverage Ratio - LCR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Liquidity Crisis",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Liquidity Cushion",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Liquidity Event",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Liquidity Gap",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Liquidity Path",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Liquidity Preference Theory",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Liquidity Premium",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Liquidity Ratios",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Liquidity Risk",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Liquidity Squeeze",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Liquidity Trap",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Lis Pendens",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Lisbon Treaty",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Lisk",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "List Price",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Listed",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Listed Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Listed Property",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Listed Security",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Listing Agreement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Listing Requirements",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Litecoin",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Litecoin Cash \\(LCC\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Litecoin Mining",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Litigation Risk",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Little Board",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Littoral Land",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Living and Death Benefit Riders",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Living Trust",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Living Wage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Living Will",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "LKR \\(Sri Lankan Rupee\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "LLC Operating Agreement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Lloyd's Of London",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Lloyds Organizations",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Load",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Load Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Load Spread Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Load-Adjusted Return",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Load-Waived Funds",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Loan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Loan Application Fee",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Loan Commitment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Loan Committee",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Loan Constant",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Loan Credit Default Swap \\(LCDS\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Loan Credit Default Swap Index - Markit LCDX",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Loan Grading",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Loan Life Coverage Ratio - LLCR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Loan Lock",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Loan Loss Provision",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Loan Modification",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Loan Modification Specialist",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Loan Note",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Loan Officer",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Loan Participation Note \\(LPN\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Loan Production Office \\(LPO\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Loan Register",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Loan Servicing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Loan Shark",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Loan Stock",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Loan Strip",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Loan Syndication",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Loan-To-Cost Ratio - LTC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Loan-To-Deposit Ratio - LDR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Loan-To-Value Ratio - LTV Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Lobby",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Lobster Trap",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Local",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Local Exchange Trading Systems",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Local Tax",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Local Volatility",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Locally-Capped Contract",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Lock In Profits",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Lock Limit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Lock Period",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Lock-Up Agreement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Lock-Up Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Lock-Up Period",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Lockbox Banking",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Lockdown",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Locked In",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Locked Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Locked-In Interest Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Locked-In Retirement Account - LIRA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Locus Sigilli",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Lodging Expenses",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Log-Normal Distribution",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Logarithmic Price Scale",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Logistics",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Logo",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Lombard Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "London Business School",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "London Interbank Bid Rate - Libid",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "London Interbank Mean Rate - LIMEAN",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "London International Financial Futures and Options Exchange \\(LIFFE\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "London Metal Exchange - LME",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "London Spot Fix",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "London Stock Exchange - LSE",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Long \\(or Long Position\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Long Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Long Dated Forward",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Long Hedge",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Long Inverse Floating Exempt Receipt - LIFER",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Long Jelly Roll",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Long Leg",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Long Market Value",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Long Put",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Long Run",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Long Run Incremental Cost - LRIC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Long Squeeze",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Long Straddle",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Long Tail",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Long Term",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Long The Basis",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Long-Dated Asset",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Long-Legged Doji",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Long-Run Average Total Cost \\(LRATC\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Long-Short Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Long-Tail Liability",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Long-Term Assets",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Long-Term Capital Gain or Loss",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Long-Term Capital Management \\(LTCM\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Long-Term Care \\(LTC\\) Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Long-Term Care Ombudsman",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Long-Term Debt",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Long-Term Debt To Capitalization Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Long-Term Debt To Total Assets Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Long-Term Equity Anticipation Securities \\(LEAPS\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Long-Term Growth \\(LTG\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Long-Term Incentive Plan - LTIP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Long-Term Investments",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Long-Term Liabilities",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Long/Short Equity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Long/Short Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Longevity Derivatives",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Longevity Risk",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Longitudinal Data",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Longshore and Harbor Workers' Compensation Act",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Longtime Homebuyer Tax Credit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Look Thru",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Look-Ahead Bias",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Look-Alike Contracts",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Look-Through Earnings",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Lookback Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Loonie",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Loophole",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Loose Credit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Lorenz Curve",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Losing The Points",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Losing Your Shirt",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Loss Adjustment Expense \\(LAE\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Loss And Loss-Adjustment Reserves To Policyholders' Surplus Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Loss Carryback",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Loss Carryforward",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Loss Constant",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Loss Cost",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Loss Development",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Loss Disallowance Rule - LDR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Loss Given Default - LGD",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Loss Leader Strategy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Loss Management",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Loss Payable Clause",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Loss Payee",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Loss Portfolio Transfer",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Loss Psychology",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Loss Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Loss Reserve",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Loss Settlement Amount",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "M-Pesa",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "M1",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "M2",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "M2M Economy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "M3",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ma And Pa Shop",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Maastricht Treaty",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mac Crawford",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Macaroni Defense",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Macau SAR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "China",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Macaulay Duration",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Machine Learning",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Macro Accounting",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Macro Environment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Macro Manager",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Macro Risk",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Macro Virus",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Macro-Hedge",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Macroeconomic Factor",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Macroeconomic Stabilization Fund \\(FEM\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Macroeconomic Swap",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Macroeconomics",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Macromarketing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Macroprudential Analysis",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "MAD",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "MAD \\(Moroccan Dirham\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mad Hatter",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Madeira Escudo",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Madrid Fixed Income Market .MF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Madrid SE CATS \\(MSE\\) .MC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Madrid Stock Exchange \\(MAD\\) .MA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Magic Formula Investing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Magna Cum Laude",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Magnet Employer",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Magnetic Ink Character Recognition Line \\(MICR\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Magnetic Stripe Card",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mail",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Internet Or Telephone Order Merchandise Rule",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Main Home",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Main Street",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mainstream Economics",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Maintenance Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Maintenance Expenses",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Maintenance Margin",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Major Fraud Act Of 1988",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Major Pairs",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Majority Shareholder",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Make A Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Make To Order - MTO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Make To Stock - MTS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Make Whole Call \\(Provision\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Make-or-Buy Decision",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Make-to-Assemble \\(MTA\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Making Home Affordable",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Malfeasance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Malpractice Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Malware",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Man-In-The-Middle Fraud",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Man-Year",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Managed Account",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Managed Currency",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Managed Forex Accounts",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Managed Futures",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Managed Futures Account",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Managed Money",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Management And Employee Buyout - MEBO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Management Audit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Management Buy-In - MBI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Management Buyout - MBO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Management By Objectives - MBO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Management Discussion and Analysis - MD&A",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Management Fee",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Management Investment Company",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Management Risk",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Management Tenure",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Manager of Managers - MoM",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Manager Universe \\(Benchmark\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Managerial Accounting",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mancession",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Manchester Business School - MBS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mandatorily Redeemable Shares",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mandatory Binding Arbitration",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mandatory Convertible",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mandatory Mortgage Lock",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mandatory Redemption Schedule",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Manderson Graduate School of Business",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Manifest Variable",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Manifestation Trigger",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Manipulation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Manual Excess",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Manual Execution",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Manual Trader",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Manual Trading",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Manufactured Housing - MH",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Manufactured Payment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Manufacturer's Suggested Retail Price - MSRP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Manufacturing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Manufacturing Cells",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Manufacturing Production",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Manufacturing Resource Planning \\(MRP II\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Maple Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Maquiladora",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "MAR Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Márcio A. Cypriano",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Margin",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Margin Account",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Margin Call",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Margin Creep",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Margin Debt",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Margin Loan Availability",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Margin of Safety",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Margin Pressure",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Marginable",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Marginal Analysis",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Marginal Benefit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Marginal Cost Of Funds",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Marginal Cost Of Production",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Marginal Land",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Marginal Lender",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Marginal Profit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Marginal Propensity To Consume \\(MPC\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Marginal Propensity To Import \\(MPM\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Marginal Propensity To Invest",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Marginal Propensity to Save \\(MPS\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Marginal Rate of Substitution",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Marginal Rate of Technical Substitution",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Marginal Rate of Transformation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Marginal Revenue \\(MR\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Marginal Revenue Product - MRP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Marginal Social Cost - MSC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Marginal Tax Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Marginal Utility",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Marginal VaR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Marginalism",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mario Draghi",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Marissa Mayer",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Marital Deduction",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Marital Property",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Marital Trust",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Maritime Law",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mark To Market - MTM",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mark Zuckerberg",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mark-To-Management",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mark-To-Market Losses",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mark-To-Model",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Markdown",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Market Access",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Market Approach",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Market Arbitrage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Market Average",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Market Basket",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Market Breadth",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Market Cannibalization",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Market Capitalization",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Market Capitalization Rule",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Market Challenger",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Market Conversion Price",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Market Cycles",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Market Depth",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Market Discipline",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Market Discount",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Market Disruption",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Market Distortion",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Market Dynamics",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Market Economy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Market Efficiency",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Market Exposure",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Market Failure",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Market Identifier Code \\(MIC\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Market If Touched - MIT",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Market Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Market Index Target-Term Security - MITTS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Market Indicators",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Market Is Off",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Market Is Up",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Market Jitters",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Market Leader",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Market Letter",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Market Maker",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Market Maven",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Market Momentum",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Market Neutral",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Market Neutral Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Market Order",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Market Orientation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Market Out Clause",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Market Overhang",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Market Penetration",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Market Perform",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Market Performance Committee",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Market Portfolio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Market Power",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Market Price",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Market Proxy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Market Psychology",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Market Research",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Market Risk",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Market Risk Premium",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Market Saturation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Market Segment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Market Segmentation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Market Segmentation Theory",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Market Sentiment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Market Share",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Market Standoff Agreement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Market Strategist",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Market Surveillance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Market Swoon",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Market Timing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Market Value",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Market Value Added - MVA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Market Value Clause",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Market Value Of Equity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Market Versus Quote - MVQ",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Market-Based Corporate Governance System",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Market-Maker Spread",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Market-On-Close Order or MOC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Market-On-Open Order \\(MOO\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Market-With-Protection Order",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Marketable Securities",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Marketable Security",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Marketing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Marketing Campaign",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Marketing Fraud",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Marketing Mix",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Marketing Plan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Marketing Strategy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Markets In Financial Instruments Directive - MiFID",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Marketweight",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Markov Analysis",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Markowitz Efficient Set",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Markup",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Marlboro Friday",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Marquee Asset",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Marriage Penalty",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Married Filing Jointly",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Married Filing Separately",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Married Put",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Marriott School of Business",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Marshall Plan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Martial Law",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Martin S. Feldstein",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Martingale System",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Marubozo",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Marxian Economics",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Marxism",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mass Customization",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mass Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mass Merchandising",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mass Payment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mass Production",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mass-Market Retailer",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Massively Open Online Course \\(MOOC\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Master Analyst in Financial Forensics \\(MAFF\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Master Certificate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Master Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Master Limited Partnership - MLP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Master Mortgage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Master Node \\(Cryptocurrency\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Master Notes",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Master Of Business Administration - MBA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Master of Public Administration - MPA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Master Swap Agreement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Master Trust",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Master-Feeder Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Master-Servant Rule",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Masterbrand",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "MasterCard Acquirer",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "MasterCard Card",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mat Hold Pattern",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Matador Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Match-Rate Funds",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Matched Book",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Matched Sale-Purchase Agreement - MSPA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Matching Contribution",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Matching Low",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Matching Orders",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Matching Pennies",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Matching Strategy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Material Amount",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Material Insider Information",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Material News",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Material Participation Tests",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Material Weakness",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Materials Requirements Planning \\(MRP\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mathematical Economics",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Matilda Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Matrix Trading",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Matt Taibbi",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mature Economy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mature Firm",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mature Industry",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Matured RRSP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Maturity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Maturity by Maturity Bidding - MBM",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Maturity Date",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Maturity Gap",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Maturity Guarantee",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Maturity Mismatch",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Maurice Allais",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Max Pain",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Maximizer",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Maximum Drawdown \\(MDD\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Maximum Foreseeable Loss",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Maximum Leverage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Maximum Loan Amount",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Maximum Loan-to-Value Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Maximum Wage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "May Day",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mays Business School - Texas A&M University",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "MazaCoin",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "MBA Purchase Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "MBA Refinance Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "MBIA Insurance Corporation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "MBS Pool Number",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "McCallum Rule",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "McClellan Oscillator",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "McClellan Summation Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "McDonough Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "McDonough School of Business",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "MCF - Thousand Cubic Feet",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "McFadden Act",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "McGinley Dynamic Indicator",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "McKinsey 7S Model",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "McMansion",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mean",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mean Return",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mean Reversion",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mean-Variance Analysis",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Meander Line",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Means Test",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Measuring Principle",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mechanic's Lien",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mechanical Investing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mechanism Design",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mechanism Design Theory",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Medallion Signature Guarantee",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Media Buy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Media Effect",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Media Kit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Median",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mediation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Medicaid",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Medical Cost Ratio - MCR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Medical Expenses",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Medical Identity Theft",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Medical Patent",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Medical Payments Coverage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Medical Savings Account \\(MSA\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Medical Underwriting",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Medicare",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Medicare Advantage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Medicare And Medicaid Fraud",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Medicare Hold Harmless Provision",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Medicare Part A",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hospital Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Medicare Part B Premiums",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Medicare Part D",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Medicare Star-Rating System",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Medicare Supplementary Medical Insurance \\(SMI\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Medicare Wages",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Medigap",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Medium Of Exchange",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Medium Term",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Medium Term Note - MTN",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Meeting of the Minds",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mega Cap",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mega Deal",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Megamerger",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Melbourne Business School",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mello-Roos",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Melt Up",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Member",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Member Firm",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Member Month",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Member of Household",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Member Of Household Test",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Member Payment Dependent Note",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Member Short-Sales Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Memorandum of Understanding - MOU",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Memory-Of-Price Strategy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Men's Underwear Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mendoza College of Business",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mental Accounting",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Menu Costs",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mercantile Safe Burglary",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mercantilism",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Merchandising",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Merchant Account",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Merchant Agreement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Merchant Bank",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Merchant Category Codes \\(MCC\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Merchant Discount Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Merger",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Merger Arbitrage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Merger Deficit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Merger Mania",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Merger Of Equals",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Merger Securities",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mergers and Acquisitions - M&A",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Merkle Root \\(Cryptocurrency\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Merkle Tree",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Merrill Lynch & Co.",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Merton Miller",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Merton Model",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mesokurtic",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Message Authentication Code - MAC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Metamask \\(Cryptocurrency\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Metcalf Report",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Metrics",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Metropolitan Statistical Area \\(MSA\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mexican Stock Exchange \\(MEX\\) .MX",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mezzanine Debt",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mezzanine Financing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Miami Stock Exchange",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Michael Bloomberg",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Michael Diekmann",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Michael Eisner",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Michael L. Eskew",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Michael Milken",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Michael S. Dell",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Michael Steinhardt",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Michigan Consumer Sentiment Index - MCSI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Michigan Leadership Studies",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Micky Arison",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Micro Account",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Micro Accounting",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Micro Cap",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Micro Manager",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Micro Mining \\(Cryptocurrency\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Micro Risk",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Micro-Hedge",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Micro-Investing Platform",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Micro-Lot",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Microcredit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Microeconomic Pricing Model",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Microeconomics",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Microenterprise",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Microfinance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Microinsurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Micromarketing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Micropayment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Microsavings",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mid-Atlantic Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mid-Cap",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mid-Cap Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mid-Cap Value Stock",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Middle Class",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Middle East and North Africa - MENA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Middle Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Middle Market Firm",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Middle Office",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Middle Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Middle-Income Countries \\(MICs\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Middleman",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Midgets",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Midstream",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "MiFID II",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Milan Stock Exchange \\(MIL\\) .MI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mileage Allowance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Military Bank",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Military Clause",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mill Levy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mill Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Millage Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Millennials: Finances",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Investing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "& Retirement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Milton Friedman",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mindshare",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mine And Yours",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mineral Rights",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mini Forex Account",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mini Madoff",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mini-Branch",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mini-Lot",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mini-Miranda Rights",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mini-Perm",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mini-Sized Dow Options",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mini-Tender",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Minimum Balance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Minimum Deposit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Minimum Down Payment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Minimum Efficient Scale",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Minimum Essential Coverage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Minimum Finance Charge",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Minimum Guaranteed Fill Order- MGF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Minimum Investment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Minimum Lease Payments",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Minimum Margin",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Minimum Monthly Payment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Minimum Payment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Minimum Price Contract",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Minimum Spend",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Minimum Wage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Minimum Yield",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Minimum-Interest Rules",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mining",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mining Pool",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Minority Interest",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Minority IPO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Minsky Moment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mint",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mint Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "MINTs \\(Mexico",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Indonesia",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Nigeria",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Turkey\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Minus Tick",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mirror Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mirror Trading",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Misappropriation Theory",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Miscellaneous Tax Credits",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Misery Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Misfeasance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mismatch",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mismatch Risk",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Misrepresentation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Misselling",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Missent Item",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mission Critical",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mission Statement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mississippi Company",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mist Browser",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "MIT Sloan School Of Management",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mixed Economic System",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mixed File",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mixed Lot",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "MJSD",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "MMK \\(Myanmar Kyat\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "MMK \\(Myanmar Kyat\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "MNT \\(Mongolian Tugrug\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mobile Advertising",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mobile Banking",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mobile Commerce",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mobile First Strategy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mobile Health",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mobile Marketing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mobile Payment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mobile Trading",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mobile Wallet",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mock Auction",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mode",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Model Risk",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Modern Portfolio Theory - MPT",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Modidor",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Modified Accelerated Cost Recovery System - MACRS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Modified Accrual Accounting",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Modified Adjusted Gross Income - MAGI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Modified Book Value",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Modified Cash Basis",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Modified Dietz Method",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Modified Duration",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Modified Endowment Contract - MEC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Modified Following",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Modified Gross Lease",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Modified Hikkake Pattern",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Modified Internal Rate Of Return - MIRR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Modified Pass-Through Certificate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Modified Payoff",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Modified Sharpe Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Modified Tenure Payment Plan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Modified Term Payment Plan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Modigliani-Miller Theorem - M&M",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Modus Operandi",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mogul",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Molecular Biology",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mom-and-Pop",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Momentum",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Momentum Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Momentum Investing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mompreneur",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Monaco MCO \\(Cryptocurrency\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "MonaCoin",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Monax \\(Cryptocurrency\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Monday Effect",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mondustrial Policy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Monero",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "MoneroV \\(Cryptocurrency\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Monetarism",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Monetarist",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Monetarist Theory",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Monetary Accord Of 1951",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Monetary Aggregates",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Monetary Base",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Monetary Conditions Index \\(MCI\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Monetary Control Act",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Monetary Item",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Monetary Policy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Monetary Reserve",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Monetary Theory",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Monetary Union Index of Consumer Prices - MUICP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Monetize",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Money",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Money At Call",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Money Center Banks",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Money Factor",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Money Flow",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Money Flow Index - MFI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Money Illusion",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Money Laundering",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Money Management",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Money Manager",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Money Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Money Market Account",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Money Market Account Xtra  \\(MMAX\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Money Market Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Money Market Hedge",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Money Market Investor Funding Facility - MMIFF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Money Market Yield",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Money on the Sidelines",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Money Order",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Money Supply",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Money Zero Maturity - MZM",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Money-Purchase Pension Plan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Money-Purchase Provisions",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Money-Weighted Rate of Return",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Moneyness",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Monoline",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Monoline Insurance Company",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Monopolist",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Monopolistic Competition",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Monopolistic Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Monopolistic State Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Monopoly",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Monopsony",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Monster Employment Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mont Pelerin Society",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Monte Carlo Simulation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Month-To-Month Tenancy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Monthly Active User \\(MAU\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Monthly Income Plan - MIP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Monthly Income Preferred Securities - MIPS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Monthly Treasury Average Index \\(MTA Index\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Monti Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Montreal Carbon Pledge",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Montreal Exchange",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Moody's",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Moody's Analytics",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Moody's Bond Survey",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Moofer",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Moore's Law",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "MOP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "MOP \\(Macanese Pataca\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Moral Hazard",
+      "FINTERM": "FINTERM"
+    }
+  ]
+}

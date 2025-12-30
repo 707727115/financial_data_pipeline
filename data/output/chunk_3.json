@@ -1,0 +1,4011 @@
+{
+  "metadata": {
+    "chunk_index": 3,
+    "total_chunks": 16,
+    "chunk_size": 1000,
+    "total_records": 15884,
+    "created_time": "2025-12-30T21:13:59.818783"
+  },
+  "data": [
+    {
+      "A": "Breadth of Market Theory",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Breadth Thrust Indicator",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Breadwinner",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Break",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Break Fee",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Break In Service",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Break Issue",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Break-Even Analysis",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Break-Even Price",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Breakage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Breakaway Gap",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Breakdown",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Breakeven Point \\(BEP\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Breakeven Tax Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Breakeven Yield",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Breakfast Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Breaking the Buck",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Breaking The Syndicate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Breakout",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Breakout Trader",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Breakpoint",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Breakpoint Sale",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Breakup Fee",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Breakup Value",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Breeder's Insurance Policy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Breentry",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bremain",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bremen Stock Exchange",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Brent Blend",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bretton Woods Agreement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Brexit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Brexodus",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bribe",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "BRIC ETF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Brick And Mortar",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bridge Bank",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bridge Financing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bridge Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bridge Loan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bring Your Own Device \\(BYOD\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Brinkmanship",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Britcoin",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "British Bankers Association - BBA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "British Columbia Securities Commission \\(BCSC\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "BRL \\(Brazilian Real\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Broad Evidence Rule",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Broad Form Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Broad Form Personal Theft Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Broad Form Property Damage Endorsement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Broad Form Storekeepers' Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Broad Index Synthetic Trust Offering - BISTRO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Broad Liquidity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Broad Money",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Broad Tape",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Broad-Based Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Broad-Based Weighted Average",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Broadband",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Broadcasters Liability Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Broadening Formation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Brochure Rule",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Broken Date",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Broker",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Broker Association",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Broker Booth Support System - BBSS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Broker Of Record",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Broker Price Opinion \\(BPO\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Broker's Call",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Broker's Open House",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Broker-Dealer",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Broker-Reseller",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Brokerage Account",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Brokerage Company",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Brokerage Department",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Brokerage Fee",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Brokerage General Agent",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Brokerage Supervisor",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Brokerage Window",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Brokered Certificate of Deposit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Brokered Deposit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Brokered Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Brought Over The Wall",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Brown Bag Meeting",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Brown Field Investment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Brunei Investment Agency",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "BSD \\(Bahamian Dollar\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "BTN \\(Bhutanese Ngultrum\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bubble",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bubble Company",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bubble Theory",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bubblecovery",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Buck",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Buck the Trend",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bucket",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bucket Shop",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bucketing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Budget Committee",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Budget Control Act - BCA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Budget Deficit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Budget Manual",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Budget Planning Calendar",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Budget Surplus",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Budget Variance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Budgetary Slack",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Buenos Aires Stock Exchange \\(BUE\\) .BA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Buffer Layer",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Buffett Rule",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "BUGS Index \\(HUI\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Build America Bonds - BABs",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Build-Operate-Transfer Contract",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Builders Risk Coverage Form",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Builders Risk Hull Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Building Activity Indicators",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Building and Loan Association",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Building And Personal Property Coverage Form",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Building Ordinance Coverage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Building Permits",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Building Society",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bulge",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bulge Bracket",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bulk Filing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bulk Sales Escrow",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bull",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bull Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bull Call Spread",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bull CD",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bull Flattener",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bull Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bull Position",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bull Put Spread",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bull Spread",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bull Steepener",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bull Trap",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bull Vertical Spread",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bull/Bear Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bulldog Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bulldog Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bullet",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bullet Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bullet Dodging",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bullet GIC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bullet Loan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bullet Repayment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bullet Trade",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bullet Transaction",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bullion",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bullion Coins",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bullion Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bullish Abandoned Baby",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bullish Belt Hold",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bullish Engulfing Pattern",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bullish Harami",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bullish Homing Pigeon",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bullpen",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bumbershoot Policy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bump-Up Certificate of Deposit - Bump-Up CD",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bunching",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bundesbank",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bundle Of Rights",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bundling",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bungalow",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bunny Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bunny Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Buoyant",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Burden Of Proof",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Burden Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bureau of Census",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bureau of Economic Analysis - BEA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bureau of Labor Statistics – BLS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bureau Of Public Debt",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bureau Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bureaucracy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Burgernomics",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Burial Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Burn Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Burning-Cost Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Burnout",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bursary Award",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Burst Basket",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Burstcoin",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bush Tax Cuts",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Business",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Business Activities",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Business and Personal Property Coverage Form - BPPCF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Business Asset",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Business Auto Coverage Form",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Business Automobile Policy \\(BAP\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Business Banking",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Business Bondage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Business Broker",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Business Consolidation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Business Continuation Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Business Continuity Planning \\(BCP\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Business Credit Card",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Business Credit Score",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Business Crime Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Business Cycle",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Business Cycle Indicators \\(BCI\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Business Day",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Business Development Bank of Canada - BDC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Business Development Company - BDC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Business Economics",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Business Ecosystem",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Business Ethics",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Business Exit Strategy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Business Expenses",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Business Guarantee",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Business Income",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Business Income Coverage Form",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "C",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "C Corporation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "C-Note",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "C-Share",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "C-Suite",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "C. Michael Armstrong",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "C. Steven McMillan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cabinet Crowd",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cable",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CAC 40",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CAD \\(Canadian Dollar\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cafeteria Plan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Caisse Populaire",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Calamity Call",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Calculated Intangible Value - CIV",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Calculation Agent",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Calcutta Stock Exchange \\(CAL\\) .CL",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Calendar Effect",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Calendar Spread",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Calendar Year",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Calendar Year Accounting Incurred Losses",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Calendar Year Experience",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Calexit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Calgary Dollar",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Call",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Call Auction",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Call Date",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Call Deposit Account",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Call Loan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Call Loan Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Call Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Call Money",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Call Money Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Call on a Call",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Call On A Put",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Call Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Call Over",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Call Premium",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Call Price",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Call Privilege",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Call Protection",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Call Provision",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Call Ratio Backspread",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Call Report",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Call Risk",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Call Rule",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Call Swaption",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Call to Action \\(CTA\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Call Warrant",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Callable Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Callable Certificate Of Deposit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Callable Common Stock",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Callable Preferred Stock",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Callable Security",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Callable Swap",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Called Away",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Calmar Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CalPERS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cambist",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cambridge Analytica",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cambrist",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CAMELS Rating System",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Camouflage Compensation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CAN SLIM",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Canada Education Savings Grant \\(CESG\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Canada Learning Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Canada Mortgage and Housing Corporation - CMHC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Canada Mortgage and Housing Corporation - CMHC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Canada Pension Plan \\(CPP\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Canada Premium Bond \\(CPB\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Canada Revenue Agency - CRA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Canada Savings Bond \\(CSB\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Canada's New Stock Exchange - CNQ",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Canadian Association Of Petroleum Producers - CAPP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Canadian Capital Markets Association \\(CCMA\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Canadian Competition Act",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Canadian Council Of Insurance Regulators - CCIR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Canadian Deposit Insurance Corporation - CDIC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Canadian Depository For Securities Limited - CDS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Canadian Derivatives Clearing Corporation \\(CDCC\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Canadian Dollar - CAD",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Canadian Income Trust",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Canadian Institute Of Actuaries - CIA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Canadian Institute Of Chartered Accountants - CICA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Canadian Investor Protection Fund - CIPF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Canadian Originated Preferred Securities - COPrS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Canadian Overnight Money Market Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Canadian Rollover Mortgage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Canadian Royalty Trust \\(CanRoy\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Canadian Securities Administrators \\(CSA\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Canadian Securities Course \\(CSC™\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Canadian Securities Institute \\(CSI\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Canary Call",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cancel Former Order - CFO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cancelable Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Canceled Check",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Canceled Order",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cancellation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cancellation of Debt \\(COD\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cancellation Provision Clause",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Candlestick",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Canine Liability Exclusion",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cantor Futures Exchange",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cap",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cap And Trade",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capacity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capacity Cost",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capacity Management",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capacity Requirements Planning - CRP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capacity Utilization Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cape Cod Method",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CAPE Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capital",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capital Account",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capital Accumulation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capital Addition",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capital Adequacy Ratio - CAR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capital Allocation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capital Allocation Line - CAL",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capital Allowance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capital Appreciation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capital Appreciation Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capital Asset",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capital Asset Pricing Model - CAPM",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capital Assistance Program",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capital At Risk \\(CaR\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capital Base",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capital Blockade",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capital Budgeting",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capital Buffer",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capital Commitment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capital Consumption Allowance \\(CCA\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capital Control",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capital Cost Allowance - CCA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capital Decay",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capital Dividend",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capital Dividend Account - CDA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capital Employed",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capital Expenditure \\(CAPEX\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capital Flight",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capital Flows",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capital Formation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capital Funding",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capital Gain",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capital Gains Distribution",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capital Gains Exposure - CGE",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capital Gains Tax",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capital Gains Treatment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capital Gains Yield",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capital Gearing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capital Goods",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capital Goods Price Index - CGPI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capital Goods Sector",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capital Growth",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capital Growth Strategy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capital Guarantee Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capital Improvement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capital Injection",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capital Intensive",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capital Investment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capital Investment Analysis",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capital Investment Factors",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capital IQ",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capital Lease",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capital Loss",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capital Loss Carryover",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capital Loss Coverage Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capital Maintenance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capital Market Line - CML",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capital Markets",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capital Markets Group",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capital Note",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capital Outflow",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capital Pool Company \\(CPC\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capital Project",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capital Purchase Program - CPP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capital Rationing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capital Recovery",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capital Reduction",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capital Requirement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capital Reserve",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capital Risk",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capital Saturation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capital Share",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capital Stock",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capital Stock Insurance Companies",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capital Strike",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capital Structure",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capital Surplus",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capital Tax",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capital Transfer Tax",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capitalism",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capitalization",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capitalization Change",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capitalization of Earnings",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capitalization Of Profits",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capitalization Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capitalization Ratios",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capitalization Structure",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capitalization Table",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capitalization-Weighted Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capitalize",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capitalized Cost",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capitalized Cost Reduction",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capitalized Interest",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capitalized Lease Method",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capitated Contract",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capitation Payments",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capitulation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Caplet",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capped Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capped Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capped Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capped Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Capping",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Captive Agent",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Captive Finance Company",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Captive Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Captive Insurance Company",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Captive Real Estate Investment Trust",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Captive Value Added \\(CVA\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Caput",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Car Allowance Rebate System - CARS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Car Title Loan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Caracas Stock Exchange \\(CCS\\) .CR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Carbon Credit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Carbon Dioxide Tax",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Carbon Disclosure Rating",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Carbon Trade",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Carbon-Paper Packets",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Card Reader",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Card Recovery Bulletin",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Card-Not-Present Fraud",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Card-Present Fraud",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cardano",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cardboard Box Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cardholder Agreement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Carding",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Carding Forum",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Care",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Custody Or Control \\(CCC\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Career-Ending Move",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Caribbean Community and Common Market \\(CARICOM\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Caribbean Development Bank \\(CDB\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Caribbean Free Trade Association \\(CARIFTA\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Caribbean Single Market and Economy \\(CSME\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Carla Cico",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Carlos Criado-Perez",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Carlson School of Management",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Carmack Amendment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Carriage And Insurance Paid To \\(CIP\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Carriage Paid To \\(CPT\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Carried Interest",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Carroll School of Management",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Carrot Equity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Carry Grid",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Carry Trade",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Carrying Broker",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Carrying Charge",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Carrying Charge Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Carrying Cost Of Inventory",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Carrying Costs",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Carrying Value",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Carryover Basis",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Carryover Provision",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Carte Blanche",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cartel",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Carve-Out",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cascade Tax",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Case Management",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cash",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cash Account",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cash Accounting",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cash Accumulation Method",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cash Advance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cash Allowance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cash and Carry Transaction",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cash And Cash Equivalents - CCE",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cash Asset Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cash Available For Debt Service - CADS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cash Available For Distribution - CAD",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cash Awards",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cash Back",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cash Balance Pension Plan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cash Basis",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cash Basis Loan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cash Basis Taxpayer",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cash Bonus",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cash Book",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cash Budget",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cash Card",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cash Charge",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cash Collateral",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cash Commodity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cash Concentration and Disbursement \\(CCD\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cash Contract",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cash Conversion Cycle - CCC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cash Cost",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cash Cow",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cash Delivery",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cash Disbursement Journal",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cash Discount",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cash Distribution Per Unit \\(CDPU\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cash Dividend",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cash Earnings Per Share - Cash EPS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cash Equity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cash Equivalents",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cash Flow",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cash Flow After Taxes - CFAT",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cash Flow From Financing Activities",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cash Flow From Investing Activities",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cash Flow From Operating Activities \\(CFO\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cash Flow Loan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cash Flow Per Share",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cash Flow Plans",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cash Flow Return On Investment - CFROI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cash Flow Statement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cash Flow To Capital Expenditures - CF to CAPEX",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cash Flow Underwriting",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cash Flow-to-Debt Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cash for Bond Lending",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cash For Caulkers",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cash for Clunkers",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cash for Refrigerators",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cash Hoard",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cash In Advance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cash Investment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cash Is King",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cash Liquidation Distribution",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cash Management",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cash Management Bill - CMB",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cash Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cash Neutral",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cash on Delivery \\(COD\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cash or Deferred Arrangement \\(CODA\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cash Per Share",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cash Plus Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cash Position",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cash Price",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cash Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cash Refund Annuity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cash Reserves",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cash Return On Assets Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cash Return on Capital Invested \\(CROCI\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cash Return On Gross Investment - CROGI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cash Settlement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cash Surrender Value",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cash Trading",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cash Transaction",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cash Trigger",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cash Value Accumulation Test \\(CVAT\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cash Value Added - CVA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cash Value Life Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cash Wages",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cash-And-Carry Trade",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cash-and-Carry-Arbitrage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cash-and-Stock Dividend",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cash-Based Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cash-Flow Financing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cash-On-Cash Return",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cash-on-Cash Yield",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cash-Or-Nothing Call",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cash-or-Nothing Put",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cash-Out Refinance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cash-Settled Options",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cashier's Check",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cashless Conversion",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cashless Exercise",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Casino Finance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Casper",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cass Freight Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cássio Casseb Lima",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Casualty Actuarial Society - CAS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Casualty And Theft Losses",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Casualty Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cat Fishing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cat Spread",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Catalog Of Federal Domestic Assistance – CFDA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Catalyst",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Catastrophe Accumulation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Catastrophe Bond - CAT",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Catastrophe Call",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Catastrophe Equity Put \\(CatEPut\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Catastrophe Excess Reinsurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Catastrophe Futures",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Catastrophe Hazard",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Catastrophe Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Catastrophe Loss Index - CLI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Catastrophe Reinsurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Catastrophe Swap",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Catastrophic Health Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Catastrophic Illness Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Catch-Up Contribution",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Catch-Up Effect",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Category Killer",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cats And Dogs",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Caveat",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Caveat Emptor",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Caveat Subscriptor",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CB Leading Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CBI Realized Sales",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CBOE Nasdaq Volatility Index \\(VXN\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CBOE Russell 2000® Volatility Index \\(RVX\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CD Ladder",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cease and Desist",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ceded Reinsurance Leverage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cedent",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ceding Commission",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ceding Company",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ceiling",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Celler-Kefauver Act",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Celtic Tiger",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Center For Research In Security Prices - CRSP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Centers for Medicare and Medicaid Services \\(CMS\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Centipede Game",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Central Bank",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Central Counterparty Clearing House - CCP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Central Guarantee Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Central Limit Theorem - CLT",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Central Loss Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Central Provident Fund - CPF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Central Purchasing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Central Registration Depository \\(CRD\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Centralized Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Centrally Planned Economy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Centre for European Economic Research",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Centre For European Policy Studies \\(CEPS\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CEO Confidence Survey",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Certain And Continuous",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Certainty Equivalent",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Certificate in Investment Performance Measurement \\(CIPM\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Certificate Of Accrual On Treasury Security \\(CATS\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Certificate Of Deposit - CD",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Certificate of Deposit Account Registry Service - CDARS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Certificate Of Deposit Index - CODI Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Certificate Of Government Receipts - COUGRs",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Certificate of Indebtedness",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Certificate Of Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Certificate Of Need",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Certificate Of Origin - CO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Certificate of Participation - COP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Certificate Of Title",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Certificated Stock",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Certified Annuity Specialist - CAS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Certified Anti-Money Laundering Specialist - CAMS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Certified Asset Protection Analyst - CAPA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Certified Bank Auditor - CBA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Certified Check",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Certified Commercial Investment Member - CCIM",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Certified Consumer Debt Specialist - CCDS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Certified Credit Executive - CCE",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Certified Data Processor - CDP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Certified Divorce Financial Analyst - CDFA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Certified Employee Benefit Specialist",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Certified Financial Divorce Practitioner - CFDP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Certified Financial Planner - CFP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Certified Financial Statement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Certified Fraud Examiner - CFE",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Certified Fund Specialist - CFS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Certified Information Systems Auditor - CISA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Certified Insolvency And Restructuring Accountant - CIRA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Certified Internal Auditor - CIA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Certified Investment Management Consultant - CIMC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Certified Investment Management Specialist - CIMS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Certified Management Accountant \\(CMA\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Certified Public Accountant - CPA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Certified Senior Consultant - CSC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Certified Treasury Professional \\(CTP\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Certified Trust and Financial Advisor - CTFA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Certified Valuation Analyst - CVA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "César Alierta Izuel",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cession",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cestui Que Vie",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ceteris Paribus",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CFA Franc",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CFA Institute",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CFLEX",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Chaebol Structure",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Chaikin Oscillator",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Chain Banking",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Chain Ladder Method \\(CLM\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Chain Of Title",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Chain Store Sales",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Chain-Weighted CPI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Chained Payment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Chair of the Board \\(COB\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Chairman",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Challenger Job-Cuts Report",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Chamber of Commerce",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Chameleon Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Champagne Stock",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Chande Momentum Oscillator",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Chandelier Bid",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Change",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Change In Demand",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Change In Supply",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Changer",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Channel",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Channel Check",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Channel Stuffing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Channeling",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Chaos Theory",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Chaplain Malpractice Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Chapter 10",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Chapter 11",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Chapter 12",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Chapter 13",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Chapter 15",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Chapter 7",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Chapter 9",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Character Loan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Characteristic Line",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Charge And Discharge Statement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Charge Card",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Charge-Off",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Charge-Off \\(Corporate Finance\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Charge-Off Rate \\(Credit Card\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Chargeable Gain",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Chargeback",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Chargeback Period",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Charging Bull",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Charging Order",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Charitable Contributions Deduction",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Charitable Donation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Charitable Gift Annuity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Charitable Gift Life Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Charitable Lead Trust",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Charitable Remainder Annuity Trust",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Charitable Remainder Trust",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Charitable Split-Dollar Insurance Plan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Charles M. Cawley",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Charles Milhaud",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Charlie Ergen",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Charlie Munger",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Charm \\(Delta Decay\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Chart Formation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Chart of Accounts",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Chartalism",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Charter",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Chartered Accountant - CA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Chartered Advisor for Senior Living \\(CASL\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Chartered Alternative Investment Analyst \\(CAIA\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Chartered Asset Manager - CAM",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Chartered Bank",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Chartered Business Valuator - CBV",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Chartered Financial Analyst \\(CFA\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Chartered Financial Consultant \\(ChFC\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Chartered Financial Risk Engineer - CFRE",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Chartered Insurance Professional \\(CIP\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Chartered Investment Counselor - CIC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Chartered Life Underwriter \\(CLU\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Chartered Market Analyst - CMA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Chartered Market Technician - CMT",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Chartered Mutual Fund Counselor - CMFC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Chartered Portfolio Manager - CPM",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Chartered Property Casualty Underwriter \\(CPCU\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Chartered Retirement Planning Counselor \\(CRPC\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Chartered Retirement Plans Specialist \\(CRPS\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Chartered Trust And Estate Planner",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Chartered Wealth Manager - CWM",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Chartist",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Chasing Nickles Around Dollar Bills",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Chasing the Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Chastity Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Chatbot",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Chattel",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Chattel Mortgage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Chattel Mortgage Non-Filing Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cheap Jack",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cheap Money",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cheap Stock",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cheapest to Deliver - CTD",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Check",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Check Clearing For The 21st Century Act - Check 21",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Check Conversion",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Check Hold",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Check Representment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Check Routing Symbol",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Check Safekeeping",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Checkable Deposits",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Checkbook",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Checking Account",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Checkless Society",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Checks And Balances",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Chemicals Industry ETF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cherry Picking",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CHF \\(Swiss Franc\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CHF \\(Swiss Franc\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Chi Square Statistic",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Chicago Board of Trade - CBOT",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Chicago Board Options Exchange \\(CBOE\\) VIX of VIX \\(VVIX\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Chicago Board Options Exchange - CBOE",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Chicago Mercantile Exchange - CME",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Chicago School",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Chicken",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Chicken Tax",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Chief Executive Officer - CEO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Chief Financial Officer - CFO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Chief Information Officer - CIO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Chief Investment Officer \\(CIO\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Chief Legal Officer \\(CLO\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Chief Operating Officer - COO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Chief Risk Officer \\(CRO\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Chief Security Officer - CSO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Chief Technology Officer - CTO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Chikou Span",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Child And Dependent Care Credit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Child Support",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Child Tax Credit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Children’s Health Insurance Program \\(CHIP\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Chill",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "China Concepts Stock",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "China Credit Information Service - CCIS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "China Currency Bill",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "China ETF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "China Europe International Business School \\(CEIBS\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "China Investment Corporation - CIC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "China Securities Regulatory Commission - CSRC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "China's State Administration Of Foreign Exchange \\(SAFE\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "China-Africa Development Fund - CADFund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Chinese Depositary Receipt - CDR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Chinese Hedge",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Chinese Wall",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Chip Card",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Chip-And-PIN Card",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Chip-And-Signature Card",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Choice Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Choke Price",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Chooser Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Choppy Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Christmas Club",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Christmas Island Dollar",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Christmas Tree",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Christmas Tree \\(oil and gas\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Christy Walton",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Chung Ju-yung",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Churn Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Churning",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cincinnati Stock Exchange - CSE",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CINS Number",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Circle \\(Financial Services Company\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Circle Pay App",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Circuit Breaker",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Circuitism",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Circular Flow Of Income",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Circular Merger",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Circular Trading",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Circulating Capital",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Circus Swap",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Citizen Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Citizenship Test",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CIVETS \\(Colombia",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Indonesia",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Vietnam",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Egypt",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Turkey and South Africa\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Civil Authority Clause",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Civil Commotion",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Civil Damages",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Civil Money Penalty - CMP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Civil Rights Act of 1964",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Civil Service Retirement System - CSRS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Civilian Labor Force",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Claims Adjuster",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Claims Reserve",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Claims-Made Multiplier",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Claims-Made Policy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Clandestine Takeover",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Clash Reinsurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Class 1 Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Class 2 Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Class 3-6 Bonds",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Class A Shares",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Class Action",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Class B Shares",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Class Of Shares",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Classical Economics",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Classical Growth Theory",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Classified Board",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Classified Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Classified Loan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Classified Shares",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Claused Bill Of Lading",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Clawback",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Clayton Antitrust Act",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Clean Balance Sheet",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Clean Bill Of Lading",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Clean Float",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Clean Price",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Clean Shares",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Clean Sheeting",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Clean Your Skirts",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Clean-Up Requirement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cleantech",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cleanup Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Clear Business Setting Test",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Clear Title",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Clear-Space Clause",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Clearance Certificate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cleared Funds",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Clearing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Clearing Broker",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Clearing Corporation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Clearing Fee",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Clearing House",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Clearing House Automated Payments System \\(CHAPS\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Clearing House Electronic Subregister System - CHESS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Clearing House Funds",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Clearing House Interbank Payments System \\(CHIPS\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Clearing Member Trade Agreement \\(CMTA\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Clearing Price",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Clearstream International",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cleave",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Click And Mortar",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Click Fraud",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Click-Through Rate \\(CTR\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Client Base",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Client Centric",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Client Facing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Clientele Effect",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cliff Vesting",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Clifford Trust",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Climate Finance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Climax",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Clinical Trials",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Clinton Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Clintonomics",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cliometrics",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cliquet",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Clive W.J. Granger",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Clone Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cloning",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Close",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Close Corporation Plan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Close Location Value \\(CLV\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Close Period",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Close Position",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Close To Money \\(CTM\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Closed Account",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Closed Corporation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Closed Economy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Closed Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Closed Loop Card",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Closed Loop MRP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Closed To New Accounts",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Closed to New Investors",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Closed Virtual Currency",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Closed-End Credit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Closed-End Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Closed-End Indenture",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Closed-End Lease",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Closed-End Management Company",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Closed-End Mortgage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Closed-Market Transaction",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Closely Held Corporation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Closely Held Shares",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Closely Held Stock",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Closet Indexing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Closing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Closing Bell",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Closing Costs",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Closing Cross",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Closing Entry",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Closing Offset \\(CO\\) Order",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Closing Points",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Closing Price",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Closing Quote",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Closing Range",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Closing Statement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Closing Tick",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cloud Computing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cloud Hijacking",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cloud Mining",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cloud on Title",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cloud Security",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cloud Storage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Clowngrade",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CLP \\(Chilean Peso\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Club Deal",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CLUE Report",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Clunker",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cluster Analysis",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CMBX Indexes",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CMG Plan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CMT Association",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CNN Effect",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CNY",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CNY \\(China Yuan Renminbi\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Co-Applicant",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Co-Borrower",
+      "FINTERM": "FINTERM"
+    }
+  ]
+}

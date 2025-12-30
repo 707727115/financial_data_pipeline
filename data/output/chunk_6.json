@@ -1,0 +1,4011 @@
+{
+  "metadata": {
+    "chunk_index": 6,
+    "total_chunks": 16,
+    "chunk_size": 1000,
+    "total_records": 15884,
+    "created_time": "2025-12-30T21:13:59.829824"
+  },
+  "data": [
+    {
+      "A": "Elder-Ray Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Elderly and Disabled Credit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Election Period",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Elective-Deferral Contribution",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Electric Utilities Industry ETF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Electronic Benefit Transfer \\(EBT\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Electronic Bill Payment & Presentment - EBPP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Electronic Blue Sheet \\(EBS\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Electronic Check",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Electronic Check Presentment - ECP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Electronic Commerce \\(e-commerce\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Electronic Communication Network \\(ECN\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Electronic Currency Trading",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Electronic Data Gathering",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Analysis and Retrieval - EDGAR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Electronic Federal Tax Payment System \\(EFTPS\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Electronic Filing - E-File",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Electronic Funds Transfer Act",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Electronic Meeting System - EMS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Electronic Money",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Electronic Payments Network - EPN",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Electronic Retailing - E-tailing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Electronic Transfer Account - ETA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Elephants",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Elevator Pitch",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Eli Broad College Of Business - Michigan State University",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Eligible Automatic Contribution Arrangements - EACAs",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Eligible Commercial Entity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Eligible Contract Participant",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Eligible Rollover Distribution",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Eligible Transfer",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Elimination Period",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Elinor Ostrom",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Elite Status",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Elliott Wave Theory",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Elm Street Economy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Elves",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Email Money Transfer \\(EMT\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Embargo",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Embedded Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Embedded Value",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Embezzlement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Emblements",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Embossed Card",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Emergence Plan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Emergency Banking Act of 1933",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Emergency Credit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Emergency Economic Stabilization Act \\(EESA\\) of 2008",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Emergency Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Emerging Industry",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Emerging Issues Task Force - EITF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Emerging Market Economy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Emerging Market ETF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Emerging Market Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Emerging Markets Bond Index - EMBI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Emigration",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Eminent Domain",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Emirates Interbank Offered Rate \\(EIBOR\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Emirates Investment Authority - EIA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Emissions Reduction Purchase Agreement \\(ERPA\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Emolument",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Emotional Neutrality",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Empire Building",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Empirical Duration",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Empirical Probability",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Empirical Rule",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Employee Benefits Security Administration \\(EBSA\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Employee Buyout \\(EBO\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Employee Contribution Plan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Employee Engagement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Employee Retirement Income Security Act - ERISA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Employee Savings Plan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Employee Share Ownership Trust \\(ESOT\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Employee Stock Option - ESO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Employee Stock Ownership Plan - ESOP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Employee Stock Purchase Plan - ESPP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Employee Trust",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Employer Identification Number - EIN",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Employer's Liability Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Employer-Sponsored Plan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Employment Act Of 1946",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Employment Agency Fees",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Employment and Training Administration \\(ETA\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Employment Cost Index \\(ECI\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Employment Insurance \\(EI\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Employment Situation Report",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Employment-To-Population Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Empty Suit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "EMV",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Encore Career",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Encroachment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Encryption",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Encumbered Securities",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Encumbrance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "End Loan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "End of Day Order",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "End-To-End",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "End-User",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ending Inventory",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ending Market Value \\(EMV\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Endogenous Growth",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Endogenous Growth Theory",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Endogenous Variable",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Endorsement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Endorser",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Endowment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Endowment Effect",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Endowment Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Endowment Loan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Enduring Purpose",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Energy And Commerce Committee",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Energy Derivatives",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Energy ETFs",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Energy Improvement Mortgage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Energy Information Administration \\(EIA\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Energy Institute - EI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Energy Resources Conservation Board - ERCB",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Energy Return On Investment - EROI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Energy Risk Professional - ERP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Energy Sector",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Energy Tax",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Energy Tax Credit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Energy Trust",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Engagement Letter",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Engel's Law",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Enhanced Index Fund - EIF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Enhanced Indexing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Enhanced Oil Recovery \\(EOR\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Enjin Coin ENJ \\(Cryptocurrency\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Enrolled Agent - EA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Enron",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Enroned",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Enronomics",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Enterprise Application Integration",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Enterprise For The Americas Initiative - EAI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Enterprise Information Management \\(EIM\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Enterprise Investment Scheme or EIS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Enterprise Mobility",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Enterprise Mobility Management \\(EMM\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Enterprise Multiple",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Enterprise Resource Planning - ERP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Enterprise Risk Management",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Enterprise Value \\(EV\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Enterprise Value-To-Sales - EV/Sales",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Enterprise Zone",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Enterprise-Value-To-Revenue Multiple - EV/R",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Entitlement Offer",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Entity Theory",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Entity Trading Account",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Entity-Purchase Agreement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Entrance Fee",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Entrepôt",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Entrepreneur",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Entropy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Entrusted Loan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Entry Point",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Envelope",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Envelope Channel",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Environmental Economics",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Environmental Impact Statement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Environmental Protection Agency \\(EPA\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Environmental Tariff",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Environmental",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Social and Governance \\(ESG\\) Criteria",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "EOS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Equal Credit Opportunity Act \\(ECOA\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Equal Employment Opportunity Commission \\(EEOC\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Equal Weight",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Equalization Payments",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Equalization Reserve",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Equalizing Dividend",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Equated Monthly Installment - EMI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Equation of Exchange",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Equilibrium",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Equilibrium Quantity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Equipment Trust Certificate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Equitable Division",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Equitable Relief",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Equitable Subrogation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Equity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Equity Accounting",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Equity Capital Market - ECM",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Equity Co-Investment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Equity Commitment Note - ECN",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Equity Compensation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Equity Curve",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Equity Derivative",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Equity Financing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Equity Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Equity Income",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Equity Linked Foreign Exchange Option - ELF-X",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Equity Linked Note - ELN",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Equity Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Equity Market Capitalization",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Equity Market Neutral",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Equity Method",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Equity Multiplier",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Equity Participation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Equity Premium Puzzle - EPP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Equity Risk Premium",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Equity Stripping",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Equity Style Box",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Equity Swap",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Equity Unit Investment Trust",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Equity-Efficiency Tradeoff",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Equity-Indexed Universal Life Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Equity-Linked Security - ELKS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Equivalent Annual Annuity Approach - EAA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Equivalent Annual Cost - EAC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Equivalent Flat Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Equivalent Martingale Measures",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Equivolume",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Erasure Guarantee",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Eric Daniels",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Eric S. Maskin",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Erosion",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Erroneous Trade",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Error Of Principle",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Error Resolution",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Error Term",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Errors And Omissions Insurance - E&O",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ESADE Business School",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Escalator Clause",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Escalator Pitch",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Escheat",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Escrow",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Escrow Agent",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Escrow Agreement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Escrow Receipt",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Escrowed Shares",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Escrowed To Maturity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Esoteric Debt",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "eSports",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Essential Health Benefits",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Estate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Estate Freeze",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Estate Planning",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Estate Tax",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Estimated Current Return",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Estimated Long-Term Return",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Estimated Recovery Value \\(ERV\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Estimated Tax",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Estimated Ultimate Recovery - EUR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Estoppel",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ETB \\(Ethiopian Birr\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ETF Futures and Options",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ETF of ETFs",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ETF Sponsor",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ETF Wrap",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ether \\(Cryptocurrency\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ethereum",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ethereum Classic",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ethereum Enterprise Alliance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ethical Investing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Euler's Constant",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "EUR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Eurasian Economic Union \\(EAEU\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "EUREX",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Euro",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Euro Deposit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Euro ETF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Euro Feds",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Euro Interbank Offer Rate - Euribor",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Euro LIBOR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Euro Medium Term Note - EMTN",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Euro Notes",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Euro Overnight Index Average - Eonia",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Euro STOXX 50 Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "EURO STOXX Sustainability Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Eurobank",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Eurobond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Eurocheck",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Euroclear",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Eurocommercial Paper",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Eurocredit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Eurocurrency",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Eurocurrency Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Eurodollar",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Eurodollar Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Euroequity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Eurogroup",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Euromarket",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Euromoney Country Risk",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Euronext",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Euronext Dublin",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Europe",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Australasia",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Far East \\(EAFE\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Europe",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Middle East and Africa - EMEA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "European Bank for Reconstruction and Development - EBRD",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "European Banking Authority \\(EBA\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "European Best Bid And Offer - EBBO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "European Callable Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "European Capital Markets Institute - ECMI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "European Central Bank - ECB",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "European Community - EC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "European Credit Research Institute - ECRI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "European Currency Quotation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "European Currency Unit - ECU",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "European Customs Union",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "European Depositary Receipt - EDR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "European Economic and Monetary Union \\(EMU\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "European Economic Area \\(EEA\\) Agreement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "European Financial Stability Facility - EFSF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "European Financial Stablisation Mechanism \\(EFSM\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "European Investment Bank - EIB",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "European Life Settlement Association - ELSA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "European Medicines Agency \\(EMA\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "European Monetary System - EMS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "European Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "European Sovereign Debt Crisis",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "European Terms",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "European Union - EU",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Eurosclerosis",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Eurostat",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Eurostrip",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Euroyen",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Euroyen Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Eurozone",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "EV/2P Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Eva Longoria Stock Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Even Lot",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Evening Star",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Evening Up",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Event Driven Strategy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Event Of Default",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Event Risk",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Event Study",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Event-Linked Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Everest Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Evergreen \\(Contract Provision\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Evergreen Funding",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Evergreen Loan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Evergreen Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Eviction",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Evolutionary Economics",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ex Coupon",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ex Gratia Payment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ex Works \\(EXW\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ex-Ante",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ex-Date",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ex-Distribution",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ex-Dividend",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ex-Legal",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ex-Post",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ex-Post Risk",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ex-Rights",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ex-Warrant",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Exception Item",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Exceptional Item",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Excess Accumulation Penalty",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Excess Capacity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Excess Cash Flow",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Excess Crude Account",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Excess Employer Withholding",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Excess Judgment Loss",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Excess Kurtosis",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Excess Limits Premium",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Excess Loans",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Excess Margin Deposit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Excess of Line Reinsurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Excess Of Loss Reinsurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Excess Profits Tax",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Excess Reserves",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Excess Returns",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Excess Spread",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Exchange",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Exchange Control",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Exchange Distribution",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Exchange Fees",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Exchange Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Exchange of Futures for Physical - EFP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Exchange Privilege",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Exchange Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Exchange Rate Mechanism \\(ERM\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Exchange Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Exchange Stabilization Fund \\(ESF\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Exchange Traded Derivative",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Exchange Traded Managed Fund - ETMF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Exchange Traded Notes - ETN",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Exchange Traded Products – ETP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Exchange-Traded Binary Options",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Exchange-Traded Commodity \\(ETC\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Exchange-Traded Fund \\(ETF\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Exchange-Traded Mutual Fund - ETMF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Exchange-Traded Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Exchangeable Debt",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Exchangeable Security",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Excise Tax",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Excluded Commodity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Excluding Items",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Exclusion Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Exclusive Assortment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Exclusive Listing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Exculpatory Clause",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Executing Broker",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Execution",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Execution-Only",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Executive Director",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Executive MBA - EMBA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Executives' Meeting of East Asia and Pacific Central Banks - EMEAP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Executor",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Executrix",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Exempt Commodity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Exempt Employee",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Exempt Income",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Exempt Transaction",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Exempt-Interest Dividend",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Exemption",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Exemption Trust",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Exercise",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Exercise Backdating",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Exercise Limit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Exercise Price",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Exhaust Price",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Exhausted Selling Model",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Exhaustion",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Exhaustion Gap",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Existing Home Sales",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Exit Fee",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Exit Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Exit Point",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Exit Strategy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Exit Visa",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Exogenous Growth",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Exon-Florio Provision",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Exoneration",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Exordium Clause",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Exotic Currency",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Exotic Mortgage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Exotic Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Expanded Accounting Equation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Expanded Share Buyback",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Expansion",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Expansion Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Expansionary Policy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Expatriate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Expatriation Tax",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Expectations Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "F",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "F. Duane Ackerman",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "FAAMG Stocks",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "FAANG Stocks",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fabless Company",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Face Value",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Face-Amount Certificate Company",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Facebook Credits",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Facilitating Payment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Facility",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Facility Operations",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Factor",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Factor Income",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Factor Investing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Factor Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Factors Of Production",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Factory Orders",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "FactSet",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Facultative Reinsurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fade",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fail",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Failed Break",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Failure To Deliver",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fair and Accurate Credit Transactions Act \\(FACTA\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fair Credit Billing Act - FCBA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fair Credit Reporting Act \\(FCRA\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fair Debt Collection Practices Act - FDCPA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fair Funds for Investors",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fair Housing Act",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fair Labor Standards Act \\(FLSA\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fair Market Value - FMV",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fair Market Value Purchase Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fair Trade Investing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fair Trade Price",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fair Value",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fair Weather Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fairness Opinion",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fairway Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fake Claims",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fakeout",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "FAKO Score",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fallen Angel",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Falling Knife",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Falling Three Methods",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fallout Risk",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "False Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "False Signal",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fama and French Three Factor Model",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Family And Medical Leave Act \\(FMLA\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Family Income Rider",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Family Limited Partnership - FLP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Family of Funds",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Family Offices",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "FANG Stocks",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Far Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Farm Credit System \\(FCS\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Farm Income",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Farm Price Index \\(FPI\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Farm Team",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Farmers Home Administration - FmHA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Farmout",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "FASIT",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fast Fashion",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fast Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fast Market Rule",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fast Tape",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fast-Moving Consumer Goods \\(FMCG\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fat Cat",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fat Finger Error",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fat Man Strategy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "FDIC Improvement Act \\(FDICIA\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "FDIC Insured Account",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "FDIC Problem Bank List",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fear And Greed Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Feasibility Study",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Featherbedding",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fed Balance Sheet",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fed Funds Futures",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fed Model",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "FED Pass",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fed Speak",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Federal Advisory Council",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Federal Agencies",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Federal Agricultural Mortgage Corporation \\(FAMC\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Federal Budget",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Federal Call",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Federal Communications Commission - FCC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Federal Covered Advisor",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Federal Credit Union \\(FCU\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Federal Deposit Insurance Corporation \\(FDIC\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Federal Depository Libraries",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Federal Direct Loan Program",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Federal Discount Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Federal Employee Retirement System - FERS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Federal Energy Regulatory Commission - FERC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Federal Farm Credit System \\(FFCS\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Federal Financial Institutions Examination Council - FFIEC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Federal Funds",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Federal Funds Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Federal Home Loan Bank Act",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Federal Home Loan Bank System - FHLB",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Federal Housing Administration \\(FHA\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Federal Housing Finance Agency \\(FHFA\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Federal Income Tax",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Federal Insurance Contributions Act \\(FICA\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Federal Insurance Office - FIO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Federal Land Bank - FLB",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Federal Open Market Committee \\(FOMC\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Federal Open Market Committee Meeting - FOMC Meeting",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Federal Poverty Level - FPL",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Federal Reserve Bank Of Atlanta",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Federal Reserve Bank Of Boston",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Federal Reserve Bank Of Chicago",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Federal Reserve Bank Of Cleveland",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Federal Reserve Bank Of Dallas",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Federal Reserve Bank Of Kansas City",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Federal Reserve Bank Of Minneapolis",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Federal Reserve Bank Of New York",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Federal Reserve Bank Of Philadelphia",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Federal Reserve Bank Of Richmond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Federal Reserve Bank Of San Francisco",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Federal Reserve Bank Of St. Louis",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Federal Reserve Board - FRB",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Federal Reserve Communications System For The Eighties - FRCS-80",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Federal Reserve Credit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Federal Reserve Float",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Federal Reserve Note",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Federal Reserve Regulations",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Federal Reserve System",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Federal Reserve System - FRS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Federal Savings and Loan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Federal Savings And Loan Insurance Corporation \\(FSLIC\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Federal Subsidy Recapture",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Federal Supplemental Educational Opportunity Grant - FSEOG",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Federal Tax Brackets",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Federal Tax Lien",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Federal Telephone Excise Tax",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Federal Trade Commission - FTC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Federal Trade Readjustment Allowance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Federal Unemployment Tax Act - FUTA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Federal Volunteer Protection Act",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Federal-State Unemployment Compensation Program",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Federally Guaranteed Obligations",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fedwire",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fee",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fee Income",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fee Structure",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fee-Based Investment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fee-Harvesting Card",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Feed Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Feed-In Tariff - \\(FIT\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Feedback-Rule Policy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Feeder Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Felony",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fence",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fence \\(Options\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "FHA 203\\(k\\) Loan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "FHA Loan: Basics and Requirements",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "FHA Streamline Refinance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fiat Money",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fibonacci Arc",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fibonacci Channel",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fibonacci Clusters",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fibonacci Extensions",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fibonacci Fan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fibonacci Numbers/Lines",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fibonacci Retracement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fibonacci Time Zones",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "FICO \\(Fair Isaac\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "FICO 08",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "FICO Score",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fictitious Credit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fictitious Trade",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fidelity Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fiduciary",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fiduciary Call",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fiduciary Negligence",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Field Audit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Field Of Use",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fifth-Letter Identifier",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fifty Percent Principle",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fighting The Tape",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "File and Suspend",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "File-And-Use Rating Laws",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Filecoin",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Filing Extension",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Filing Status",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fill",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fill Or Kill - FOK",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Filter",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Filter Rule",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Filthy Five",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Final Dividend",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Final Prospectus",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Final Return For Decedent",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Finality Of Payment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Finance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Finance Charge",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Financial Accelerator",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Financial Accounting",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Financial Accounting Foundation - FAF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Financial Accounting Standard 157 \\(FAS 157\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Financial Accounting Standards Board - FASB",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Financial Action Task Force \\(FATF\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Financial Adviser",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Financial Advisor",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Financial Analysis",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Financial Analysts Journal - FAJ",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Financial Asset",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Financial Blog",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Financial Buyer",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Financial CHOICE Act",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Financial Conduct Authority \\(UK\\) - FCA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Financial Cooperative",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Financial Crimes Enforcement Network \\(FinCEN\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Financial Crisis",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Financial Crisis Responsibility Fee",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Financial Distress",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Financial Economics",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Financial Elder Abuse",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Financial Engineering",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Financial Exposure",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Financial Forensics",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Financial Guarantee",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Financial Health",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Financial Holding Company \\(FHC\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Financial Hub",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Financial Inclusion",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Financial Industry Regulatory Authority \\(FINRA\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Financial Infidelity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Financial Information Exchange - FIX",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Financial Innovation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Financial Institution - FI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Financial Institutions and Prudential Policy Unit - FIPP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Financial Institutions Reform",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Recovery And Enforcement Act",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Financial Institutions Regulatory Act",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Financial Instrument",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Financial Intermediary",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Financial Literacy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Financial Management Rate Of Return - FMRR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Financial Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Financial Modeling",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Financial Obligation Ratio - FOR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Financial Operating Plan \\(FOP\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Financial Performance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Financial Plan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Financial Planner",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Financial Planning Association",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Financial Porn",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Financial Portal",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Financial Power Of Attorney",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Financial Privacy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Financial Quota Share",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Financial Repression",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Financial Responsibility Clause",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Financial Responsibility Law",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Financial Risk",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Financial Risk Manager - FRM",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Financial Sector",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Financial Services Agency - FSA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Financial Services Authority - FSA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Financial Services Modernization Act of 1999",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Financial Services Roundtable",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Financial Shenanigans",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Financial Singularity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Financial Stability Oversight Council - FSOC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Financial Stability Plan \\(FSP\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Financial Statement Analysis",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Financial Statements",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Financial Structure",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Financial Supermarket",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Financial System",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Financial Therapy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Financialization",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Financing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Financing Entity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Financing Squeeze",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Financing Statement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Finder's Fee",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Finding And Development - F&D",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fine Paper",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fine Print",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fine Tuning",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "FINEX",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Finite Reinsurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Finite Risk Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Finite-Life REIT - FREIT",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Finmins",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Finn E. Kydland",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "FINRA BrokerCheck",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fintech",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "FINTRAC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "FIRE Economy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fire Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fire Sale",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Firewall",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Firm",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Firm Commitment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Firm Order",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Firm Quote",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "First Amendment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "First Dollar Coverage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "First In",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "First Out - FIFO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "First In",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Still Here - FISH",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "First Mortgage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "First Mover",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "First Notice Day",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "First Notice of Loss \\(FNOL\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "First To File Rule",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "First World",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "First-Loss Policy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "First-Preferred Stock",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "First-Time Home Buyer",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "First-Time Homebuyer Tax Credit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "First-Year Allowance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fiscal Agent",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fiscal Capacity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fiscal Cliff",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fiscal Deficit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fiscal Drag",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fiscal Effort",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fiscal Imbalance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fiscal Localism",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fiscal Multiplier",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fiscal Neutrality",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fiscal Policy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fiscal Year - FY",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fiscal Year-End",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fisher College of Business",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fisher Effect",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fisher Transform",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fisher's Separation Theorem",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fitch Ratings",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fitch Sheet",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Five Against Bond Spread - FAB",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Five Against Note Spread - FAN",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Five Cs Of Credit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Five Hundred Dollar Rule",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Five Percent Rule",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Five-Year Rule",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fixed Amortization Method",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fixed and Variable Rate Allowance \\(FAVR\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fixed Annuitization Method",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fixed Annuity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fixed Asset",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fixed Capital",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fixed Charge",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fixed Cost",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fixed Debenture",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fixed Exchange Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fixed Income",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fixed Income Clearing Corporation \\(FICC\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fixed Income Forward",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fixed Interest Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fixed Price",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fixed Price Purchase Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fixed Term",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fixed-Asset Turnover Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fixed-Charge Coverage Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fixed-Dollar Value Collar",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fixed-For-Fixed Swaps",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fixed-For-Floating Swap",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fixed-Income Arbitrage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fixed-Income Security",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fixed-Income Style Box",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fixed-Interest Security",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fixed-Period ARM",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fixed-Rate Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fixed-Rate Capital Securities",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fixed-Rate Certificate of Deposit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fixed-Rate Mortgage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fixed-Rate Payment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fixed-Rule Policy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fixing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fixing-Up Expenses",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "FJD",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Flag",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Flash Crash",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Flash Freeze",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Flash Manufacturing PMI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Flash Price",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Flash Services PMI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Flash Trading",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Flat",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Flat Benefit Formula",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Flat Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Flat Dollar",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Flat On A Failure",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Flat Tax",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Flat Yield Curve",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fleet Cards",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Flex Dollars",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Flexi-Cap Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Flexible Exchange Option - FLEX",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Flexible Expense",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Flexible Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Flexible Manufacturing System - FMS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Flexible Payment ARM",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Flexible Spending Account \\(FSA\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Flextime",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Flight To Liquidity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Flight to Quality",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Flighting",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Flip",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Flip-Flop Note",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Flip-In Poison Pill",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Flip-Over Poison Pill",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Flipper",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Flipping",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Float",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Float Shrink",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Float Time",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Floater",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Floater Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Floating Charge",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Floating Exchange Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Floating Interest Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Floating Lien",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Floating Price",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Floating Rate Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Floating Stock",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Floating-Rate Note - FRN",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Flood Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Floor",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Floor Area Ratio - FAR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Floor Broker \\(FB\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Floor Limit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Floor Loan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Floor Planning",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Floor Trader - FT",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Floortion",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Flotation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Flotation Cost",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Flow Derivative",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Flow Of Costs",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Flow Of Funds - FOF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Flow-Through Entity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Flowback",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Flower Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "FMAN",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Foaming The Runway",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Focus List",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Focused Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Folio Number",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Follow On Public Offer \\(FPO\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Follow The Settlements",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Follow-On Offering",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Follow-The-Leader Pricing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Follow-Up Action",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Following Reinsurer",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Food And Agriculture Organization \\(FAO\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Food And Drug Administration \\(FDA\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Food Industry ETF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fool In The Shower",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fool's Gold",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Foot Traffic",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Footings",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Footnotes To The Financial Statements",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Footprint Charts",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Footsie",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "For Sale By Owner - FSBO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "For Valuation Only - FVO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Forbearance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Forbes",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Forbes 500",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Force Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Force Majeure",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Forced Conversion",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Forced Initial Public Offering",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Forced Place Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Forced Retirement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Forced Selling \\(Forced Liquidation\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Forecasting",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Foreclosure",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Foreclosure Action",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Foreclosure Buyout",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Foreclosure Crisis",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Foreclosure Filing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Foreclosure Prevention Act of 2008",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Foregone Earnings",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Foreign",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Foreign Account Tax Compliance Act \\(FATCA\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Foreign Aid",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Foreign Bank Supervision Enhancement Act - FBSEA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Foreign Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Foreign Branch Bank",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Foreign Corrupt Practices Act",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Foreign Credit Insurance Association - FCIA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Foreign Currency Convertible Bond - FCCB",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Foreign Currency Effects",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Foreign Currency Fixed Deposit - FCFD",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Foreign Currency Swap",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Foreign Debt",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Foreign Deposits",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Foreign Direct Investment - FDI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Foreign Draft",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Foreign Earned Income Exclusion",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Foreign Exchange",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Foreign Exchange Dealers Association of India \\(FEDAI\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Foreign Exchange Dealers Coalition - FXDC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Foreign Exchange Intervention",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Foreign Exchange Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Foreign Exchange Reserves",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Foreign Exchange Risk",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Foreign Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Foreign Housing Exclusion And Deduction",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Foreign Institutional Investor - FII",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Foreign Invested Enterprise \\(FIE\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Foreign Investment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Foreign Investment Funds Tax",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Foreign Items",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Foreign Official Dollar Reserves - FRODOR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Foreign Plan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Foreign Portfolio Investment - FPI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Foreign Qualification",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Foreign Remittance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Foreign Sales Corporation - FSC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Foreign Tax Credit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Foreign Tax Deduction",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Foreign Transaction Fee",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Forensic Accounting",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Forensic Audit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Forex - FX",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Forex Account",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Forex Analysis",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Forex Arbitrage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Forex Broker",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Forex Chart",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Forex Charting Software",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Forex Club",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Forex e-Book",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Forex Forecasting Software",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Forex Futures",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Forex Hedge",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Forex Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Forex Market Hours",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Forex Mini Account",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Forex Option & Currency Trading Options",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Forex Options Trading",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Forex Pivot Points",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Forex Scalping",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Forex Signal System",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Forex Spot Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Forex Spread Betting",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Forex System Trading",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Forex Trading Robot",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Forex Trading Strategy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Forex Training",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Forfaiting",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Forfeited Share",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Forfeiture",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Form 1040EZ",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Form 1040X",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Form 1045: Application For Tentative Refund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Form 1065",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Form 1078",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Form 1095-A",
+      "FINTERM": "FINTERM"
+    }
+  ]
+}

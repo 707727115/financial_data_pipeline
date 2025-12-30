@@ -1,0 +1,3547 @@
+{
+  "metadata": {
+    "chunk_index": 16,
+    "total_chunks": 16,
+    "chunk_size": 884,
+    "total_records": 15884,
+    "created_time": "2025-12-30T21:13:59.872430"
+  },
+  "data": [
+    {
+      "A": "CPC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CVA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CCS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CCC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CARICOM",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CDB",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CARIFTA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CSME",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CIP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CPT",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CCD",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CDPU",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CFO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "COD",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CODA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CROCI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CVAT",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CatEPut",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "VXN",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "RVX",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CMS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CRD",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CEPS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CIPM",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CATS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CMA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CTP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CLM",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "COB",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Corporate Finance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Credit Card",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Delta Decay",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CASL",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CAIA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CFA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ChFC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CIP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CLU",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CPCU",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CRPC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CRPS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Swiss Franc",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Swiss Franc",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CBOE\\) VIX of VIX \\(VVIX",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CIO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CLO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CRO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CHIP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CEIBS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SAFE",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "oil and gas",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Financial Services Company",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CHAPS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CHIPS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CMTA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CTR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CLV",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CTM",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Chilean Peso",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "China Yuan Renminbi",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CBI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CV",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CDW",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CFT",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CLTV Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "C&I",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CGL",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CLIPS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CMBS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "COP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CPP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Commingled",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CCC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CEA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CFMA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CSI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CET1",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CRA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CAV",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CARDS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CLA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CSD",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cryptocurrency",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "COBRA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CPPI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CLN",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "COPE",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CPI-U",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CPI-W",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CCDS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CDSC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CAR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CFC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CIP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CAPS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Colombian Peso",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "COLI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CSR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CTP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CPGA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cryptocurrency",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CVDs",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CRP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CEY",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "COAP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ESA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Coverage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Costa Rican Colon",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CDX",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CROA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Euro/U.S. Dollar",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sao Tome & Principe Dobra",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CTR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CASA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CEM",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CPLTD",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CIF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "C2C",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Deutsche Mark",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cryptomarket",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "DPO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Oil Drilling",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "k",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "DMF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "DCC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "DSCR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "DIP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "DIP Financing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "DoC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "DCR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "DAC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "DPSP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "DAP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "DVP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "DEMAT",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "DoS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "DOL",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "FSA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "DIF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "DTCC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "DOM",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "DIV",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "DMM",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SuperDOT",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "DPO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "DSE",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "DIC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cryptocurrencies",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "DCE",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "DGC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "DTM",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "DPP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "DSPP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "DTC Advertising",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "DI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "DOTAS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "DCF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "DApps",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Danish Krone",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "DNR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "DIY",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "DCA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "DBOR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "DRO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CAFTA-DR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Dominican Peso",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "k\\) - DASH 401\\(k",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "DDB",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "DJ-AIGCI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "DJIA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "DJTA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "EBT",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ECR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Or Loss",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "PDS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Egyptian Pound",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Electronic Identity Verification",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "EBT",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "EBS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "e-commerce",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ECN",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "EFTPS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "EMT",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "EESA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "EIBOR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ERPA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "EBSA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "EBO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ESOT",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ETA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ECI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "EI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "EMV",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "EIA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "EOR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cryptocurrency",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "EIM",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "EMM",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "EV",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "EPA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ESG",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ECOA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "EEOC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ERV",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ethiopian Birr",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cryptocurrency",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "EAEU",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "EAFE",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "EBA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "EMU",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "EEA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "EFSM",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "EMA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Contract Provision",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "EXW",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ERM",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ESF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ETC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ETF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "FACTA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "FCRA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "FLSA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "FMLA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "FCS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "FPI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "FMCG",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "FDICIA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "FAMC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "FCU",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "FDIC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "FFCS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "FHA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "FHFA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "FICA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "FOMC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "FSLIC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "FIT",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Options",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "k",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Fair Isaac",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "FAS 157",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "FATF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "UK",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "FinCEN",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "FHC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "FINRA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "FOP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "FSP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "FNOL",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "FAVR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "FICC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "FSA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "FB",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "FPO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "FAO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "FDA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Forced Liquidation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "FATCA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "FEDAI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "FIE",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "D",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "And Generation-Skipping Transfer",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "f\\)\\(13",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mortgage Interest Credit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "FRA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Floating Production Storage and Offloading",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "FMH",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "FRA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "FAFSA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "FCFF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "FPA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "F",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "DTI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "File Transfer Protocol",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "FCA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ethereum",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "GECF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ethereum",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "British Pound/U.S. Dollar",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "G&A",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "GDPR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "GM",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "GARCH",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Gen X",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "GMF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "GPI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "GIPS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "GRS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "GFE",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "GAO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Credit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "GMAT",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "GRE",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "GPM",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "GRAT",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "GPU",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "GCR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "GNI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "GNP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "G22",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "GULP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "GARP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "HAM",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "HGB",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "HSI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "HAN",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "HICP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "HST",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hierarchical Deterministic Wallet",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "HIPAA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "HRA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Helicopter Money",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "HM",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "HINTs",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Hong Kong Dollars",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "HMRC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Honduran Lempira",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "HP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "HAMP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "HARP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "HECM",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "HMDA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "HKEx",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "HKG",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "HPI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ICX",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Indonesian Rupiah",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Indonesian Rupiah",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Irish Pound",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Israeli New Shekel",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "IO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "MXP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ISI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ITM",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "IDR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ISO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "IBNR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "k",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ISB",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "IOI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "IDX",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "I Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "IMT",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "IR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ICO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Indian Rupee",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ICAEW",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "IP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "IBES",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "IDC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "IRIS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Biotechnology",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "INAS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "IO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "IRRRL",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ITS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CAPM",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ICCH",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ICB",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "IDR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "IEA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "IMM",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "IPE",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ISIN",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ISMA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "IoT",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "IDS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "IQ",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "IND",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "IB",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ICD",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "IPS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Iraqi Dinar",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Iranian Rial",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "IIOT",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "James Cramer",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Jamaican Dollar",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "JSA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Jordanian Dinar",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "JTIC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cryptocurrency",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Kenyan Shilling",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "KeyGen",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cryptocurrency",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cambodian Riel",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cryptocurrency",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "KST",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "KSC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "KRW",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "KLS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Kuwaiti Dinar",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Kuwaiti Dinar",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cayman Islands Dollar",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Lao Kip",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Lebanese Pound",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "LEAT",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "LDC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "LCH",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cryptocurrency",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "LMA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "LOC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "LOO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "LC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "LPFSA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "LNG",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "LYON",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "LCC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sri Lankan Rupee",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "LCDS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "LPN",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "LPO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "LIFFE",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "or Long Position",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "LRATC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "LTCM",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "LTC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "LEAPS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "LTG",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "LAE",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "FEM",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Moroccan Dirham",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "MSE",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "MAD",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "MICR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Provision",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "MTA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Benchmark",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "MRP II",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "MPC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "MPM",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "MPS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "MR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "MIC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "MOO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "MOOC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "MAFF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cryptocurrency",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "MRP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "MDD",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "MSA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SMI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "MCC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cryptocurrency",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cryptocurrency",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "MSA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "MEX",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cryptocurrency",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "MICs",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "MIL",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Myanmar Kyat",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Myanmar Kyat",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mongolian Tugrug",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cryptocurrency",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cryptocurrency",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cryptocurrency",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "MCI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "MMAX",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "MAU",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "MTA Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Macanese Pataca",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "MERS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "MRB",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "MBS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mauritanian Ouguiya",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mauritanian Ouguiya",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "MSCI AWC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Maltese Lira",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Maltese Lira",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "MEWA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "MLS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "MUN",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "MSRB",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "MOB",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mauritius Rupee",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mauritius Rupee",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Naamloze Vennootschap",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Namibian Dollar",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cryptocurrency",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "NAIC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "NAPFA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "NAR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "NASD",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "NAB",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "NFCC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mauritania",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "NIC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "NMSP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "NMFTA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "NSCC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "China",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "NSE",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Russia",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "NLP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "NFC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "-DI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "NIT",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "NIRP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "NVI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "NCD",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "NOW",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "NCI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "NAL",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "NDP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "NFA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "NFFI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "NIC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "NIIP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "NII",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "NOII",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "NDA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "NYBOT",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "NYFE",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "NZE",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "NGFI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "NGFI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Nigerian Naira",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Nicaraguan Cordoba",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "No Doc",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "NINA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Norwegian Krone",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "NDF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "NPA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "NSO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Canada",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "NSF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "NARC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "NRA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "NCIB",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "NASAA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "KPW",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "OBS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cryptocurrency",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "OFHEO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "OFAC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "OCC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "OBU",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Iran",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "OASI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Oman Rial",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cryptocurrency",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "OBV",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "OBOR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "OCO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "OTE",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "OIO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "OCF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "OCA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Option ARM",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "OAS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "OCC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "OECS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "OB",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cryptocurrency",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "OSL",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "OPEB",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "OTM",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Panamanian Balboa",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Paper Loss",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "PCD",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "PCP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "P2P",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "PAYE",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "P2P",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "P2P",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "P2P",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Virtual Currency",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "P2P",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Peruvian Nuevo Sol",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Peruvian Sol",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "PHSI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "PBOC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "PIP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "POMO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "PT",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "PEP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "PIN",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "PPSR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "PII",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cryptocurrency",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Papua New Guinea Kina",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SOX",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Philippine Peso",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pacific Investment Management Co.",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pakistani Rupee",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "PAC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Polish Zloty",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "POS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "P2PE",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cryptocurrency",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "\\+DI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "PVI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "POF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pixels Per Inch",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "PSE",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "PPOP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "PPO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "PLAM",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "PAN",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "EPS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Canada",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "PITI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "PML",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "PLM",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "P&L",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "PV",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "PBO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bonus CD Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cryptocurrency",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "PoA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cryptocurrency",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cryptocurrency",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cryptocurrency",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "POF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "PoS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Property Company",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "PACE",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "PP&E",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "PCC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "PNOC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tobin's Q Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Qatari Riyal",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "QACAs",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "QDII",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "QDRO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "QEP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "QJSA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "QLAC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "MIP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "QPRT",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "QSBS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "QTIP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "QSD",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "QA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "QTD",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "QR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "RFID",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "RELP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "REMIC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "REOC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "GDP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "RTGS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "RFM",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "RALA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ROP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "RPP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "RRSP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "RW",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reg D",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reg FD",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "RPPP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Relo",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "REC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "RBNS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "RFA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "RFQ",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "R&D",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "RBA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "RMBS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "RIB",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Resistance Level",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "REFCORP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "RFED",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "RPI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ROCE",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ROE",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ROI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "RONIC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ROS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "RoMaD",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "RCN",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "RUF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stock Purchasing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Issue",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cryptocurrency",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cryptocurrency",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "RRG",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Robo-Adviser",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "RPA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "S Subchapter",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "A-VIX",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "BMI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "BMI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "China",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SWR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SCA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Saudi Arabia",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Three Gaps Pattern",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SSE",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SAO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Saudi Riyal",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Solomon Islands Dollar",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "k",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Seychelles Rupee",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Seychellois Rupee",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sudanese Dinar",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sudanese Pound",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "e",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SET",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SIRA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SIPC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Segregated Witness",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Swedish Krona",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Swedish Krona",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Alert",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "KEY",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SABB",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SOSLP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SROP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Search Engine Optimization",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Singapore Dollar",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SOW",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SAM",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SE",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SZSE",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "or Short Position",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Real Estate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Saint Helena Pound",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SICA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Security Industry/Financial Market Assoc.",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SAFT",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEPA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SPDA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Slovenian Tolar",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Slovak Koruna",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cryptocurrency",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cryptocurrency",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sierra Leone Leone",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SME",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SBIC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SCOR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cryptocurrency",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SLO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SMM",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SMO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SNS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SSA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SSN",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "S.A.",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SWIFT",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SOA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SCR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Somaliland Shilling",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SIFT",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SDLT",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SLOC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SECU",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Azerbaijan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SISA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "StatCan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cryptocurrency",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SAGD",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cryptocurrency",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SET",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ETF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tickers",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SCTR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "STO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SIPS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "STU",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SWS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Upselling",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Suitability",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SLP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SCM",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Support Level",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "El Salvador Colon",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Swap Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "TWO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "TAI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "TSEC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "TCE",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cryptocurrency",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "TIN",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "TMT",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "TASE",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "TCPA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "TLGP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "TIC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "TBE",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "TSLF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "TV",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Credit Card",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "USDT",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Thai Baht",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "EFTA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Japan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "GLBA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "HEA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "MCCA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "MSCI ACWI Ex-U.S.",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Net IRR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Of A Right",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "TANSTAAFL",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Tunisian Dinar",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "TOCOM",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "TSE",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "TSX",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "TALC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "TER",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "TPD",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "TiVA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "TRACE",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "TVI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "TAPO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "TTM",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "TPP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "TAN",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "TTIP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "TRUF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "TIGRs",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Treasury Shares",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "TBL",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "NNN",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "BEP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "HHS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ukraine Hryvnia",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ugandan Shilling",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "UHNWI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "PRI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ULAE",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cryptocurrency",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "UIP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "UPI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "UCCC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "UPA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "UM",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "UIT",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "USDA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "USGLI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "UPT",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "UBRC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "UTP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unsuitability",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "UFMI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "UCCI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Vehicle-to-Vehicle or Vehicle-to-Infrastructure",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "VOR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "VAN",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "VPL",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "VAN",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "VUL",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Venezuelan Bolivar",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cryptocurrency",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "VSAT",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "VGLI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "WBAG",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Vietnamese Dong",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "VoIP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "VWAP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "WHPPSM",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Chapter 13 Bankruptcy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "WQIS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "WACC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "WACE",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "WART",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "WPPDA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ADX",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "TMWX",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "WCE",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "WAC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "WOM Marketing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CMS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "WIP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "WCM",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "WTC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Central African CFA Franc",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Eastern Caribbean Dollar",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "West African CFA Franc",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CFP Franc",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "YMPE",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "YRT",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "YOC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "YTM",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "South African Rand",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ZEBRA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CD",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ZIL",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Zambian Kwacha",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Zimbabwe Dollar",
+      "FINTERM": "FINTERM"
+    }
+  ]
+}

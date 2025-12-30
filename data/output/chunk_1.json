@@ -1,0 +1,4011 @@
+{
+  "metadata": {
+    "chunk_index": 1,
+    "total_chunks": 16,
+    "chunk_size": 1000,
+    "total_records": 15884,
+    "created_time": "2025-12-30T21:13:59.808536"
+  },
+  "data": [
+    {
+      "A": "A Priori Probability",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "A Round Financing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "A+/A1",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "A-/A3",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "A-B Split",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "A-B Trust",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "A-Credit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "A-Note",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "A-Share",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "A-Shares",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "A. Michael Spence",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "A.M. Best",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "AA+/Aa1",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Aa2",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "AAA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "AAAA Spot Contract",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Aaron's Law",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "AARP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ABA Bank Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ABA Transit Number",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Abacus",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Abandon Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Abandoned Property",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Abandonment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Abandonment and Salvage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Abandonment Clause",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Abandonment Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Abandonment Value",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Abatement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Abatement Cost",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Abbreviated New Drug Application \\(ANDA\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Abbreviated New Drug Submission \\(ANDS\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ABC Agreement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ABCD Counties",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Abend",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Abenomics",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Abeyance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Abeyance Order",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ability To Pay",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ability To Repay",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ability-To-Pay Taxation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ABLE Account",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Abnormal Earnings Valuation Model",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Abnormal Return",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Abnormal Spoilage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Above Full-Employment Equilibrium",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Above Ground Risk",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Above Par",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Above The Line Deduction",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Above The Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Above Water",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Above-The-Line Costs",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Absentee Landlord",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Absentee Owner",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Absenteeism",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Absolute Advantage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Absolute Auction",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Absolute Beneficiary",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Absolute Breadth Index - ABI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Absolute Exclusion",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Absolute Frequency",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Absolute Interest",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Absolute Percentage Growth",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Absolute Performance Standard",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Absolute Physical Life",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Absolute Pollution Exclusion",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Absolute Priority",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Absolute Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Absolute Return",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Absolute Return Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Absolute Title",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Absolute Value",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Absorbed",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Absorbed Account",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Absorbed Cost",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Absorption Costing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Absorption Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Abstract Of Title",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Abu Dhabi Investment Authority - ADIA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Abu Dhabi Investment Council - ADIC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Abusive Tax Shelter",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ABX Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "AC-DC Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Academy of Accounting Historians",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Academy Of Financial Divorce Practitioners",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accelerated Amortization",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accelerated Benefits",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accelerated Bookbuild",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accelerated Cost Recovery System - ACRS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accelerated Death Benefit \\(ADB\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accelerated Depreciation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accelerated Dividend",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accelerated Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accelerated Payments",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accelerated Reply Mail - ARM",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accelerated Resolution Program \\(ARP\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accelerated Return Note \\(ARN\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accelerated Share Repurchase - ASR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accelerated Vesting",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Acceleration Clause",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Acceleration Covenant",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Acceleration Life Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Acceleration Principle",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accelerative Endowment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accelerator Theory",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Acceptable Quality Level - AQL",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Acceptance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Acceptance Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Acceptance of Office By Trustee",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Acceptance Sampling",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Acceptance Testing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accepting Risk",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Acceptor",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accessory Dwelling Unit \\(ADU\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accident And Health Benefits",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accident And Sickness Insurance Act",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accident Year Experience",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accident-Year Statistics",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accidental Death And Dismemberment Insurance \\(AD&D\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accidental Death Benefit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accidental High Yielder",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accidental Means",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accommodation Endorsement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accommodation Endorser",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accommodation Line",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accommodation Paper",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accommodation Trading",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accommodative Monetary Policy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accord And Satisfaction",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accordion Feature",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Account",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Account Activity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Account Aggregation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Account Analysis",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Account Balance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Account Current",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Account Executive",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Account Freeze",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Account History",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Account Hold",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Account In Trust",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Account Inquiry",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Account Manager",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Account Minimum",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Account Number",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Account Reconcilement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Account Settlement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Account Statement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Account Supervisor",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accountability",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accountable Care Organizations",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accountable Plan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accountant",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accountant In Charge",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accountant International Study Group - AISG",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accountant Responsibility",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accountant's Letter",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accountant's Liability",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accountant's Opinion",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accountants for the Public Interest - API",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accountants' Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accounting",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accounting & Financial Women's Alliance - AFWA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accounting and Auditing Organization for Islamic Financial Institutions - AAOIFI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accounting Change",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accounting Changes And Error Correction",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accounting Conservatism",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accounting Control",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accounting Convention",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accounting Currency",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accounting Cushion",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accounting Cycle",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accounting Earnings",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accounting Entity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accounting Equation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accounting Error",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accounting Event",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accounting Hall Of Fame",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accounting Historians Journal",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accounting Information System - AIS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accounting Insolvency",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accounting Interpretation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accounting Manual",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accounting Measurement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accounting Method",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accounting Noise",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accounting Period",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accounting Policies",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accounting Postulate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accounting Practice",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accounting Principles",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accounting Principles Board - APB",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accounting Profit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accounting Rate of Return \\(ARR\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accounting Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accounting Records",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accounting Research Bulletins - ARB",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accounting Series Releases - ASRs",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accounting Software",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accounting Standard",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accounting Standards Committee - ASC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accounting Standards Executive Committee - AcSEC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accounting Theory",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accounting Trends and Techniques \\(Publication\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accounting Valuation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accounting-Based Incentive",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accounts Payable - AP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accounts Payable Subsidiary Ledger",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accounts Payable Turnover Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accounts Receivable \\(A/R\\) Discounted",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accounts Receivable - AR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accounts Receivable Aging",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accounts Receivable Conversion \\(ARC\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accounts Receivable Financing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accounts Receivable Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accounts Receivable Subsidiary Ledger",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accounts Uncollectible",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ACCRA Cost Of Living Index - COLI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accredited Advisor In Insurance - AAI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accredited Asset Management Specialist - AAMS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accredited Automated Clearing House Professional - AAP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accredited In Business Valuation \\(ABV\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accredited Investor",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accredited Personal Financial Planning Specialist",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accreted Value",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accreting Principal Swap",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accretion",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accretion of Discount",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accretive",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accretive Acquisition",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accrual Accounting",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accrual Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accrual Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accrual Swap",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accruals",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accrue",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accrued Benefits",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accrued Dividend",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accrued Expense",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accrued Income",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accrued Interest",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accrued Interest Adjustment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accrued Liability",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accrued Market Discount",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accrued Monthly Benefit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accrued Revenue",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accumulated Benefit Obligation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accumulated Depreciation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accumulated Dividend",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accumulated Earnings and Profits",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accumulated Earnings Tax",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accumulated Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accumulated Income",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accumulated Income Payments - AIP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accumulated Other Comprehensive Income",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accumulated Value",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accumulating Shares",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accumulation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accumulation Area",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accumulation Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accumulation Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accumulation Period",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accumulation Phase",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accumulation Plan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accumulation Unit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accumulation/Distribution",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accumulation/Distribution",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Accumulative Swing Index \\(ASI\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Acid-Test Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Acidizing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Acorn Collective",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Acquired Fund Fees and Expenses - AFFE",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Acquiree",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Acquirer",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Acquisition",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Acquisition Accounting",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Acquisition Adjustment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Acquisition Cost",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Acquisition Debt",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Acquisition Fee",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Acquisition Financing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Acquisition Indigestion",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Acquisition Loan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Acquisition Premium",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Acquittance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Across The Board",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Act Of God",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Act of God Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Act-as-One Provision",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Acting In Concert",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Actionable",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Active Asset",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Active Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Active Bond Crowd",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Active Box",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Active Income",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Active Index Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Active Investing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Active Management",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Active Participant Status",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Active Partner",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Active Retention",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Active Return",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Active Risk",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Active Stocks",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Active Trading",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Active Tranche",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Active Trust",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Active-Share Study",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Actively Managed ETF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ActiveX",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Activist Investor",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Activities of Daily Living - ADL",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Activities",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Interests and Opinions \\(AIO\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Activity Capacity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Activity Center",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Activity Charge",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Activity Cost Driver",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Activity Cost Pool",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Activity Dictionary",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Activity Driver Analysis",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Activity Quota",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Activity Ratios",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Activity Sequence-Sensitive",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Activity-Based Budgeting \\(ABB\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Activity-Based Costing  \\(ABC\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Activity-Based Management - ABM",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Actual Authority",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Actual Cash Value",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Actual Deferral Percentage / Actual Contribution Percentage - ADP/ACP Test",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Actual Owner",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Actual Return",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Actual Total Loss",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Actuals",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Actuarial Adjustment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Actuarial Age",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Actuarial Analysis",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Actuarial Assumption",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Actuarial Balance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Actuarial Basis Of Accounting",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Actuarial Consultant",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Actuarial Cost Method",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Actuarial Deficit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Actuarial Equity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Actuarial Equivalent",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Actuarial Gain Or Loss",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Actuarial Life Table",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Actuarial Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Actuarial Risk",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Actuarial Science",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Actuarial Service",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Actuarial Valuation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Actuarial Value",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Actuary",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ad Blocking Software",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ad Infinitum",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ad Valorem Tax",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Adaptive Expectations Hypothesis",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Adaptive Market Hypothesis",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Adaptive Price Zone - APZ",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Adaptive Selling",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Add To Cash Value Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Add-On",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Add-On Certificate of Deposit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Add-On Factor",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Add-On Interest",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Add-On No-Fault Laws",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Add-On Sale",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Addendum",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Adding To A Loser",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Addition Rule For Probabilities",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Additional Cardholder",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Additional Child Tax Credit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Additional Collateral",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Additional Death Benefit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Additional Expense Coverage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Additional Insured",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Additional Living Expense \\(ALE\\) Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Additional Paid In Capital",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Additional Personal Allowance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Additional Voluntary Contribution \\(AVC\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Address Coding Guide - ACG",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Address Commission",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Address Hygiene",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Address Verification Service - AVS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Adequacy Of Coverage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Adequate Disclosure",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Adequate Notice",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ADF \\(Andorran Franc\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Adhesion Contract",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Adhocracy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Adjudication",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Adjunct Account",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Adjustable Feature",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Adjustable Life Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Adjustable Peg",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Adjustable Premium",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Adjustable-Rate Mortgage - ARM",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Adjustable-Rate Preferred Stock - ARPS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Adjusted Balance Method",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Adjusted Basis",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Adjusted Book Value",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Adjusted Closing Price",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Adjusted Cost Base \\(ACB\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Adjusted Debit Balance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Adjusted Earnings",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Adjusted EBITDA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Adjusted Exercise Price",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Adjusted Funds From Operations - AFFO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Adjusted Gross Estate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Adjusted Gross Income - AGI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Adjusted Gross Margin",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Adjusted Liabilities",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Adjusted Mean",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Adjusted Net Asset Method",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Adjusted Net Worth",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Adjusted Premium",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Adjusted Premium Method",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Adjusted Present Value - APV",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Adjusted Surplus",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Adjusted Underwriting Profit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Adjuster",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Adjusting Journal Entry",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Adjustment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Adjustment Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Adjustment Bureau",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Adjustment Credit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Adjustment Date",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Adjustment Frequency",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Adjustment in Conversion Terms",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Adjustment Income",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Adjustment Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Adjustment Interval",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Adjustment Provision",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Adminispam",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Administered Price",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Administration Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Administrative Accounting",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Administrative Budget",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Administrative Charge",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Administrative Expenses",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Administrative Law",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Administrative Order On Consent \\(AOC\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Administrative Services Only - ASO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Administrator",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Admiralty Court",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Admiralty Liability",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Admiralty Proceeding",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Admission Board",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Admitted Assets",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Admitted Company",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Admitted Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Adopter Categories",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Adoption Credit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ADP National Employment Report",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Advance Block",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Advance Canvass",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Advance Commitment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Advance Corporation Tax - ACT",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Advance Determination Ruling - ADR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Advance Directive",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Advance Dividend",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Advance Funded Pension Plan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Advance Funding",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Advance Loss Of Profit \\(ALOP\\) Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Advance Payment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Advance Premium",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Advance Premium Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Advance Premium Mutual",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Advance Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Advance Refunding",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Advance Renewal",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Advance-Deposit Wagering - ADW",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Advance/Decline Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Advance/Decline Line - A/D",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Advance/Decline Ratio- ADR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Advanced Company \\(TSX Venture\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Advanced Diploma In Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Advanced Economies",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Advanced Internal Rating-Based \\(AIRB\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Advanced Life Underwriting",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Advanced Persistent Threats \\(APT\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Advanced Premium Tax Credit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Advanced Technology Vehicle Manufacturing Program",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Advances And Declines",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Adventure Capitalist",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Adverse Action",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Adverse Credit History",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Adverse Domination",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Adverse Opinion",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Adverse Possession",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Adverse Selection",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Adversely Classified Asset",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Advertised Price",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Advertising Allowance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Advertising Appropriation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Advertising Association Of The West - AAW",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Advertising Budget",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Advertising Checking Bureau - ACB",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Advertising Costs",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Advertising Elasticity of Demand \\(AED\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Advertising Injury Coverage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Advertising-To-Sales Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Advertorial",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Advisor",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Advisor Account",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Advisor Fee",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Advisory Endorsement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Advisory Management",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Advocacy Advertising",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Adware",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Adweek",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "AED \\(United Arab Emirates Dirham\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "AFA \\(Afghanistan Afghani\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Affidavit of Loss",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Affidavit Of Title",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Affiliate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Affiliate Fraud",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Affiliate Marketing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Affiliate Network",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Affiliated Companies",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Affiliated Group",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Affiliated Person",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Affinity Card",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Affinity Fraud",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Affirmative Action",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Affirmative Covenant",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Affirmative Obligation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Affluenza",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Affordability Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Affordable Care Act",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Affordable Market Value \\(AMV\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "African Development Bank - ADB",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "After Reimbursement Expense Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "After Tax Operating Income - ATOI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "After the Bell",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "After-Acquired Clause",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "After-Acquired Collateral",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "After-Hours Trading",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "After-Market Performance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "After-sales Support",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "After-Tax Basis",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "After-Tax Contribution",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "After-Tax Income",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "After-Tax Payable Period",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "After-Tax Profit Margin",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "After-Tax Real Rate Of Return",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "After-Tax Return",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "After-Tax Return On Assets",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "After-Tax Return On Sales",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Aftermarket Parts",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Aftermarket Report",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "AG \\(Aktiengesellschaft\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Against Actual",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Against All Risks - AAR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Age Discrimination in Employment Act of 1967",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Aged Assets",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Aged Fail",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Agency Automatic Contributions",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Agency Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Agency Broker",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Agency by Necessity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Agency Cost of Debt",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Agency Costs",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Agency Cross",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Agency Debentures",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Agency Matching Contributions",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Agency MBS Purchase",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Agency Plant",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Agency Problem",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Agency Security",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Agency Swap Program",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Agency Theory",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Agent",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Agent Bank",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Agflation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Aggregate Capacity Management",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Aggregate Deductible",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Aggregate Demand",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Aggregate Excess Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Aggregate Exercise Price",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Aggregate Extension Clause \\(AEC\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Aggregate Function",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Aggregate Hours",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Aggregate Level Cost Method",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Aggregate Limit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Aggregate Limit Of Liability",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Aggregate Limits Reinstatement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Aggregate Mortality Table",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Aggregate Product Liability Limit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Aggregate Risk",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Aggregate Stop-Loss Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Aggregate Stop-Loss Reinsurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Aggregate Supply",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Aggregation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Aggregator",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Aggressive Accounting",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Aggressive Growth Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Aggressive Investment Strategy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Aggressor",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Aging",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Aging Schedule",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Agio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Agreed Amount Clause",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Agreement Corporation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Agreement Value Method",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Agribusiness",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Agricultural Credit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Agricultural Sector Investment Program \\(ASIP\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Agroforestry",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Aguinaldo \\(Mexico\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ahn Cheol-Soo",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "AI Winter",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Air Cargo Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Air Loan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Air Pocket Stock",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Air Waybill - AWB",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Airbag Swap",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Aircraft Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Airdrop \\(Cryptocurrency\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Airline Industry ETF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Airport Revenue Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Airport Tax",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Akio Mimura",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Alan Greenspan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Alaska Permanent Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Alaska Trust Act",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Alberta Heritage Savings Trust Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Alberta Investment Management Corporation - AIMCo",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Alberta Securities Commission \\(ASC\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Alcohol Fuels Credit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Aleatory Contract",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Alexander M. Cutler",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Alexey Miller",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Alfred Nobel",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Algebraic Method",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Algorithm",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Algorithmic Trading",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Alien",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Alien Corporation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Alien Insurer",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Alienation Clause",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Alimony",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Alimony Payment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Alimony Substitution Trust",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Alimony Trust",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ALL \\(Albanian Lek\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "All Cash",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "All Stock Offer",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "All Or None - AON",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "All Risks",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "All Savers Certificate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "All Weather Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "All-Cap Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "All-Cash Deal",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "All-Holders Rule",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "All-In Cost",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "All-In Coverage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "All-in-on \\(AIO\\) PC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "All-In-One Mortgage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "All-Inclusive Income Concept",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "All-Ordinaries Stock Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "All-Pay Auction",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "All-Purpose Financial Statement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "All-Risks Coverage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Alliance of American Insurers \\(AAI\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Allied Healthcare Professional Liability Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Allied Lines",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Allied Member",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Alligator Property",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Alligator Spread",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Allocated Benefits",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Allocated Funding Instrument",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Allocated Loss Adjustment Expenses \\(ALAE\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Allocation Notice",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Allocation Of Plan Assets On Termination",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Allocation Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Allocational Efficiency",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Allonge",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Allotment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Allowance For Bad Debt",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Allowance For Credit Losses",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Allowance For Doubtful Accounts",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Allowances",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Alpha",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Alpha Generator",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Alpha Risk",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Alphabet Broker",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Alphabet Rounds",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Alphabet Stock",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Alston D. Correll",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Alt-A",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Altcoin",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Altered Check",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Alternate Beneficiary",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Alternate Employer Endorsement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Alternate Transferee",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Alternative Asset",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Alternative Depreciation System - ADS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Alternative Dispute Resolution",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Alternative Documentation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Alternative Energy ETF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Alternative Fuels Tax Credit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Alternative Investment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Alternative Investment Fund Managers Directive \\(AIFMD\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Alternative Investment Market - AIM",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Alternative Methods Of Payment \\(AMOP\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Alternative Minimum Cost Method",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Alternative Minimum Tax - AMT",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Alternative Mortgage Instrument \\(AMI\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Alternative Mortgage Transaction Parity Act - AMTPA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Alternative Motor Vehicle Credit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Alternative Order",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Alternative Risk Financing Facilities",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Alternative Risk Transfer \\(ART\\) Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Alternative Tax Net Operating Loss - ATNOL",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Alternative Trading System \\(ATS\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Altiplano Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Altman Z-Score",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Always Be Closing - ABC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Amakudari",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Amalgamation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Amancio Ortega",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Amartya Sen",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ambulance Chaser",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Amended Return",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Amendment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Amenity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "American Academy Of Actuaries - AAA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "American Academy Of Financial Management - AAFM",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "American Accounting Association - AAA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "American Advertising Federation \\(AAF\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "American Agency System",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "American Association of Individual Investors - AAII",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "American Association Of Insurance Services \\(AAIS\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "American Bankers Association - ABA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "American Bankruptcy Institute - ABI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "American Callable Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "American Clean Energy and Security Act of 2009",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "American Code For Information Interchange - ASCII",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "American Council Of Life Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "American Currency Quotation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "American Customer Satisfaction Index \\(ACSI\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "American Depositary Receipt - ADR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "American Depositary Share - ADS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "American Dream",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "American Experience Table",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "American Express Card",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "American Institute Of Banking - AIB",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "American Institute Of Certified Public Accountants",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "American Insurance Association \\(AIA\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "American Jobs Creation Act Of 2004",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "American Land Title Association \\(ALTA\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "American Municipal Bond Assurance Corporation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "American National Standards Institute \\(ANSI\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "American Opportunity Tax Credit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "American Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "American Petroleum Institute",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "American Recovery And Reinvestment Act",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "American Risk and Insurance Association \\(ARIA\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "American Rule",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "American Shares",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "American Stock Exchange - AMEX",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "American Taxpayer Relief Act Of 2012",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "American Women's Society of Certified Public Accountants - AWSCPA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Americans With Disabilities Act \\(ADA\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Americans with Disabilities Act Amendments Act of 2008 – ADAAA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Amnesty",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Amortizable Bond Premium",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Amortization",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Amortization Of Intangibles",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Amortization Schedule",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Amortized Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Amortized Loan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Amortizing Security",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Amortizing Swap",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Amount Financed",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Amount Realized",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Amount Recognized",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Amplitude",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Amsterdam Stock Exchange \\(AEX\\) .AS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Analog-to-digital Converter",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Analysis Of Variance - ANOVA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Analysis Of Variances - ANOVA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Analysis Paralysis",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Analyst Expectation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Analyst Meeting",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Analyst Sponsorship",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Anarchy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Anatolian Tiger",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Anchoring",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Anchoring and Adjustment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ancillary Benefits",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ancillary Revenue",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "And Interest",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Anders C. Moberg",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Andersen Effect",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Andrei Shleifer",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Andrew's Pitchfork",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Android Operating System",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ANG \\(Netherlands Antilles Guilder\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Angel Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Angel Investor",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Angelina Jolie Stock Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Animal Mortality Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Animal Spirits",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ankle Biter",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ann S. Moore",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Annapurna Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Anniversary Rating Date \\(ARD\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Announcement Date",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Announcement Effect",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Annual",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Annual Addition",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Annual Basis",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Annual Budget",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Annual Cap",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Annual Clean-Up",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Annual Convention Blank",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Annual Crediting Cap",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Annual Dividend \\(Insurance\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Annual Equivalent Rate - AER",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Annual Exclusion",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Annual General Meeting - AGM",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Annual Investment Allowance \\(AIA\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Annual Mortgage Statement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Annual Percentage Rate - APR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Annual Percentage Yield - APY",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Annual Premium Equivalent \\(APE\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Annual Renewable Term \\(ART\\) Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Annual Report",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Annual Return",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Annual Turnover",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Annualize",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Annualized Income",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Annualized Income Installment Method",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Annualized Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Annualized Total Return",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Annuitant",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Annuitization",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Annuitization Method",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Annuitization Phase",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Annuity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Annuity Certain",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Annuity Consideration",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Annuity Contract",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Annuity Due",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Annuity Factor Method",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Annuity in Advance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Annuity in Arrears",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Annuity Ladder",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Annuity Method of Depreciation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Annuity Table",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Annuity Unit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Anomaly",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Anonymous \\(Internet Group\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Anonymous Trading",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Antedate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Anti Money Laundering - AML",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Anti-Boycott Regulations",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Anti-Concurrent Cause \\(ACC\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Anti-Dilution Provision",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Anti-Diversion Clause",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Anti-Dumping Duty",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Anti-Fragility",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Anti-Greenmail Provision",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Anti-Indemnity Statute",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Anti-Martingale System",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Anti-Reciprocal Rule",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Anti-Stacking Provisions",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Anti-Takeover Measure",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Anti-Takeover Statute",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Anticipated Balance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Anticipated Holding Period",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Anticipated Interest",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Anticipation Note",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Anticipatory Breach",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Anticipatory Hedge",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Antidilutive",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Antitrust",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Any-and-All Bid",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Any-Interest-Date Call",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Any-Occupation Policy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "AON \\(Angolan Novo Kwanza\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "APB Opinion",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "APICS Business Outlook Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Appeal Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Appeals Conference",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Appellate Courts",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Apple App Store",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Apple iOS \\(AAPL",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "GOOG\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Apple iTunes \\(AAPL\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Apple Pay \\(AAPL",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "GOOG\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Appleton Rule",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Applicable Federal Rate - AFR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Application Of Retention",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Application Programming Interface - API",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Application-Specific Integrated Circuit \\(ASIC\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Applied Cost",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Applied Economics",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Applied Overhead",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Apportionment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Appraisal",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Appraisal Approach",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Appraisal Capital",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Appraisal Costs",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Appraisal Fraud",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Appraisal Management Company - AMC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Appraisal Method Of Depreciation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Appraisal Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Appraisal Right",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Appraised Equity Capital",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Appraised Value",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Appraiser",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Appreciation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Appreciative Inquiry",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Appropriated Retained Earnings",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Appropriation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Appropriation Account",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Approval Response",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Approved Delivery Facility",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Approved List",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Approved Participants",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Appurtenance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Aptitude Test",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Arab League",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Arab Monetary Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Arbitrage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Arbitrage Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Arbitrage Pricing Theory - APT",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Arbitrage Trading Program \\(ATP\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Arbitrage-Free Valuation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Arbitrageur",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Arbitration",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Arc Elasticity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Archangel",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Archer MSA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Archipelago",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Architects And Engineers \\(A&E\\) Liability Coverage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Architecture Billings Index - ABI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Area Of Mutual Interest - AMI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Arithmetic Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Arithmetic Mean",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ARM Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ARM Margin",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Arm's Length Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Arm's Length Transaction",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Arms Index - TRIN",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Aroon Indicator",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Aroon Oscillator",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ARP \\(Argentinian Peso\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Arraignment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Arrearage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Arrears",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Arrears Swap",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Arrow's Impossibility Theorem",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ARS \\(Argentinian Nuevo peso\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Article 50",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Article 9",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Article XII Company",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Articles of Association",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Articles of Incorporation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Articles of Organization",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Articles of Partnership",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Artificial Intelligence - AI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Artificial Neural Networks \\(ANN\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "As Their Interests May Appear \\(ATIMA\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "As-You-Like-It Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ASC X12",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ASC X9",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ascending Channel",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ascending Tops",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ascending Triangle",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Asia ex-Japan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Asia-Pacific Economic Cooperation \\(APEC\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Asian Bond Fund \\(ABF\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Asian Century",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Asian Currency Unit - ACU",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Asian Development Bank",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Asian Financial Crisis",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Asian Infrastructure Investment Bank \\(AIIB\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Asian Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Asian Productivity Organization - APO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Asian Tail",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ASIC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ask",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ask Size",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Aspirin Count Theory",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Assailing Thieves",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Assay",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Assemble To Order - ATO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Assembly Language",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Assembly Line",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Assembly Service",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Assented Stock",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Assessable Capital Stock",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Assessable Policy",
+      "FINTERM": "FINTERM"
+    }
+  ]
+}

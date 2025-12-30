@@ -1,0 +1,4011 @@
+{
+  "metadata": {
+    "chunk_index": 15,
+    "total_chunks": 16,
+    "chunk_size": 1000,
+    "total_records": 15884,
+    "created_time": "2025-12-30T21:13:59.867134"
+  },
+  "data": [
+    {
+      "A": "Underwriting Risk",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Underwriting Spread",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Underwriting Standards",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Undetachable Stock Warrant",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Undigested Securities",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Undisclosed Reserves",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Undivided Account",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Undivided Profit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Undue Influence",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unearned Discount",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unearned Income",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unearned Interest",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unearned Premium",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unearned Revenue",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Uneconomic Growth",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unemployment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unemployment Claim",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unemployment Compensation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unemployment Compensation Amendment of 1992",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unemployment Income",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unemployment Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unemployment Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unencumbered",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unfair Claims Practice",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unfair Trade Practice",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unfavorable Variance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unfunded Pension Plan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unicameral System",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unicorn",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unified Managed Account - UMA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unified Managed Household Account - UMHA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unified Payment Interface \\(UPI\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unified Tax Credit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Uniform Bank Performance Report - UBPR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Uniform Bill Of Lading",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Uniform Business Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Uniform Commercial Code",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Uniform Consumer Credit Code \\(UCCC\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Uniform Distribution",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Uniform Gifts to Minors Act - UGMA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Uniform Individual Accident and Sickness Policy Provisions Act",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Uniform Partnership Act \\(UPA\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Uniform Policy Provisions",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Health Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Uniform Premarital Agreement Act",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Uniform Prudent Investor Act - UPIA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Uniform Reciprocal Licensing Act",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Uniform Rules For Demand Guarantees - URDG",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Uniform Securities Act",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Uniform Simultaneous Death Act",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Uniform Transfer Tax",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Uniform Transfers To Minors Act - UTMA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unikrn",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unilateral Contract",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unilateral Extended Reporting Period Provision",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unilateral Transfer",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Uninsurable Peril",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Uninsurable Property",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Uninsurable Risk",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Uninsured Certificate Of Deposit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Uninsured Motorist Coverage \\(UM\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unintentional Tort",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unique Indicator",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unique Three River",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unisex Legislation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unissued Stock",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unit Benefit Formula",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unit Benefit Plan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unit Cost",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unit Investment Trust \\(UIT\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unit Linked Insurance Plan - ULIP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unit of Production Method",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unit Sales",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unit Trust - UT",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unitary Thrift",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "United Nations - UN",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "United Nations Commission on International Trade Law - UNCITRAL",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "United Nations Global Compact",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "United States Agency For International Development - USAID",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "United States Aircraft Insurance Group - USAIG",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "United States Department of Agriculture \\(USDA\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "United States Government Life Insurance \\(USGLI\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "United States Longshore And Harbor Workers' Compensation Act Of 1927- LHWCA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "United States Natural Gas Fund - UNG",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "United States Treasury Money Mutual Funds",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "United States V. The South-Eastern Underwriter Association",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unitholder",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unitized Endowment Pool - UEP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unitized Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unitranche Debt",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Units Per Transaction \\(UPT\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Universal Banking",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Universal Currency Converter",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Universal Default",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Universal Health Care Coverage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Universal Life Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Universal Market Integrity Rules - UMIR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Universe of Securities",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "University Based Retirement Community \\(UBRC\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "University of Miami School of Business Administration",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "University Of Virginia Darden School Of Business",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unlawful Loan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unlevered Beta",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unlevered Cost of Capital",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unlevered Free Cash Flow - UFCF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unlimited Bond Purchase",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unlimited Liability",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unlimited Liability Corporation - ULC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unlimited Marital Deduction",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unlimited Risk",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unlimited Tax Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unlisted Security",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unlisted Trading Privileges \\(UTP\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unloved ETF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unloved Stock",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unmatched Book",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unofficial Strike",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unpaid Dividend",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unperfected Lien",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unqualified Audit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unqualified Opinion",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unquoted Public Company",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unrealized Gain",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unrealized Loss",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unrecaptured Section 1250 Gain",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unrecorded Deed",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unregistered Shares",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unrelated Business Taxable Income - UBTI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unrestricted Cash",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unrestricted Net Assets",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unsatisfied Judgment Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unscheduled Property Floater",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unscheduled Recast",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unseasoned Security",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unsecured",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unsecured Creditor",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unsecured Debt",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unsecured Loan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unsecured Note",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unskilled Labor",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unsold Inventory Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unsolicited Application",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unsolicited Bid",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unsponsored ADR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unstated Interest Paid",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unsterilized Foreign Exchange Intervention",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unsubordinated Debt",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unsubscribed",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unsuitable \\(Unsuitability\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unsystematic Risk",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unusual Item",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unweighted Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Unwind",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Up Volume",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Up-and-In Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Up-And-Out Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Up-Front Mortgage Insurance \\(UFMI\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Up-Market Capture Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Up/Down Gap Side-by-Side White Lines",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Upfront Pricing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Upgrade",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Uphold",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Upper Class",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Upper Management",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "UPREIT",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Upside",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Upside Gap Two Crows",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Upside Tasuki Gap",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Upside/Downside Gap Three Methods",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Upside/Downside Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Upstairs Deal",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Upstairs Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Upstairs Trade",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Upstart",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Upstream",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Upstream Capital Costs Index \\(UCCI\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Upstream Guarantee",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Uptick",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Uptick Rule",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Uptick Volume",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Uptrend",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Urban Development Act Of 1970",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "USA Patriot Act",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Usance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "V-Shaped Recovery",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "V2X \\(Vehicle-to-Vehicle or Vehicle-to-Infrastructure\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "VA Loan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Vacancy Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Vacation Home",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Vagit Y. Alekperov",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Validation Code",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Validation Period",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Valoren Number",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Valuable Papers Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Valuation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Valuation Analysis",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Valuation Clause",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Valuation Mortality Table",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Valuation Period",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Valuation Premium",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Valuation Reserve",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Value",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Value Added",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Value Added Monthly Index - VAMI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Value At Risk - VaR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Value Averaging",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Value Chain",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Value Change",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Value Date",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Value Deflation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Value Engineering",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Value Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Value Investing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Value Line Composite Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Value Network",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Value Network Analysis",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Value Of Risk \\(VOR\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Value Proposition",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Value Reporting Form",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Value Stock",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Value Trap",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Value-Added Network \\(VAN\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Value-Added Reseller",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Value-Added Tax - VAT",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Value-Based Pricing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Valued Marine Policy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Valued Policy Law \\(VPL\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Values",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Vance D. Coffman",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Vancouver Stock Exchange \\(VAN\\) .V",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Vandalism And Malicious Mischief Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Vandalism Endorsement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Vanguard Exchange-Traded Funds",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Vanilla Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Vanilla Strategy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Vanishing Premium",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Vanishing Premium Policy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "VantageScore",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Variability",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Variable Annuitization",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Variable Annuity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Variable Benefit Plan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Variable Cost",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Variable Cost Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Variable Cost-Plus Pricing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Variable Coupon Renewable Note - VCR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Variable Death Benefit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Variable Interest Entity - VIE",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Variable Interest Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Variable Life Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Variable Overhead",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Variable Overhead Efficiency Variance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Variable Overhead Spending Variance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Variable Prepaid Forward Contracts",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Variable Price Limit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Variable Rate Demand Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Variable Rate Demand Note - VRDN",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Variable Rate Mortgage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Variable Ratio Write",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Variable Survivorship Life Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Variable Universal Life Insurance \\(VUL\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Variable-Rate Certificate Of Deposit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Variance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Variance Inflation Factor",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Variance Swap",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Variation Margin",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Vasicek Interest Rate Model",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Vault Receipt",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "VEB \\(Venezuelan Bolivar\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Veblen Good",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "VeChain",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Vega",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Vega Neutral",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Vehicle Excise Duty",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Velocity of Money",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ven",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Vendor",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Vendor Financing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Vendor Note",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Vendor Take-Back Mortgage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Venn Diagram",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Venture Capital",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Venture Capital Funds",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Venture Capital Trust - VCT",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Venture Capitalist",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Venture Philanthropy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Venture-Capital-Backed IPO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Verge XVG \\(Cryptocurrency\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Vermin Exclusion",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Vernon L. Smith",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Versioning",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Vertical Analysis",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Vertical Equity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Vertical Integration",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Vertical Line Charting",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Vertical Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Vertical Merger",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Vertical Spread",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Vertical Well",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Very Small Aperture Terminal \\(VSAT\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Vest Fleece",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Vested Benefit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Vested Benefit Obligation - VBO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Vested Interest",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Vesting",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Veterans Administration",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Veterans Group Life Insurance \\(VGLI\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Vetting",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Viager",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Viatical Settlement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Viatication",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Viator",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Vicarious Liability",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Vice Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Video Conferencing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Vienna Stock Exchange \\(WBAG\\) .VI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Vietnamese Hao",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Vintage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Vintage Year",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "VINX 30",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Viral Marketing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Viral Website",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Virtual Assistant",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Virtual Currency",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Virtual Data Room - VDR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Virtual Good",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Virtual Office",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Virtual Reality",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Vis Major",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Visa Card",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Visibility",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Visible Supply",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Vision Care Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Visual Basic For Applications - VBA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Vitalik Buterin",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Vittorio Mincato",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "VIX - CBOE Volatility Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "VIX Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Vladimir Lenin",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "VND \\(Vietnamese Dong\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Vocational Degree",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Voice-over-Internet Protocol \\(VoIP\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Void Contract",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Void Transaction",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Voidable Contract",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Volatility",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Volatility Arbitrage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Volatility Quote Trading",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Volatility Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Volatility Skew",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Volatility Smile",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Volatility Swap",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Volcker Rule",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "VolDex® Implied Volatility Indexes",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Volume",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Volume Analysis",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Volume Discount",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Volume Of Trade",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Volume Price Trend Indicator - VPT",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Volume Weighted Average Price \\(VWAP\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Volumetric Production Payment - VPP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Voluntary Accidental Death And Dismemberment Insurance - VAD&D",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Voluntary Accumulation Plan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Voluntary Bankruptcy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Voluntary Compliance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Voluntary Conveyance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Voluntary Employees Beneficiary Association Plan - VEBA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Voluntary Employees' Beneficiary Association - VEBA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Voluntary Export Restraint - VER",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Voluntary Foreclosure",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Voluntary Lien",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Voluntary Life Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Voluntary Liquidation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Voluntary Plan Termination",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Voluntary Reserve",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Voluntary Simplicity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Voluntary Termination",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Voluntary Trust",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Volunteer Income Tax Assistance or VITA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Volunteer Protection Laws",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Vomma",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Voodoo Accounting",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Voodoo Economics",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Vortex Indicator - VI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "W-2 Form",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "W-4 Form",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "W-8 Form",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "W-9 Form",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "W-Shaped Recovery",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "W.P. Carey School of Business",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Wachovia Hybrid and Preferred Securities \\(WHPPSM\\) Indicies",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Wage Assignment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Wage Earner Plan \\(Chapter 13 Bankruptcy\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Wage Expense",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Wage Push Inflation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Wage-Price Spiral",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Waiting Period",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Waiver",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Waiver Of Coinsurance Clause",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Waiver Of Demand",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Waiver Of Exemption",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Waiver Of Inventory Clause",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Waiver Of Notice",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Waiver Of Premium For Disability",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Waiver Of Premium For Payer Benefit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Waiver of Premium Rider",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Waiver Of Restoration Premium",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Waiver of Subrogation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Walk-Away Lease",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Walk-Through Test",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Wall Of Worry",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Wall Street",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Wall Street Journal Prime Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Wallflower",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Wallpaper",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Walmart Effect",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Walras' Law",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Walrasian Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Wanton Disregard",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "War Babies",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "War Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "War Chest",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "War Damage Insurance Corporation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "War Economy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "War Exclusion Clause",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "War Risk",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "War Risk Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Warehouse Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Warehouse Financing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Warehouse Lending",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Warehouse Receipt",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Warehouse-To-Warehouse Clause",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Warehouser's Liability Form",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Warehousing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Warm Calling",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Warm Card",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Warning Bulletin",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Warrant",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Warrant Coverage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Warrant Premium",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Warranty",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Warranty Deed",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Warranty of Title",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Warren Buffett",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Warsaw Stock Exchange - WSE",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Wash",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Wash Sale",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Wash Trading",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Wash-Out Round",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Wash-Sale Rule",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Wassily Leontief",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Wasting Asset",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Wasting Trust",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Watchlist",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Water Damage Clause",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Water Damage Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Water Damage Legal Liability Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Water ETF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Water Exclusion Clause",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Water Pollution Liability",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Water Quality Improvement Act Of 1970",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Water Quality Insurance Syndicate \\(WQIS\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Water Rights",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Watercraft Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Watercraft Nonowned Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Watered Stock",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Waterfall Concept",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Waterfall Payment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Wave",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Weak AI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Weak Currency",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Weak Dollar",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Weak Form Efficiency",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Weak Hands",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Weak Longs",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Weak Shorts",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Weak Sister",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Wealth",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Wealth Added Index - WAI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Wealth Management",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Wealth Psychologist",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Wealth Tax",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Wear And Tear Exclusion",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Wearable Technology",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Weather Derivative",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Weather Future",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Weather Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Web 2.0",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Web Syndication",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Wedding Presents Floater",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Wedding Warrant",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Wedge",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Wednesday Scramble",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Weekend Effect",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Weekly Chart",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Weekly Mortgage Applications Survey",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Weekly Premium Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Wei",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Weight Of Ice",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Snow Or Sleet Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Weighted",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Weighted Alpha",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Weighted Average",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Weighted Average Cost of Capital \\(WACC\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Weighted Average Cost of Equity \\(WACE\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Weighted Average Coupon - WAC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Weighted Average Credit Rating",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Weighted Average Life - WAL",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Weighted Average Loan Age - WALA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Weighted Average Market Capitalization",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Weighted Average Maturity - WAM",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Weighted Average Rating Factor - WARF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Weighted Average Remaining Term \\(WART\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Weightless Economy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Welfare",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Welfare And Pension Plans Disclosure Act \\(WPPDA\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Welfare Economics",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Welfare Loss Of Taxation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Welfare State",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Wellbore",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Wellness Program",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Wells Notice",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "West Texas Intermediate - WTI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Western Account",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Westpac Consumer Confidence Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Wet Loan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Wharton School",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Whartonite",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "What is a Budget? Budgeting Terms and Tips",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "What-If Calculation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "When Issued - WI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Whipsaw",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Whisper Number",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Whisper Stock",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Whistleblower",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "White Candlestick",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "White Collar",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "White Elephant",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "White Hat",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "White Knight",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "White Label Product",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "White List States",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "White Paper",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "White Squire",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "White-Collar Crime",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "White-Shoe Firm",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Whitemail",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Whitewash Resolution",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Whole Life Annuity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Whole Life Annuity Due",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Whole Life Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Whole Loan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Whole Pool",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Whole-Life Cost",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Wholesale Banking",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Wholesale Energy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Wholesale Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Wholesale Life Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Wholesale Money",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Wholesale Price Index - WPI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Wholesale Trade",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Wholesaling",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Wholly Owned Subsidiary",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Whoops",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Wide Basis",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Wide Economic Moat",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Wide Open",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Wide Variety",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Wide-Ranging Days",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Widely Held Fixed Investment Trust - WHFIT",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Widow Maker",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Widow's Allowance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Widow's Exemption",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Widow-And-Orphan Stock",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Wilcoxon Test",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Wild Card Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Wild Card Play",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Wildcat Banking",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Wildcat Drilling",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Wildcatting",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Wilder's DMI \\(ADX\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Will",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Will Variation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "William Cavanaugh III",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "William Dillard II",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "William E. Mitchell",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "William F. Aldinger III",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "William F. Sharpe",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "William J. O'Neil",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "William Vickrey",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Williams %R",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Williams Act",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Willie Sutton Rule",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Wilshire 5000 Total Market Index \\(TMWX\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Win/Loss Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Windfall Profits",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Windfall Shares",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Windfall Tax",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Winding Up",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Window Dressing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Window Guaranteed Investment Contract",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Window Of Opportunity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Window Settlement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Windstorm Hazard",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Windstorm Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Wingspread",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Winner's Curse",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Winner-Takes-All Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Winnipeg Commodities Exchange \\(WCE\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Winsorized Mean",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Winter Range Form",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "WIR Bank",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Wire Fate Item",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Wire Fraud",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Wire Room",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Wire Transfer",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Wirehouse",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Wirehouse Broker",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Wisconsin School of Business",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Wisconsin State Life Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Wisdom of Crowds",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Witching Hour",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "With Approved Credit \\(WAC\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "With Benefit of Survivorship",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "With Discretion",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Withdrawal",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Withdrawal Benefits",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Withdrawal Credits",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Pension Plan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Withdrawal Penalty",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Withdrawal Plan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Withholding",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Withholding Allowance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Withholding Tax",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Without Evidence of Insurability",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Without Recourse",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "WM/Reuters Benchmark Rates",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Wolfe Wave",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Wombat",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Women Leaders Round Table - WLRT",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Woody",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Wool Growers Floater",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Word-of-Mouth Marketing \\(WOM Marketing\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Worden Stochastics",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Wordpress \\(CMS\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Work And Materials Clause",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Work Cell",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Work Opportunity Tax Credit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Work Ticket",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Work-in-Progress \\(WIP\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Workable Indication",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Worker Adjustment And Retraining Notification Act – WARN",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Workers' Compensation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Workers' Compensation Catastrophe Cover",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Workers' Compensation Coverage A",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Workers' Compensation Coverage B",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Workflow",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Working Capital",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Working Capital Loan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Working Capital Management \\(WCM\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Working Capital Turnover",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Working Class",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Working Control",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Working Interests",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Working Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Working Reserves",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Working Tax Credit \\(WTC\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Working-age Population",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Workout Agreement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Workout Assumption",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Workout Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Workout Period",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "World Bank Group",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "World Congress Of Accountants - WCOA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "World Economic Forum",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "World Economic Outlook - WEO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "World Equity Benchmark Series - WEBS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "World Federation Of Stock Exchanges",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "World Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "World Gold Council - WGC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "World Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "World Trade Organization - WTO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "WorldCom",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Worldwide Coverage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Worldwide Income",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Worn Currency",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "X-Efficiency",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "X-Mark Signature",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "XAF \\(Central African CFA Franc\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "XCD \\(Eastern Caribbean Dollar\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "XD",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "XDIS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Xenocurrency",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Xetra",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "XOF \\(West African CFA Franc\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "XPF \\(CFP Franc\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "XRT",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "XW",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Y",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Y-Share",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Y2K",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Yacht Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Yale School of Management - Yale SOM",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Yankee Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Yankee CD",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Yankee Certificate of Deposit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Yankee Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Yard",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Year",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Year Over Year - YOY",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Year To Date - YTD",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Year's Maximum Pensionable Earnings \\(YMPE\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Year-End Bonus",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Yearly Price Of Protection Method",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Yearly Probability Of Dying",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Yearly Probability Of Living",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Yearly Rate Of Return Method",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Yearly Renewable Group Term Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Yearly Renewable Term \\(YRT\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Yearly Renewable Term Plan of Reinsurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Years Certain Annuity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Yellow Knight",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Yellow Sheets",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Yemeni Rial - YER",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Yen ETF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Yield",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Yield Advantage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Yield Basis",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Yield Burning",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Yield Curve",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Yield Curve Risk",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Yield Elbow",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Yield Equivalence",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Yield Maintenance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Yield On Cost \\(YOC\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Yield On Earning Assets",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Yield Pickup",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Yield Spread",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Yield Spread Premium",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Yield Tilt Index Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Yield To Average Life",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Yield To Call",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Yield To Maturity \\(YTM\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Yield To Worst - YTW",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Yield Variance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Yield-Based Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Yield-To-Average Life",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Yo-Yo",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Yonder 40 Index - Yonder 40",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "York Antwerp Rules",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Young And Wealthy But Normal - YAWN",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Yugen Kaisha - YK",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Yupcap",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Yuppie",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Z",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Z Tranche",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Z-Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Z-Score",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Z-Share",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Z-Test",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Zacks Investment Research",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Zacks Lifecycle Indexes",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Zakat",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ZAR \\(South African Rand\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Zaraba method",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ZCash",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Zero Balance Account - ZBA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Zero Balance Card",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Zero Basis Risk Swap \\(ZEBRA\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Zero Capital Gains Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Zero Cost Collar",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Zero Coupon Inflation Swap",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Zero Coupon Swap",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Zero Day Attack",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Zero Layoff Policy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Zero Liability Policy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Zero Minus Tick",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Zero Percent",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Zero Plus Tick",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Zero Prepayment Assumption",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Zero Uptick",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Zero-Based Budgeting - ZBB",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Zero-Beta Portfolio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Zero-Bound",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Zero-Bound Interest Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Zero-Cost Strategy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Zero-Coupon Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Zero-Coupon Certificate Of Deposit \\(CD\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Zero-Coupon Convertible",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Zero-Coupon Mortgage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Zero-Dividend Preferred Stock",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Zero-Floor Limit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Zero-Gap Condition",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Zero-Investment Portfolio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Zero-Lot-Line House",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Zero-One Integer Programming",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Zero-Proof Bookkeeping",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Zero-rated Goods",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Zero-Sum Game",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Zero-Volatility Spread - Z-spread",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Zeta Model",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ZEW Economic Sentiment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Zig Zag Indicator",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Zilliqa \\(ZIL\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "zk-SNARK",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ZMK \\(Zambian Kwacha\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Zombie Bank",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Zombie Debt",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Zombie ETF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Zombie Foreclosure",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Zombie Title",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Zombies",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Zomma",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Zone Of Possible Agreement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Zone Of Resistance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Zone of Support",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Zoning",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Zoning Ordinance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Zvi Griliches",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ZWD \\(Zimbabwe Dollar\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ZZZZ Best",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "EPS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ANDA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ANDS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ADB",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ARP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ARN",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ADU",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "AD&D",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ARR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Publication",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "A/R",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ARC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ABV",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ASI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "AIO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ABB",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ABC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ALE",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "AVC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Andorran Franc",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ACB",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "AOC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ALOP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "TSX Venture",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "AIRB",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "APT",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "AED",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "United Arab Emirates Dirham",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Afghanistan Afghani",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "AMV",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Aktiengesellschaft",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "AEC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ASIP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Mexico",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cryptocurrency",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ASC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Albanian Lek",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "AIO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "AAI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ALAE",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "AIFMD",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "AMOP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "AMI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ART",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ATS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "AAF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "AAIS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ACSI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "AIA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ALTA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ANSI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ARIA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ADA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "AEX",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Netherlands Antilles Guilder",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ARD",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "AIA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "APE",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ART",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Internet Group",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ACC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Angolan Novo Kwanza",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "AAPL",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ASIC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ATP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "A&E",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Argentinian Peso",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Argentinian Nuevo peso",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ANN",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ATIMA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "APEC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ABF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "AIIB",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ALA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "AMDA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "AVR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "AVR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "AOT",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "AIC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "AFSB",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "AIT",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "AIS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "AIM",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "API",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ARe",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ARP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ARM",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ASLI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "AGA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ALPFA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "AIR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Austrian Schilling",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ARB",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Australian Dollar",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Australian Dollar/U.S. Dollar",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ASB",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ABA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ASX",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "BOP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "BSC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bosnia-Herzegovina Convertible Mark",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "BNT",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "BBSW",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "BIF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "BIC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "BSA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "BPL",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "BOE",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "BERP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "BPS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Veda Advantage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Barbados Dollar",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bangladesh Taka",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "BMV",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "BER",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "BATNA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "BCAR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "BICE",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "BATS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "BBB",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bulgarian Lev",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bahraini Dinar",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Berhad",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "BTN",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "BWIC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "BHAG",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "BNB",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "BIP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "BTCP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bitcoin Block",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cryptocurrency",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Cryptocurrency",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "BTF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "BaaS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bermudian Dollar",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Brunei Dollar",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "B of D",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bolivian Boliviano",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "BM",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "BSE",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "BMA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Baby Boomer Factor",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "BSE",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ICO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ICO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "BPI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "BRIC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "BRICS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "BEP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "BYOD",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "BCSC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Brazilian Real",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "BPO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bahamian Dollar",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Bhutanese Ngultrum",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "BUE",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "HUI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "BAP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "BCP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "BCI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Canadian Dollar",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CAL",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CTA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CESG",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CPP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CPB",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CSB",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CCMA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CDCC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CanRoy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CSA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CSC™",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CSI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "COD",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CaR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CCA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "CAPEX",
+      "FINTERM": "FINTERM"
+    }
+  ]
+}

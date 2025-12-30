@@ -1,0 +1,4011 @@
+{
+  "metadata": {
+    "chunk_index": 12,
+    "total_chunks": 16,
+    "chunk_size": 1000,
+    "total_records": 15884,
+    "created_time": "2025-12-30T21:13:59.857443"
+  },
+  "data": [
+    {
+      "A": "Ratable Accrual Method",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ratchet Effect",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Rate and Term Refinance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Rate Anticipation Swap",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Rate Level Risk",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Rate of Adoption",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Rate Of Change - ROC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Rate of Return",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Rate Of Return Regulation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Rate On Line",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Rate Tart",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Rate Trigger",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Rate-Improvement Mortgage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Rating",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ratings Service",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ratio Analysis",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ratio Call Write",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ratio Spread",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Rational Behavior",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Rational Choice Theory",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Rational Expectations Theory",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Rational Pricing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Rationalization",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Rationing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Raúl Alarcón Jr.",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Raw Materials",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Razor-Razorblade Model",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "RBC Consumer Attitudes And Spending By Household Index - RBC CASH Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Re-Aging Debt",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Re-Entry Term Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Re-fracking",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Re-Offer Price",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reaction",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Readvanceable Mortgage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reaffirmation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reaganomics",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Real Asset",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Real Bills Doctrine",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Real Body",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Real Economic Growth Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Real Effective Exchange Rate - REER",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Real Estate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Real Estate Agent",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Real Estate Investment Group",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Real Estate Investment Trust - REIT",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Real Estate Limited Partnership \\(RELP\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Real Estate Market Tiers",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Real Estate Mortgage Investment Conduit \\(REMIC\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Real Estate Mortgage Investment Conduits - REMIC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Real Estate Operating Company \\(REOC\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Real Estate Owned - REO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Real Estate Settlement Procedures Act - RESPA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Real Gross Domestic Product \\(GDP\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Real Income",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Real Interest Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Real Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Real Property",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Real Rate of Return",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Real Time",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Real Time Gross Settlement \\(RTGS\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Real Value",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Real-Time Forex Trading",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Real-Time Quote",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Real-Time Trade Reporting",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Realization Multiple",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Realized Gain",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Realized Loss",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Realized Yield",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reallowance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Realtor",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Realtor Property Resource",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reasonable Doubt",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reasonableness Standard",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reassessment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Rebalancing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Rebate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Rebate Barrier Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Rebate Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Rebound",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Recapitalization",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Recapture",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Recapture Clause",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Recapture Provision",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Recareering",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Recast Trigger",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Receipt",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Receivables",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Receivables Turnover Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Receive Versus Payment - RVP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Receiver",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Receivership",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Recency",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Frequency",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Monetary Value \\(RFM\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Recession",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Recession Proof",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Recession Resistant",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Recession Rich",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Recessionary Gap",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Recessionista",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Recharacterization",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reciprocal Currency",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reciprocal Currency Arrangement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reciprocal Insurance Exchange",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reciprocal Statutes",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reclamation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reclassification",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Recognition Lag",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Recognized Gain",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Recognized Loss",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Recompense",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reconciliation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reconditioning Reserve",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reconstitution",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reconstruction Finance Corporation - RFC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reconversion",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Record Date",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Record High",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Record Low",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Recording Fee",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Recoupling",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Recourse",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Recourse Loan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Recoverable Reserves",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Recovery Property",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Recovery Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Rectangle",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Rectangles",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Recurring Billing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Recurring Debt",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Recurring Revenue",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Recursive Competitive Equilibrium - RCE",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Recycle Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Red",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Red Candlestick",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Red Chip",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Red Clause Letter Of Credit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Red Flag",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Red Herring",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Red Ink",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Redacted",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Redemption",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Redemption Fee",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Redemption Mechanism",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Redemption Suspension",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Redenomination",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Redeposit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Rediscount",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Redlining",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reduced Spread",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reduction Certificate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reference Asset",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reference Base Period",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reference Entity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reference Equity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reference Number",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reference Obligation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reference Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Refi Bubble",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Refinance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Refinance Wave",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Refinancing Risk",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reflation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reflexivity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Refund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Refundable Credit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Refunded Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Refunding",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Refunding Escrow Deposits - REDs",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Regional Asset Liquidation Agreement \\(RALA\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Regional Check Processing Center - RCPC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Regional Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Regional Stock Exchange",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Register",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Register of Deeds",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Registered Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Registered Education Savings Plan - RESP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Registered Holder",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Registered Investment Advisor - RIA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Registered Options Principal \\(ROP\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Registered Options Trader",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Registered Pension Plan \\(RPP\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Registered Principal",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Registered Representative - RR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Registered Retirement Income Fund - RRIF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Registered Retirement Savings Plan \\(RRSP\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Registered Retirement Savings Plan Contribution - RRSP Contribution",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Registered Retirement Savings Plan Deduction - RRSP Deduction",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Registered Retirement Savings Plan Deduction Limit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Registered Security",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Registrar",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Registration",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Registration Right",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Regression",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Regressive Tax",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Regret Avoidance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Regret Theory",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Regtech",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Regular-Way Trade \\(RW\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Regulated Investment Company - RIC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Regulated Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Regulation 9",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Regulation A",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Regulation AA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Regulation B",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Regulation BB",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Regulation C",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Regulation CC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Regulation D \\(Reg D\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Regulation DD",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Regulation E",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Regulation EE",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Regulation F",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Regulation Fair Disclosure \\(Reg FD\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Regulation G",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Regulation H",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Regulation I",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Regulation J",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Regulation K",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Regulation L",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Regulation M",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Regulation N",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Regulation NMS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Regulation O",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Regulation P",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Regulation Q",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Regulation R",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Regulation SHO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Regulation T - Reg T",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Regulation U",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Regulation V",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Regulation W",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Regulation X",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Regulation Y",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Regulation Z",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Regulatory Accounting Principles - RAP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Regulatory Arbitrage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Regulatory Asset",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Regulatory Capture",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Regulatory Risk",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Rehabilitation Tax Credit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Rehypothecation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reimbursable Out-Of-Pocket Costs",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reimbursement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reimbursement Plan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reinhard Selten",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reinstatement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reinstatement Clause",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reinsurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reinsurance Assisted Placement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reinsurance Ceded",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reinsurance Credit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reinsurance Recoverables",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reinsurance Recoverables to Policyholder Surplus",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reinsurance Sidecar",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reinsurance Ticket",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reinsurer",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reintermediation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reinvestment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reinvestment Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reinvestment Risk",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reinvoicing Center",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "REIT ETF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Relapse Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Related-Party Transaction",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Relationship Banking",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Relationship Management",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Relationship Manager",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Relationship Test",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Relative Purchasing Power Parity \\(RPPP\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Relative Return",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Relative Strength",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Relative Strength Index - RSI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Relative Valuation Model",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Relative Value",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Relative Value Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Relative Vigor Index - RVI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Relativity Trap",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Release Clause",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Relevant Cost",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Relief Rally",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Relisted",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reload Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reloaded",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reloading",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Relocation Mortgage \\(Relo\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Remainder Man",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Remargining",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Remeasurement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Remittance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Remittance Float",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Remittance Letter",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Remote Deposit Capture",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Remote Disbursement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Remuneration",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Renationalization",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Renegotiated Loan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Renewable Energy Certificate \\(REC\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Renewable Resource",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Renewable Term",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Renewal Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Renko Chart",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Renounceable Right",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Rent Ceiling",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Rent Control",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Rent Expense",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Rent Guarantee Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Rent Regulation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Rent-a-Crowd",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Rent-an-Employee",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Rent-Seeking",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Rental Pool",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Rental Real Estate Loss Allowance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Renter's Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reorganization",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Repackaging",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Repatriable",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Repatriation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Repayment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Repeat Sales",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Repeat-Sales Method",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reperforming Loan - RPL",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Replacement Chain Method",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Replacement Cost",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Replacement Property",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Replacement Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Replacement Risk",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Replacement Swap",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Repo 105",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reported But Not Settled \\(RBNS\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reporting Currency",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reporting Level",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Representative Payee",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Representative Sample",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reprice",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Repricing Opportunity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reproduction Cost",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Repudiation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Repurchase Agreement - Repo",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Repurposing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reputational Risk",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Request for Application \\(RFA\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Request For Proposal - RFP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Request for Quote \\(RFQ\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Required Beginning Date - RBD",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Required Cash",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Required Minimum Distribution - RMD",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Required Minimum Distribution Method",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Required Rate Of Return - RRR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Required Yield",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Requisition",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Requisitioned Property",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Rescaled Range Analysis",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Rescission",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Research Activities Credit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Research Analyst",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Research And Development \\(R&D\\) Expenses",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Research and Development - R&D",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Research Associate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Research Note",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Research Report",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reservable Deposit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reservation Of Rights Letter",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reserve Assets",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reserve Bank of Australia \\(RBA\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reserve Bank Of India - RBI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reserve Bank Of New Zealand",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reserve City Bank",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reserve Currency",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reserve Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reserve Maintenance Period",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reserve Price",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reserve Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reserve Requirements",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reserve Tranche",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reserve-Replacement Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reserves to Production Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reset Date",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reset Margin",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reset Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reshoring",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Resident Alien",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Resident Relative",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Residential Mortgage-Backed Security \\(RMBS\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Residential Rental Property",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Residual Benefit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Residual Dividend",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Residual Equity Theory",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Residual Income",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Residual Interest",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Residual Interest Bond \\(RIB\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Residual Standard Deviation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Residual Sum Of Squares - RSS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Residual Value",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Resistance \\(Resistance Level\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Resolution Funding Corporation \\(REFCORP\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Resolution Trust Corporation - RTC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Resource Curse",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Respite Care",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Respondeat Superior",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Response Lag",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Restatement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Restaurant Performance Index - RPI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Restitution Payments",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Restricted Asset",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Restricted Cash",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Restricted Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Restricted Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Restricted Stock",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Restricted Stock Unit - RSU",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Restrictive Covenant",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Restructuring",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Restructuring Charge",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Resume",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Retail Banking",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Retail Credit Facility",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Retail Foreign Exchange Dealer \\(RFED\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Retail Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Retail Industry ETF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Retail Inventory Method",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Retail Investor",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Retail Lender",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Retail Note",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Retail Price Index \\(RPI\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Retail Repurchase Agreement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Retail Sales",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Retained Cash Flow - RCP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Retained Earnings",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Retainer Fee",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Retaliatory Eviction",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Retender",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Retention Bonus",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Retention Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Retention Tax",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Retired Securities",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Retirement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Retirement Contribution",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Retirement Income Certified Professional - RICP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Retirement Income Fund - RIF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Retirement Method of Depreciation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Retirement Money Market Account",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Retirement of Securities",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Retirement Planner",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Retirement Planning",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Retirement Readiness",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Retracement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Retract",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Retractable Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Retractable Preferred Shares",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Retroactive Interest Rate Increase",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Retrocession",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Retrospectively Rated Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Return",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Return Of Capital",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Return on Assets - ROA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Return On Assets Managed - ROAM",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Return On Average Assets - ROAA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Return on Average Capital Employed - ROACE",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Return On Average Equity - ROAE",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Return On Capital Employed \\(ROCE\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Return On Debt - ROD",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Return on Equity \\(ROE\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Return On Gross Invested Capital - ROGIC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Return On Innovation Investment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Return On Invested Capital - ROIC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Return on Investment \\(ROI\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Return on Market Value of Equity - ROME",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Return On Net Assets - RONA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Return on New Invested Capital \\(RONIC\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Return On Policyholder Surplus",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Return On Research Capital - RORC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Return On Retained Earnings - RORE",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Return On Revenue - ROR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Return On Risk-Adjusted Capital - RORAC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Return on Sales \\(ROS\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Return On Total Assets - ROTA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Return Over Maximum Drawdown \\(RoMaD\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Return Protection",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Return-on-Capital Gain",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Returned Payment Fee",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Returnment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reuters",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Revaluation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Revaluation Rates",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Revaluation Reserve",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Revdex",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Revealed Preference",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Revenue",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Revenue Act Of 1862",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Revenue Agent",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Revenue Agent's Report - RAR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Revenue Anticipation Note - RAN",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Revenue Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Revenue Cap Regulation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Revenue Deficit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Revenue Equalization Reserve Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Revenue Generating Unit - RGU",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Revenue Officer",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Revenue Passenger Mile - RPM",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Revenue Per Available Room - RevPAR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Revenue Per Available Seat Mile - RASM",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Revenue Per Employee",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Revenue Per Occupied Room - RevPOR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Revenue Per User - RPU",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Revenue Recognition",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Revenue Regulation Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Revenue Ruling",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Revenue Seat Miles",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Revenue Ton Mile",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Revenue-Based Financing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reversal",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reversal Amount",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reverse Auction",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reverse Calendar Spread",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reverse Cash-and-Carry Arbitrage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reverse Churning",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reverse Conversion",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reverse Convertible Bond - RCB",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reverse Convertible Note \\(RCN\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reverse Culture Shock",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reverse Exchange",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reverse Floater",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reverse Fulfillment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reverse Gold ETF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reverse Greenshoe Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reverse ICO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reverse Leveraged Buyout",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reverse Morris Trust",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reverse Mortgage Financial Assessment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reverse Mortgage Initial Principal Limit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reverse Mortgage Net Principal Limit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reverse Repurchase Agreement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reverse Stock Split",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reverse Survivorship Bias",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reverse Swap",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reverse Takeover - RTO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reverse Triangular Merger",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reverse/Forward Stock Split",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reversible Swap",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reversionary Annuities",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Revertible",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Revlon Rule",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Revocable Beneficiary",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Revocable Line Of Credit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Revocable Trust",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Revoked IRA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Revolver",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Revolving Account",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Revolving Credit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Revolving Door",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Revolving Loan Facility",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Revolving Underwriting Facility \\(RUF\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "REX Agreement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Reykjavik Interbank Offered Rate - REIBOR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Rho",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "RHS Loan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Riba",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ricardian Equivalence",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ricardo-Barro Effect",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Rich Valuation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Richard H. Anderson",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Richard K. Davidson",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Richard Stone",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Richmond Manufacturing Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Rickshaw Man",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "RICS House Price Balance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Rider",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Riding the Yield Curve",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Rig Utilization Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Right Hand Side - RHS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Right of Egress",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Right of First Offer",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Right Of First Refusal",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Right Of Foreclosure",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Right of Redemption",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Right of Rescission",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Right-Shoring",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Right-to-Work Law",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Rights \\(Stock Purchasing\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Rights of Accumulation - ROA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Rights Offering \\(Issue\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ring Fence",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ring Signature \\(Cryptocurrency\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ring Trading",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ringfencing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Rings",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Rio Hedge",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Rio Trade",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ripple",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ripple \\(Cryptocurrency\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Ripple Swell",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Rising Bottom",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Rising Three Methods",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Risk",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Risk Analysis",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Risk Arbitrage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Risk Assessment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Risk Asset",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Risk Averse",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Risk Capital",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Risk Control",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Risk Curve",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Risk Discount",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Risk Financing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Risk Graph",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Risk Lover",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Risk Management",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Risk Measures",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Risk Neutral",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Risk of Ruin",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Risk Parity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Risk Participation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Risk Premium",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Risk Profile",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Risk Retention Group \\(RRG\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Risk Reversal",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Risk Shifting",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Risk Tolerance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Risk-Adjusted Capital Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Risk-Adjusted Return",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Risk-Adjusted Return On Capital - RAROC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Risk-Based Capital Requirement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Risk-Based Deposit Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Risk-Based Haircut",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Risk-Based Mortgage Pricing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Risk-Based Pricing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Risk-Free Asset",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Risk-Free Rate Of Return",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Risk-Free Rate Puzzle - RFRP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Risk-Free Return",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Risk-Neutral Measures",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Risk-Neutral Probabilities",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Risk-On Risk-Off",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Risk-Return Tradeoff",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Risk-Seeking",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Risk-Weighted Assets",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Risk/Reward Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "RiskGrades - RG",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Riskless Principal",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Riskless Society",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Rival Good",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Road Show",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Robber Barons",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Robert A. Eckert",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Robert A. Mundell",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Robert B. Catell",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Robert C. Merton",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Robert Crandall",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Robert E. Lucas Jr.",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Robert F. Engle III",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Robert H. Smith School of Business",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Robert J. Aumann",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Robert M. Solow",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Robert W. Fogel",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Robin Hood Effect",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Robinson-Patman Act",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Robo Tax Loss Harvesting",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Robo-Advisor \\(Robo-Adviser\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Robo-Signer",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Roboretirement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Robotic Process Automation \\(RPA\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Robust",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Rocket Scientist",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Roger B. Myerson",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Roger Corbett",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Roger Deromedi",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Roger Enrico",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Rogue Trader",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Roll Back",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Roll Down",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Roll Forward",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Roll In",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Roll Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "S",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "S Corporation \\(S Subchapter\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "S&P 500 Buyback Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "S&P 500 Dividend Aristocrats",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "S&P 500 Mini",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "S&P 500/Citigroup Growth Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "S&P 500/Citigroup Value Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "S&P 600",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "S&P Claims Paying Ability Rating",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "S&P Core Earnings",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "S&P CoreLogic Case-Shiller National Home Price Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "S&P GSCI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "S&P MidCap 400 Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "S&P Phenomenon",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "S&P/ASX 200 Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "S&P/ASX 200 VIX \\(A-VIX\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "S&P/Case-Shiller Home Price Indexes",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "S&P/Citigroup Broad Market Index \\(BMI\\) Global",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "S&P/Citigroup Broad Market Index \\(BMI\\) Global Ex-U.S.",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "S&P/TSX Composite Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "S-3 Filing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "S-8 Filing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "S-Score",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Saber Currency",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sacred Cow",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sacrifice Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Safe Asset",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Safe Deposit Box",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Safe Harbor",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Safe Harbor Agreement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Safe Haven",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SAFE Investment Company \\(China\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Safe Withdrawal Rate \\(SWR\\) Method",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Safekeeping",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Safekeeping Certificate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Safety-First Rule",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Saïd Business School - SBS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Saitori",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Salad Oil Scandal",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Salary Freeze",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Salary Reduction Contribution",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Salary Reduction Simplified Employee Pension Plan - SARSEP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sale",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sale and Repurchase Agreement - SRA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sale Of Crown Jewels",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sales and Purchase Agreement - SPA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sales Charge",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sales Comparison Approach \\(SCA\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sales Draft",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sales Lead",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sales Meeting",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sales Mix",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sales Mix Variance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sales Per Share",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sales Per Square Foot",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sales Price Variance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sales Tax",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sales To Cash Flow Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sallie Mae - Student Loan Marketing Association",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Salomon Brothers",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Salomon Brothers World Equity Index - SBWEI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Salvage Value",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SAMA Foreign Holdings \\(Saudi Arabia\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Same Property Rule",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Same-Day Funds",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Same-Day Substitution",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Same-Store Sales",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sample",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sample Selection Bias",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sample Size Neglect",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sampling",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sampling Distribution",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sampling Error",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Samurai Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Samurai Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sandbag",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sandwich Generation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sandwich Lease",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sanford J. Grossman",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sanku \\(Three Gaps Pattern\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Santa Claus Rally",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Santiago Stock Exchange \\(SSE\\) .SN",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sao Paolo Stock Exchange \\(SAO\\) .SA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SAR \\(Saudi Riyal\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sarbanes-Oxley Act Of 2002 - SOX",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Satellite Operation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Satisfaction and Release",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Satisfaction of Mortgage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Satisficing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Satoshi",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Satoshi Cycle",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Satoshi Nakamoto",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Saturday Night Special",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Saucer",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Saver's Tax Credit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Savings",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Savings Account",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Savings And Loan Crisis - S&L",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Savings Association Insurance Fund - SAIF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Savings Bond Plan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Savings Club",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Savings Incentive Match Plan For Employees Of Small Employers - SIMPLE",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Savings Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Savior Plan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sawbuck",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Say's Law Of Markets",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SBD",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SBD \\(Solomon Islands Dollar\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SBO-401\\(k\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Scalability",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Scale In",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Scale Order",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Scale Out",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Scalper",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Scalping",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Scarcity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Scarcity Principle",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Scattergraph Method",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Scenario Analysis",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Schedule 13D",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Schedule 13E-4",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Schedule 13G",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Schedule 14C",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Schedule 14D-9",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Schedule A",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Schedule D",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Schedule F",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Schedule I Bank",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Schedule II Bank",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Schedule K-1",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Schedule L",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Schedule TO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Schedule TO-C",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Schedule TO-T",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Scheduled Personal Property",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Scheduled Recast",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Scheffe's Test",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Schumer Box",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Scientific Retailing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Scope",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Scorched Earth Policy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SCR \\(Seychelles Rupee\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SCR \\(Seychellois Rupee\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Scrambled Assortment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Scrap Paper",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Scrap Value",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Scrip",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Scripophily",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SDD \\(Sudanese Dinar\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SDP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SDP \\(Sudanese Pound\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Seagull Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sealed-Bid Auction",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Search Cost",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Search Engine",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Search Theory",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Seasonal Adjustment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Seasonal Credit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Seasonal Industry",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Seasonality",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Seasonally Adjusted Annual Rate - SAAR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Seasoned Issue",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Seasoned Security",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Seasoning",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Seasons",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Seat",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC DEL AM Filing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Fee",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form 1",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form 1-A",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form 1-E",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form 10-12B",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form 10-12G",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form 10-C",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form 10-D",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form 10-K405",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form 10-KSB",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form 10-KT",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form 10-Q",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form 10-QSB",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form 10-QT",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form 10-SB",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form 10SB12B",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form 11-K",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form 11-KT",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form 12b-25",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form 13F",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form 15",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form 15-12B",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form 15-12G",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form 15-15D",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form 15F",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form 17-H",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form 18",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form 18-12B",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form 18-K",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form 19b-4",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form 19b-4\\(e\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form 2-A",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form 2-E",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form 20-F",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form 20FR12B",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form 20FR12G",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form 24F-2",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form 24F-2EL",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form 24F-2NT",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form 25",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form 26",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form 305B2",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form 35-CERT",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form 40-F",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form 424A",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form 424B1",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form 424B2",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form 424B3",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form 424B4",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form 424B5",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form 425",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form 45b-3",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form 485A24E",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form 485A24F",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form 487",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form 497",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form 6-K",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form 8-A",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form 8-A12B",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form 8-A12G",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form 8-B12G",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form 8-K12G3",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form 8-K15D5",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form 8A12BEF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form ADV",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form ADV-E",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form ADV-H",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form ADV-NR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form ADV-W",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form ARS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form ATS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form ATS-R",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form AW",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form BD",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form BDW",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form CA-1",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form CB",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form D",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form DEF 14A",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form DEFA14A",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form DEFA14C",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form DEFM14A",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form DEFM14C",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form DEFN14A",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form DEFR14A",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form DEFR14C",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form DFAN14A",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form F-1",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form F-10",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form F-3",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form F-4",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form F-6",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form F-6EF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form F-7",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form F-8",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form F-80",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form F-9",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form F-N",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form F-X",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form MSD",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form N-14",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form N-14AE",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form N-17D-1",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form N-17f-1",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form N-17f-2",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form N-18f-1",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form N-1A",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form N-2",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form N-23c-3",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form N-27D-1",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form N-3",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form N-30B-2",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form N-30D",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form N-4",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form N-5",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form N-54A",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form N-54C",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form N-6",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form N-6F",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form N-8A",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form N-8B-2",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form N-8B-4",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form N-8F",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form N-CSR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form N-PX",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form N-Q",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form N-SAR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form NSAR-A",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form NSAR-AT",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form NSAR-B",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form NSAR-BT",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form NSAR-U",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form NT 10-K",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form NT 10-Q",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form NT 11-K",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form NT-NSAR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form PILOT",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form PRE 14A",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form PRE 14C",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form PREC14A",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form PREM14A",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form PREM14C",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form PRER14A",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form PRER14C",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form PRRN14A",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form PX14A6G",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form R31",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form S-1",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form S-11",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form S-2",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form S-20",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form S-3",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form S-3D",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form S-4",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form S-4EF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form S-6",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form S-8",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form SB-1",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form SB-2",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form SP15D2",
+      "FINTERM": "FINTERM"
+    }
+  ]
+}

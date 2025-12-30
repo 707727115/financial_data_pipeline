@@ -1,0 +1,7 @@
+pandas
+openpyxl
+xlrd
+camelot-py[cv]
+markdown
+PyPDF2
+tabula-py

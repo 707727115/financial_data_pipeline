@@ -1,0 +1,4011 @@
+{
+  "metadata": {
+    "chunk_index": 13,
+    "total_chunks": 16,
+    "chunk_size": 1000,
+    "total_records": 15884,
+    "created_time": "2025-12-30T21:13:59.861440"
+  },
+  "data": [
+    {
+      "A": "SEC Form T-1",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form T-2",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form T-3",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form T-4",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form TA-1",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form TA-2",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form U-1",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form U-12-1B",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form U-13-60",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form U-13E-1",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form U-3A-2",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form U-3A3-1",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form U-5S",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form U-7D",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Form X-17A-5",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC MEF Filings",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC POS AM Filing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Release IA-1092",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC RW Filing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Schedule 13D",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Schedule 13E-3",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEC Yield",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Second Chance Loan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Second Event Cover",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Second Event Retention",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Second Lien Debt",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Second Life Economy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Second Mortgage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Second Screen Advertising",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Second Surplus",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Second World",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Second-To-Die Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Secondary Beneficiary",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Secondary Business",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Secondary Buyout",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Secondary Liability",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Secondary Liquidity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Secondary Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Secondary Market Annuity – SMA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Secondary Mortgage Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Secondary Mortgage Market Enhancement Act - SMMEA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Secondary Offering",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Secondary Reserves",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Secondary Stock",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Section 1031",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Section 1035 Exchange",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Section 1041",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Section 1202",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Section 1231 Property",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Section 1237 Capital Gain Opportunity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Section 1244 Stock",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Section 1245",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Section 1250",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Section 1256 Contract",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Section 12D-1 Limit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Section 1341 Credit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Section 16",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Section 179",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Section 232 of the Trade Expansion Act",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Section 7702",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Section 988",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sector",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sector Analysis",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sector Breakdown",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sector ETF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sector Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sector Rotation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sectoral Currency",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sectoral Reciprocity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Secular",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Secular Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Secure Electronic Transaction \\(SET\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Secure Option ARM",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Secured Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Secured Credit Card",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Secured Creditor",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Secured Debt",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Secured Note",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Securities Act Of 1933",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Securities And Exchange Board Of India - SEBI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Securities And Exchange Commission - SEC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Securities And Futures Commission - SFC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Securities Exchange Act Of 1934",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Securities Fraud",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Securities Industry Regulatory Authority \\(SIRA\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Securities Investor Protection Corporation \\(SIPC\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Securities Lending",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Securities Subsidiary",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Securities Transfer Agents Medallion Program",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Securities-Based Lending",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Securitization",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Securitize",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Security",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Security Agreement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Security Analyst",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Security Deposit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Security Interest",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Security Market Indicator Series - SMIS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Security Market Line - SML",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Security Token",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEDAR: System for Electronic Document Analysis and Retrieval",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "See-Through Trust",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Seed Capital",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Seed Stock",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Segment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Segment Margin",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Segregated Disclosures",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Segregated Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Segregation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SegWit \\(Segregated Witness\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Seigniorage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEK \\(Swedish Krona\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEK \\(Swedish Krona\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Select Mortality Table",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SelectNet",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Self Employed Contributions Act Tax - SECA Tax",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Self-Amortizing Loan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Self-Build Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Self-Dealing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Self-Directed IRA - SDIRA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Self-Directed RRSP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Self-Employed",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Self-Employed Person",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Self-Employment Tax",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Self-enhancement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Self-Help \\(Alert\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Self-Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Self-insure",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Self-Interest",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Self-Invested Personal Pension - SIPP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Self-Liquidating Loan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Self-Regulatory Organization - SRO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Self-Tender Defense",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Selfish Mining",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SelfKey \\(KEY\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sell",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sell In May And Go Away",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sell Plus",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sell Side",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sell Signal",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sell to Close",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sell To Open",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sell-Off",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sell-off",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Seller",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Seller Financing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Seller's Call",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Seller's Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Seller's Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Seller-Financed Sale",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Seller-Paid Points",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Selling Away",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Selling Group",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Selling Hedge",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Selling Into Strength",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Selling out of Trust",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Selling",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "General & Administrative Expense - SG&A",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sellout",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Semi-Annual Bond Basis \\(SABB\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Semi-Secured Credit Card",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Semi-Strong Form Efficiency",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Semi-Variable Cost",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Semiannual",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Semiconductor",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Semiconductor Industry ETF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Semideviation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Semivariance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Senate Bill",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Senior Bank Loan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Senior Convertible Note",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Senior Debt",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Senior Issue",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Senior Loan Officer Opinion Survey on Bank Lending Practices \\(SOSLP\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Senior Move Manager",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Senior Notes",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Senior Registered Options Principal \\(SROP\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Senior Security",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Senior Stretch Loan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Senkou Span A",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Senkou Span B",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sensex",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sensitivity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sensitivity Analysis",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Senti-Meter",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sentiment Indicator",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SENTRI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SEO \\(Search Engine Optimization\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Separate Account",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Separate Return",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Separation Of Powers",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "September Effect",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sequence Risk",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sequential Growth",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sequential Pay CMO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sequestered Account",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sequestration",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Serial Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Serial Bond With Balloon",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Serial Correlation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Serial Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Series 11",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Series 14",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Series 23",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Series 24",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Series 26",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Series 27",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Series 28",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Series 3",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Series 30",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Series 31",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Series 34",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Series 39",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Series 4",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Series 42",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Series 51",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Series 52",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Series 53",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Series 55",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Series 6",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Series 62",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Series 63",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Series 65",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Series 66",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Series 7",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Series 72",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Series 79",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Series 82",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Series 86/87",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Series 9/10",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Series A Financing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Series B Financing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Series E Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Series EE Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Series HH Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Series I Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Serious Delinquency",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Servant Leadership",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Service Certificates",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Service Charge",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Service Corps Of Retired Executives - SCORE",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Service Mark",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Service Sector",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Service Shares",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Servicemen's Readjustment Act",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Services Sector ETF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Servicing Fee",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Servicing Strip",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Session Price",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Set-Off Clause",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Set-Up Hedge",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Settlement Agent",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Settlement Bank",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Settlement Date",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Settlement Date Accounting",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Settlement Period",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Settlement Price",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Settlement Risk",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Settlement Statement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Settling Price",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Settling-In Allowance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Settlor",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Setup Price",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Seven Day Yield",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Severability",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Severance Package",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Severance Pay",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Severance Tax",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SGD",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SGD \\(Singapore Dollar\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Shadow",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Shadow Banking System",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Shadow Inventory",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Shadow Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Shadow Open Market Committee - SOMC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Shadow Pricing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Shadow Rating",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Shadowing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Shai Agassi",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Shakeout",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Shakeup",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Shale Band",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Shale Oil",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Shanghai Stock Exchange",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "ShapeShift",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Shapley Value",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sharding",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Share Capital",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Share Certificate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Share Class",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Share Draft",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Share Of Wallet \\(SOW\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Share Premium Account",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Share Purchase Rights",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Share Repurchase",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Share Turnover",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Share-Draft Account",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Shared Equity Finance Agreements",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Shared Equity Mortgage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Shared National Credit Program",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Shared-Appreciation Mortgage \\(SAM\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Shareholder",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Shareholder Activist",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Shareholder Equity Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Shareholder Letter",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Shareholder Register",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Shareholder Services Agent",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Shareholder Value",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Shareholder Value Added - SVA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Shareholder Value Transfer - SVT",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Shareholders' Agreement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Shareholders' Equity \\(SE\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Shares",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sharia",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Shariah-Compliant Funds",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sharing Economy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Shark Repellent",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Shark Watcher",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sharpe Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sheep",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sheldon Aldeson",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Shelf Offering",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Shelf Registration",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Shell Branch",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Shell Corporation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Shell Lease",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Shenzhen SEZ",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "China",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Shenzhen Stock Exchange \\(SZSE\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sheriff's Sales",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sherman Antitrust Act",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Shingle Theory",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Shipping Certificate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Shirkah",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Shitcoin",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Shock Absorber",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Shock Therapy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Shoestring",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Shogun Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Shooting Star",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Short \\(or Short Position\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Short and Distort",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Short Call",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Short Coupon",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Short Covering",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Short Date Forward",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Short Exempt",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Short Gold ETF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Short Hedge",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Short Interest",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Short Interest Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Short Leg",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Short Line Candle",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Short Market Value",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Short Put",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Short Refinance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Short Run",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Short Sale",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Short Sale \\(Real Estate\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Short Sell Against the Box",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Short Selling",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Short Squeeze",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Short Straddle",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Short Tax Year",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Short Tender",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Short Term",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Short The Basis",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Short-Form Prospectus Distribution System - SFPDS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Short-Form Report",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Short-Interest Theory",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Short-Sale Rule",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Short-Swing Profit Rule",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Short-Term Debt",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Short-Term Gain",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Short-Term Investment Fund - STIF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Short-Term Investments",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Short-Term Loss",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Short-Term Paper",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Shortage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Shortfall",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Shortfall Cover",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Shotgun Clause",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Shotgun Wedding",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Shout Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Shovel Ready",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Shovel-Ready",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Showrooming",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SHP \\(Saint Helena Pound\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Shrinkage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Shrinkflation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Shutdown Point",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sick Industrial Companies Act \\(SICA\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Side Collateral",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Side Effect",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Side Pocket",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sidecar Investment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sideways Market / Sideways Drift",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sideways Trend",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SIFMA \\(Security Industry/Financial Market Assoc.\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sight Draft",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sight Letter Of Credit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Signal Line",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Signaling Approach",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Signature Guarantee",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Signature Loan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Significant Order",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Signing Bonus",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Silent Automatic Lien",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Silent Bank Run",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Silent Partner",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Silent Second Mortgage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Silicon Valley",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Siliconaires",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Silk Road",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Silk Route",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Silo Mentality",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Silver",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Silver Certificate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Silver ETF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Silver Parachute",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Silver Standard",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Silver Thursday",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Simon Kuznets",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Simple Agreement for Future Tokens \\(SAFT\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Simple Interest",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Simple Interest Bi-Weekly Mortgage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SIMPLE IRA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Simple Moving Average - SMA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Simple Random Sample",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Simple-Interest Mortgage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Simplified Employee Pension \\(SEP\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Simultaneous Closing - SIMO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sin Stock",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sin Tax",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sine Wave",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Singapore Exchange - SGX",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Singapore Interbank Offered Rate - SIBOR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Single Entity Coverage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Single Euro Payment Area \\(SEPA\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Single Filer",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Single Interest Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Single Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Single Monthly Mortality - SMM",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Single Net Lease",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Single Payment Options Trading - SPOT",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Single Stock Future - SSF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Single-Digit Midget",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Single-Disbursement Lump-Sum Payment Plan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Single-Life Payout",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Single-Premium Deferred Annuity \\(SPDA\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Single-Premium Life Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Single-Purpose Reverse Mortgage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Singles' Day",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sinkable Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sinker",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sinking Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sinking Fund Call",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sinking Fund Method",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sir Allen Stanford",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sir Arthur Lewis",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sir John Templeton",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SIT",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SIT \\(Slovenian Tolar\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Six Forces Model",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Six Sigma",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Six Sigma certification",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SIX Swiss Exchange",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Six-Force Model",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sixteenth Amendment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SKEW Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Skewness",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Skilled Labor",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Skilled Nursing Facility",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Skimming",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Skin In The Game",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Skinny Down Distribution",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Skip Account",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Skip Tracer",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Skip-Payment Mortgage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Skirt Length Theory",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Skittish Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SKK \\(Slovak Koruna\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SkyCoin SKY \\(Cryptocurrency\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Skyscraper Effect",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Slander",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sleeping Beauty",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sliding Scale Fees",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Slimcoin \\(Cryptocurrency\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Slippage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SLL \\(Sierra Leone Leone\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Slow Loan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Slow Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SLR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sluggish Economy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Slumburbs",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Slump",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Slush Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Small and Mid-size Enterprise \\(SME\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Small Business Administration - SBA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Small Business Development Center - SBDC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Small Business Investment Company \\(SBIC\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Small Business Job Protection Act Of 1996",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Small Business Lending Index - SLBI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Small Cap",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Small Corporate Offering Registration \\(SCOR\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Small Firm Effect",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Small Minus Big - SMB",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Small Office/Home Office - SOHO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Small Order Execution System - SOES",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Small Saver Certificate - SSC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Small Trader",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Small-Value Stock",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Smart Assets \\(Cryptocurrency\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Smart Beta",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Smart Beta ETF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Smart Contracts",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Smart Home",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Smart Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Smart Money",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Smart Traveler Enrollment Program",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Smartphone",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Smeal College of Business",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Smeal College Of Business - Pennsylvania State University",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Smishing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Smithsonian Agreement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Smokestack Industry",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Smoking Gun",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Smoot-Hawley Tariff Act",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Smurf",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Soccer Mom Indicator",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Social Audit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Social Capital",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Social Choice Theory",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Social Commerce",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Social Data",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Social Economics",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Social Engineering",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Social Enterprise",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Social Entrepreneur",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Social Good",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Social Host Liability",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Social Identity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Social Impact Bond - SIB",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Social Impact Statement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Social Justice",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Social License \\(SLO\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Social Media",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Social Media Marketing \\(SMM\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Social Media Optimization \\(SMO\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Social Networking",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Social Networking Service \\(SNS\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Social Payment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Social Responsibility",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Social Sciences",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Social Security",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Social Security Act",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Social Security Administration \\(SSA\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Social Security Benefits",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Social Security Number \\(SSN\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Social Security Tax",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Social Security Trust Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Social Sentiment Indicator",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Social Style",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Social Welfare System",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Socialism",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Socially Responsible Investment - SRI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Société Anonyme \\(S.A.\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Société d'investissement à Capital Variable - SICAV",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Society for Worldwide Interbank Financial Telecommunications \\(SWIFT\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Society of Actuaries \\(SOA\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Socionomics",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SOES Bandits",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Soft Call Provision",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Soft Commissions",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Soft Commodity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Soft Currency",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Soft Dollars",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Soft Economic Moat",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Soft Fork",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Soft Inquiry",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Soft Landing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Soft Loan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Soft Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Soft Metrics",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Soft Money",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Soft Paper Report",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Soft Patch",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Soft Sell",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Soft Skills",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Soft Stop Order",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Software As A Service - SaaS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sold-Out Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sole Proprietorship",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Solidarity Tax",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Solow Residual",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Solutionary",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Solvency",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Solvency Capital Requirement \\(SCR\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Solvency Cone",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Solvency Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sophisticated Investor",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sortino Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SOS \\(Somaliland Shilling\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sotheby's",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sour Crude",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "South African Reserve Bank",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "South Sea Bubble",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sovereign Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sovereign Bond Yield",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sovereign Credit Rating",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sovereign Debt",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sovereign Default",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sovereign Fund Of Brazil",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sovereign Risk",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sovereign Wealth Fund - SWF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SPAN Margin",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Spark Spread",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SPARQS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Special Acceptance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Special Administrative Region - SAR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Special Assessment Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Special Assessment Tax",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Special Dividend",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Special Drawing Rights - SDR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Special Economic Zone - SEZ",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Special Employer",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Special Finance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Special Item",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Special Memorandum Account - SMA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Special Needs Child",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Special Needs Trust",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Special Power Of Attorney",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Special Purchase and Resale Agreement - SPRA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Special Purpose Acquisition Company - SPAC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Special Purpose Vehicle/Entity - SPV/SPE",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Special Revenue Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Special Situation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Special Tax Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Special Warranty Deed",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Specialist",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Specialist Firm",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Specialist Short Sale Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Specialist Unit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Specialization",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Specific Identification Inventory Valuation Method",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Specific Risk",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Specific Share Identification",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Specific Use",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Specific-Shares Method",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Specified Investment Flow-Through Tax - SIFT",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Specified Investment Flow-Through Trust \\(SIFT\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Speculation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Speculation Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Speculative Bubble",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Speculative Capital",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Speculative Company",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Speculative Flow",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Speculative Risk",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Speculative Stock",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Speculator",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Speed",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Speed Resistance Lines",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Spending Phase",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Spice Trader",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Spiders - SPDR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Spike",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Spillover Dividend",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Spillover Effect",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Spin Out",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Spinning",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Spinning Top",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Spinoff",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Splash Crash",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Split Adjusted",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Split Block Pricing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Split Close",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Split Limits",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Split Payment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Split Payroll",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Split-Funded Annuity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Split-Off",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Split-Up",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sponsor",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sponsored ADR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Spontaneous Assets",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Spontaneous Liabilities",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Spoofing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Spoofy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sports Illustrated Swimsuit Issue Indicator",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Spot Commodity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Spot Date",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Spot Delivery Month",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Spot Exchange Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Spot Loan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Spot Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Spot Next",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Spot Premium",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Spot Price",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Spot Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Spot Rate Treasury Curve",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Spot Reinsurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Spot Secondary",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Spot Trade",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Spousal Beneficiary Rollover",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Spousal IRA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Spousal Stripping",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Spread",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Spread Betting",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Spread Indicator",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Spread Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Spread-Load Contractual Plan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Spread-To-Worst",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Spreadlock",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sprexit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Spring Loading",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sprinkling Provision",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Spud",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Spurious Correlation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Square Position",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Squatter",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Squawk Box",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Squeeze",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "SSE Composite",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stability And Growth Pact - SGP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stabilization Policy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stabilizing Bid",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stable Value Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stafford Loan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stag",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stagflation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stagger System",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Staggered Board",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Staggers Act",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stagnation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stakeholder",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stalking-Horse Bid",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stalled Pattern",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stalwart",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stamp Duty",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stamp Duty Land Tax \\(SDLT\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Standalone Profit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Standalone Risk",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Standard & Poor's - S&P",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Standard & Poor's 500 Index - S&P 500",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Standard & Poor's Underlying Rating - SPURs",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Standard and Poor's CNX Nifty",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Standard Auto Insurance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Standard Deduction",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Standard Deviation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Standard Error",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Standard Floor Limit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Standard Industrial Classification - SIC Code",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Standard Lot",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Standard Mileage Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Standard of Living",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Standard Of Living Bubble",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Standard of Value",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Standardization",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Standby Letter of Credit \\(SLOC\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Standby Line of Credit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Standby Note Issuance Facility - SNIF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Standby Underwriting",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Standing Loan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Standing Mortgage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Standstill Agreement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stanford Graduate School of Business",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Staple Financing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Staple Thesis",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Star",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Starbucks Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "STARC Bands",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stare Decisis",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Startup",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Startup Capital",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "State Administrator",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "State Bank",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "State Capital Investment Corporation - SCIC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "State Employees’ Credit Union \\(SECU\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "State General Reserve Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "State Guaranty Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "State Health Insurance Assistance Programs - SHIP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "State Income Tax",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "State Medicaid Program",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "State Oil Fund \\(Azerbaijan\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "State Street Investor Confidence Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "State-Owned Enterprise - SOE",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stated Annual Interest Rate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stated Income / Stated Asset Mortgage \\(SISA\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stated Value",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Statement of Additional Information - SAI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Statement Of Changes In Net Assets Available For Pension Benefits",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Statement of Financial Accounting Concepts - SFAC",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Statement of Financial Accounting Standards - SFAS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Statement of Retained Earnings",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Statement Shock",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Statement Stuffer",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Static Budget",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Static Gap",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Static Spread",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Statistical Arbitrage",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Statistical Significance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Statistically Significant",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Statistics",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Statistics Canada \\(StatCan\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Status Symbol",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Statute of Frauds",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Statute Of Limitations",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Statutory Accounting Principles - SAP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Statutory Audit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Statutory Debt Limit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Statutory Employee",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Statutory Liability",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Statutory Reserves",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Statutory Stock Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Statutory Voting",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Staycation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Steady-State Economy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stealth Address \\(Cryptocurrency\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stealth Taxes",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Steam-Assisted Gravity Drainage \\(SAGD\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Steam-Oil Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Steel Industry ETF",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Steem",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stellar \\(Cryptocurrency\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stem The Tide",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Step Costs",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Step Premium",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Step-Out Trading",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Step-Up Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Step-Up In Basis",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Step-up Lease",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stephen M. Ross School of Business",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stepwise Regression",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sterile Investment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sterilization",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sterilized Intervention",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sterling Overnight Interbank Average Rate - SONIA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sterling Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stern School Of Business At NYU",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Steve Ballmer",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Steve Cohen",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Steve Forbes",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stewardship Grade",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stick Sandwich",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sticky Deal",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sticky Wage Theory",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sticky-Down",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stimulus Check",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stimulus Package",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stipend",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stipulated Judgment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "STIR Futures & Options",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "STIX",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stochastic Modeling",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stochastic Oscillator",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stochastic Volatility - SV",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "StochRSI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stock",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stock Ahead",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stock Analysis",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stock And Warrant Off-Balance Sheet R&D - SWORD",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stock Appreciation Right - SAR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stock Basher",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stock Certificate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stock Compensation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stock Cycle",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stock Dividend",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stock Exchange Daily Official List - SEDOL",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stock Exchange of Thailand \\(SET\\) .BK",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stock Exchange-Traded Fund \\(ETF\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stock Idea",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stock Jobbing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stock Keeping Unit - SKU",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stock Loan Fee",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stock Loan Rebate",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stock Market",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stock Market Capitalization To GDP Ratio",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stock Market Crash",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stock Market Crash Of 1929",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stock Market Crash Of 1987",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stock Option",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stock Pick",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stock Power",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stock Quote",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stock Record",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stock Replacement Strategy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stock Savings Plan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stock Screener",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stock Split",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stock Swap",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stock Symbol \\(Tickers\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stock Trader",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stock Watcher",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stock-For-Stock",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stockalypse",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stockbroker",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "StockCharts Technical Rank \\(SCTR\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stockholders' Equity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stockholm Interbank Offered Rate - STIBOR",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stockholm Stock Exchange \\(STO\\) .ST",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stocky",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stop Hunting",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stop Order",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stop Payment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stop Trading On Congressional Knowledge Act - STOCK Act",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stop-Limit Order",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stop-Loss Order",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stopped Order",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stopped Out",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Store Of Value",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stored-Value Card",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Story Paper",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Story Stock",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "STOXX",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Straddle",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Straight Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Straight Credit",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Straight Life Annuity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Straight Line Basis",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Straight Through Processing - STP",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Straight-Roller",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stranger-Owned Life Insurance - STOLI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Strangle",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Strap",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Strategic Alliance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Strategic Asset Allocation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Strategic Buyer",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Strategic Default",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Strategic Financial Management",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Strategic Gap Analysis",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Strategic Joint Venture",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Strategic Management",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stratified Random Sampling",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Straw Buyer",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Straw Buying",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Street Book",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Street Expectation",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Streetable",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stress Testing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stretch Annuity",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stretch IRA",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stretch Loan",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Strike Price",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Strike Width",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Strip",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Strip Bond",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stripped MBS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stripped Yield",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stripper",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Strong AI",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Strong Buy",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Strong Form Efficiency",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Strong Hands",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Strong Sell",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stroud Pound",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Structural Adjustment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Structural Change",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Structural Pivot",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Structural Unemployment",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Structured Finance",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Structured Funds",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Structured Investment Products \\(SIPS\\)",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Structured Investment Vehicle - SIV",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Structured Note",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Structured Repackaged Asset-Backed Trust Security - STRATS",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Structured Transaction",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Structured Yield Product Exchangeable For Stock - STRYPES",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stuart A. Miller",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stub",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stub Quote",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stuckholder",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Student Debt",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Student Loan Forgiveness",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Student Loan Interest Deduction",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Student Visa",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stuffing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stump the Chump",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stuttgart Stock Exchange \\(STU\\) .SG",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Stutzer Index",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Style",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Style Analysis",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Style Box",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Style Drift",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sub Account",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sub-Advised Fund",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sub-Asset Class",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sub-Pennying",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sub-Sovereign Obligation - SSO",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Subaccount Charge",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Subcontracting",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Subindex",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Subject Offer",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Subjective Probability",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Subjective Theory of Value",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Sublease",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Subordinate Financing",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Subordinated Debt",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Subordination Agreement",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Subordination Clause",
+      "FINTERM": "FINTERM"
+    },
+    {
+      "A": "Subpoena",
+      "FINTERM": "FINTERM"
+    }
+  ]
+}
